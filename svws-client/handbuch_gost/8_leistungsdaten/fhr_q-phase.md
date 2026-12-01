@@ -1,22 +1,22 @@
 # Die Fachhochschulreife
 
-Ab dem zweiten Halbjahr der Q-Phase ist auf das Erreichen eines FHR zu prüfen. Hierfür gibt es in SchILD-NRW 3 den Reiter **FHR**.
+Ab dem zweiten Halbjahr der Q-Phase ist zu prüfen, ob der schulische Teil der Fachhochschulreife (FHR) erreicht wurde – auch bei Abgängern (siehe Kapitel IX). Hierfür gibt es in SchILD-NRW 3 den Reiter **FHR**.
 
-![Der FHR in SchILD-NRW 3](./graphics/schild3_fhr.png "Der FHR-Reiter in SchILD-NRW 3.")
+![Der Reiter FHR in SchILD-NRW 3](./graphics/schild3_fhr.png "Der FHR-Reiter in SchILD-NRW 3.")
 
-Sie müssen im Auswahlcontainer exklusiv Schüler der Q-Phase ausgewählt haben, damit dieser Reiter erscheint.
+Der Reiter erscheint nur, wenn im Schülercontainer ausschließlich Schülerinnen und Schüler der Q-Phase ausgewählt sind.
 
-Anschließend können Sie auf `Leistungsdaten holen` klicken, um die aktuell eingetragenen Fächer und Noten in den Reiter zu holen.
+Klicken Sie auf `Leistungsdaten holen`, um die aktuell eingetragenen Fächer und Noten in den Reiter zu übernehmen.
 
 ::: tip Die Aktualität der Leistungsdaten ist zu beachten
-Hierbei ist zu beachten, dass der Reiter nicht automatisch auf den neuesten Stand gebracht wird, sollten bei den Leistungsdaten in der Lernabschnitten etwas verändert werden. Sie müssen immer die Leistungsdaten neu holen!
+Der Reiter wird nicht automatisch aktualisiert, wenn sich die Leistungsdaten in den Lernabschnitten ändern. Holen Sie nach jeder Änderung die Leistungsdaten neu!
 :::
 
-Klicken Sie anschließend auf `FHR-Algorithmus starten`, um auf einen FHR zu prüfen und bei Bestehen die **Gesamtpunktzahl** mit der zugehörigen **Note** zu berechnen.
+Klicken Sie anschließend auf `FHR-Algorithmus starten`, um die FHR zu prüfen und bei Bestehen die **Gesamtpunktzahl** mit der zugehörigen **Note** zu berechnen.
 
-Sie bekommen ebenfalls eine Anzeige mit dem Berechnungsergebnis und einem Hinweistext auf eventuell notwendige manuelle Prüfungen.
+Sie erhalten eine Anzeige mit dem Ergebnis und einem Hinweis auf eventuell notwendige manuelle Prüfungen:
 
-```` Gegenanzeige:
+````text
 In äußerst seltenen Fällen – Wiederholung der Jahrgangsstufe 13/Q2 nach nicht bestandener
 Abiturprüfung, wenn in der Qualifikationsphase bereits ein Halbjahr der 13/Q2 wiederholt
 worden ist – kann es vorkommen, dass SchILD die FHR nicht oder nicht richtig ermitteln kann.
@@ -32,16 +32,16 @@ Prüfungsordnung: APO-GOSt(B)10
 Schulischer Teil der Fachhochschulreife erreicht
 ````
 
-Links in den Kästen findet sich eine detailliertere Übersicht - aufgeteilt auf *Grundkurse* und *Leistungskurse* - mit der Zahl der *Relevanten Kursen*, den *Defiziten* und der *Summe Punkte*.
+Links in den Kästen findet sich eine detailliertere Übersicht – aufgeteilt auf *Grundkurse* und *Leistungskurse* – mit der Zahl der *relevanten Kurse*, den *Defiziten* und der *Summe der Punkte*.
 
-Wurde dieser Prozess ausgeführt, kann *FHR bestanden: Ja/Nein* mit einer zugehörigen Note in den relevanten Reports - inklusive der Zeugnisse - ausgegeben werden.
+Danach kann *FHR bestanden: Ja/Nein* mit der zugehörigen Note in den Reports – auch auf Zeugnissen – ausgegeben werden.
 
 ## Berechnung per Gruppenprozess
 
-Um für einen kompletten Jahrgang oder die gesamte Q-Phase die Berechnungen auszuführen, können Sie **Gruppenprozesse ➔ Allgemein** den Prozess `Fachhochschulreife prüfen` anstoßen.
+Für einen kompletten Jahrgang oder die gesamte Q-Phase starten Sie unter **Gruppenprozesse ➔ Allgemein** den Prozess `Fachhochschulreife prüfen`.
 
-Im Anschluss erhalten Sie ein Textfenster mit den Ergebnissen, die bei den Schülern und Schülerinnen im Reiter **Schüler ➔ FHR** eingetragen wurden.
+Anschließend zeigt ein Textfenster die Ergebnisse, die bei den Schülerinnen und Schülern im Reiter **Schüler ➔ FHR** eingetragen wurden.
 
 ---
 
-Nachdem auch auf Erreichen eines FHR geprüft wurde, können Sie mit dem Erzeugen von Noten- und Konferenzübersichten fortfahren.
+Ist die FHR geprüft, fahren Sie mit dem Erzeugen von Noten- und Konferenzübersichten fort.

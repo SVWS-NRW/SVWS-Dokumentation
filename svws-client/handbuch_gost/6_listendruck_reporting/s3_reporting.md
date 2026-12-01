@@ -1,69 +1,50 @@
 # Reportdruck mit SchILD-NRW 3
 
-SchILD-NRW 3 liefert mit dem Reportbaukasten ein mächtiges Werkzeug, mit dem sich viele unterschiedliche Reports erzeugen lassen. Dies reicht von einfachen Listen, Stammblättern und Formularen bis hin zu den Zeugnissen.
+Mit dem Reportbaukasten bietet SchILD-NRW 3 ein mächtiges Werkzeug für viele unterschiedliche Ausgaben – von einfachen Listen über Stammblätter und Formulare bis zu den Zeugnissen. Leistungsübersichten (Kapitel VIII), Zeugnisse (Kapitel IX) und Abiturunterlagen (Kapitel X) werden alle auf die hier beschriebene Weise gedruckt.
 
-Reports sind Dateien mit der Endung .rtm, in denen definiert ist, wie etwa eine Liste auszusehen hat. Werden dann konkrete Daten an diesen Report gegeben, etwa "Schüler einer Klasse", wird die Liste generiert.
+Reports sind Dateien mit der Endung .rtm, in denen festgelegt ist, wie etwa eine Liste aussieht. Erhält der Report konkrete Daten, etwa "Schüler einer Klasse", wird die Liste erzeugt.
 
 :::tip Nutzen Sie fertige Reports
 Nutzen Sie fertige Reports, zum Beispiel die für SchILD-NRW 3 vollständig neu erstellte Basisreportsammlung oder die Zeugnisse, die Sie von der [Seite für Schulverwaltungssoftware](https://svws.nrw.de) herunterladen können.
 :::
 
-## Reports generieren
+## Reports drucken
 
 ![Generieren Sie Reports](./graphics/s3_reporting_grundlagen.png "Generieren Sie Reports.")
 
-Starten Sie SchILD-NRW 3. Gegen Sie in den Reiter **Reportverwaltung**.
-
-Sie können nun auf der linken Seite eine Schülergruppe auswählen, hier im Beispiel wurde die EF als *Klasse* angewählt, dann wurde der Filter mit dem Haken **✔** bestätigt - der Haken wurde daraufhin zum **X**, mit dem sich der Filter wieder aufheben lässt.
-
-In der **Reportstruktur** rechts lässt sich über Ordner zur Reportdatei navigieren. Hier wurde eine "Klassenliste" gewählt: *Klassenliste - Kästchen @KL.rtm*.
-
-Ein Doppelklick öffnet ein Menü:
+1. Starten Sie SchILD-NRW 3 und wählen Sie links die Schülergruppe aus. Im Beispiel wurde die EF als *Klasse* gewählt und der Filter mit dem Haken **✔** bestätigt. Der Haken wird daraufhin zum **X**, mit dem sich der Filter wieder aufheben lässt.
+2. Öffnen Sie den Reiter **Reportverwaltung**.
+3. Navigieren Sie rechts in der **Reportstruktur** über die Ordner zur Reportdatei. Im Beispiel wurde die *Klassenliste - Kästchen @KL.rtm* gewählt.
+4. Ein Doppelklick auf den Report öffnet das Druckmenü:
 
 ![Druckmenü](./graphics/s3_reporting_druck.png "Entscheiden Sie, wer und wie gedruckt wird.")
 
-Sie können sich über **Nur Vorschau** den Report einmal generieren lassen und anschauen. Hier über  **sofort zum Drucker senden** gewählt, dass die Liste tatsächlich zu drucken ist.
+Im Druckmenü legen Sie zwei Dinge fest:
 
-Da ein Report für mehr als die eine aktive Person erzeugt werden soll, wird **die ganze Gruppe** angewählt.
+* **Wie gedruckt wird:** Mit **Nur Vorschau** erzeugen Sie den Report zum Ansehen, mit **sofort zum Drucker senden** wird er gedruckt. Unter MS Windows steht der Drucker "Microsoft Print to PDF" zur Verfügung, mit dem Sie eine PDF-Datei erzeugen.
+* **Für wen gedruckt wird:** nur für die aktive Person, für die angehakten Personen oder für **die ganze Gruppe**. Soll eine Liste für mehr als die eine aktive Person entstehen, wählen Sie die angehakten Personen oder die ganze Gruppe.
 
 ![Die Liste als Beispiel](./graphics/s3_reporting_beispielliste.png "Die fertige Liste.")
 
-Die Liste wurde gedruckt.
-
-Bei manchen anderen Reports wird statt der ausgewählten Schülerliste eine andere Datenquelle verarbeitet, wenn Sie zum Beispiel eine *Kursliste* erzeugen wollen, öffnet sich ein Auswahlfenster über alle Kurse, in dem die zu druckenden Kurse anzuhaken sind. In diesem Fenster würden auch Filtermöglichkeiten auf Jahrgänge zur Verfügung stehen.
+Manche Reports verarbeiten statt der ausgewählten Schülergruppe eine andere Datenquelle. Für eine *Kursliste* öffnet sich zum Beispiel ein Auswahlfenster mit allen Kursen, in dem Sie die gewünschten Kurse anhaken; dort lässt sich auch nach Jahrgängen filtern.
 
 ## Reports hinzufügen
 
-Die Ordner-Liste in der Reportverwaltung entspricht dem Ordner *Schild-Reports* in ihren *SVWS-Arbeitsverzeichnis*.
+Die Ordnerliste in der Reportverwaltung entspricht dem Ordner *SchILD-Reports* in Ihrem *SVWS-Arbeitsverzeichnis*. Dort legen Sie alle heruntergeladenen Reports ab. Manche Reports werden als gepackte .zip-Datei heruntergeladen und müssen zuerst entpackt werden (siehe den Tipp „Zip-Dateien entpacken“ in Kapitel IV). Wie Reports installiert werden, erläutert ausführlich die [Dokumentation von SchILD-NRW 3](https://schild3.svws-nrw.de/).
 
-Alle Reports, die Sie herunterladen werden dort abgelegt. Richten Sie sich eine **Ordnerstruktur** für ihre Abteilung ein, in der Sie Ihre Reports organisieren.
+Richten Sie für Ihre Abteilung eine **Ordnerstruktur** ein, in der Sie Ihre Reports organisieren:
 
-:::tip Unterordner
-Richten Sie einen Unterordner *Zeugnisse* ein, in dem Sie für alle Schuljahre die jeweiligen Zeugnisse - und alle damit verbundenen Anlagen - ablegen. So haben Sie für jedes Schuljahr die verwendeten Zeugnisformulare archiviert.
-
-Richten Sie ebenso Ordner für die *EF*, *Q-Phase* und *Abitur* ein, in denen Sie alle für diese Phasen relevanten Reports ablegen.
-:::
-
-Beachten Sie, dass manche Reports als *gepackte .zip-Datei* heruntergeladen werden. Diese müssen Sie zuerst entpacken. Nehmen Sie zur Kenntnis, dass MS Windows per Standard Dateiendungen ausblendet, Sie sehen mitunter also nicht, ob Sie eine .zip oder schon die entpackte .rtm-Datei im Ordner liegen haben. In ZIP-Archiven können auch viele Dateien zusammen gepackt sein.
-
-:::tip Nutzen Sie die Dokumentation!
-Nutzen Sie hierzu bitte die [Dokumentation von SchILD-NRW 3](https://schild3.svws-nrw.de/), in der das Installieren von Reports ausführlich erläutert ist.
-:::
+* Ordner für die *EF*, die *Q-Phase* und das *Abitur* mit allen für diese Phasen relevanten Reports.
+* Einen Ordner *Zeugnisse* mit je einem Unterordner pro Schuljahr und Halbjahr, in dem Sie die jeweils verwendeten Zeugnisse und Anlagen ablegen. So haben Sie für jeden Lernabschnitt die damals verwendeten Formulare mit genau den damaligen Einstellungen parat. Ein Beispiel zeigt Kapitel IX.
 
 ## Bezugsquellen von Reports
 
-Sie erhalten die offiziellen Reports, das sind die Basisreportsammlung, die Zeugnisse und alle vom MSB bereitgestellten Anlagen zum Zeugnisverfahren über die [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de).
+Die offiziellen Reports – die Basisreportsammlung, die Zeugnisse und alle vom MSB bereitgestellten Anlagen zum Zeugnisverfahren – erhalten Sie über die [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de).
 
-Auf der Webseite kann auch das **SVWS Forum** eine sinnvolle Quelle für Reports sein. Sucht man einen Report oder hat einen und möchte eine kleine Anpassung vornehmen, lohnt es sich, dort einfach zu fragen.
+Auch das **SVWS-Forum** ist eine gute Quelle: Suchen Sie einen Report oder möchten Sie einen vorhandenen leicht anpassen, lohnt es sich, dort zu fragen. Darüber hinaus tauschen Oberstufenkoordinationen untereinander viele Informationen und Reports aus, etwa über Veranstaltungen der Bezirksregierungen oder des MSB.
 
-In der Praxis sind viele Ebenen der Schulverwaltung auf ihrer Ebene quervernetzt, etwa weil man sich auf **Oberstufenkoordinatorenveranstaltungen** der BRs oder des MSB getroffen hat und darüber werden viele Informationen und auch Reports ausgetauscht.
+Reports können auch in der Schule selbst erstellt oder verändert werden. Vielleicht gibt es an Ihrer Schule jemanden, der motiviert und fähig ist?
 
-Reports können in der Schule selbst erstellt oder verändert werden. Eventuell gibt es bei Ihnen an der Schule jemanden, der motiviert und fähig ist?
+## Reports zur Dokumentation und Archivierung
 
-## Erstellung von Reports zur Dokumentation und Archivierung
-
-Nutzen Sie auch die Möglichkeit, Reports als pdf zu erstellen oder automatisch in die *Dokumentenablage von SchILD-NRW 3* legen zu lassen oder ein *Zeugnisverzeichnis* für die Ablage von Zeugnis-pfds zu definieren.
-
----
-
-Weitere Informationen hierzu finden Sie in der [Dokumentation zu SchILD-NRW 3](https://schild3.svws-nrw.de/).
+Reports können auch als PDF erzeugt, automatisch in der *Dokumentenablage von SchILD-NRW 3* abgelegt oder in ein *Zeugnisverzeichnis* für Zeugnis-PDFs geschrieben werden. Wie Sie das für Zeugnisse nutzen, beschreibt Kapitel IX im Abschnitt „Archivierung“; weitere Informationen finden Sie in der [Dokumentation zu SchILD-NRW 3](https://schild3.svws-nrw.de/).

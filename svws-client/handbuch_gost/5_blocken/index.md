@@ -1,21 +1,18 @@
 # Blocken
 
-Das Berechnen einer Blockung ist ein komplexes Thema, das sehr ausführlich in den Artikel zur **App Oberstufe** ausgeführt und aktualisiert wird.
-
-Eine nur auf Kernaspekte reduzierte Darstellung kann der zu erledigenden Aufgabe nicht gerecht werden. Daher werden an dieser Stelle im Inhaltsverzeichnis diese Artikel eingebunden und gelten somit als der nächste Teil dieses Handbuches.
-
 :::tip Was ist eine Blockung?
-In der Übersicht: Bei einer "Blockung" handelt es sich um eine Berechnung, wie viele Kurse mit ihren Kursarten eines Faches angeboten werden, welche Kurse davon parallel liegen und welche Schülerinnen und Schüler dem jeweiligen Kurs zugeordnet werden, damit alle Fachwahlen berücksichtigt sind, ohne dass es zu Kollisionen kommt.
+Bei einer "Blockung" wird berechnet, wie viele Kurse eines Faches mit welchen Kursarten angeboten werden, welche Kurse parallel liegen und welche Schülerinnen und Schüler welchem Kurs zugeordnet werden – so, dass alle Fachwahlen ohne Kollisionen berücksichtigt sind.
 :::
 
-Bei der Berechnung einer Blockung können schon Fachlehrkräfte zugeordnet werden, dies muss jedoch noch nicht geschehen. Weiterhin können Sie viele **Regeln** definierten, etwa, welche Kurse parallel liegen sollen, welche auf keinen Fall, ob bestimmte Schüler in einen Kurs müssen und so weiter.
+Das Berechnen einer Blockung ist ein komplexes Thema. Eine auf Kernaspekte reduzierte Darstellung würde der Aufgabe nicht gerecht. Die ausführliche und laufend aktualisierte Anleitung finden Sie daher in den Artikeln zur **App Oberstufe (Kursplanung)** in der Dokumentation zum SVWS-Client. Hier der Ablauf im Überblick:
 
-Nachdem eine Blockung erstellt wurde, wird diese den Leistungsdaten zugewiesen und alle geplanten Kurse werden automatisch angelegt.
+1. Für den Abiturjahrgang wird eine Blockung angelegt und berechnet. Dabei können Sie viele **Regeln** definieren: welche Kurse parallel liegen sollen, welche auf keinen Fall, ob bestimmte Schülerinnen oder Schüler in einen bestimmten Kurs müssen und so weiter.
+2. Fachlehrkräfte können bereits zugeordnet werden, müssen es aber noch nicht.
+3. Die fertige Blockung wird in die Leistungsdaten übertragen. Dabei werden alle geplanten Kurse automatisch angelegt und die Abiturfächer aus der Laufbahnplanung gesetzt.
+4. Anschließend kann die Blockung für externe Programme, etwa zur Stundenplanung, exportiert werden.
 
-Anschließend kann eine Blockung für externe Programme exportiert werden.
+## APO GOSt (2027)
 
-## APO GOSt 2026
+Für Jahrgänge nach der APO GOSt (2027) – erstmals mit dem Abitur 2030 – ist die komplette Laufbahn von der EF bis zur Q-Phase besonders im Blick zu behalten. Die *gleichwertigen komplexen Leistungsnachweise (gKL)* erfordern mitunter schon zu Beginn der EF vorausschauendes Planen und Beraten.
 
-Für das Abitur nach der APO GOSt 2026 mit dem Abitur ab 2030 ist besonderes Augenmerk auf die komplette Laufbahn von der EF bis zur Q-Phase zu richten. Das Ermöglichen der *Gleichwertigen Komplexen Leistungsnachweise (GKL)* erfordert mitunter schon zum Beginn der EF ein vorausschauendes Planen und Beraten.
-
-Die GKL werden über die *Klausurplanung* in den Schülerlaufbahnen wählbar, so dass auch frühzeitig eine Klausurplanung anzulegen ist. Sollen GKL zum Beispiel in der Q2 möglich sein, ist schon vor Beginn einer neuen EF für diesen Lernabschnitt eine Klausurplanung zu hinterlegen.    
+gKL werden über die *Klausurplanung* in den Laufbahnen wählbar. Die Klausurplanung ist deshalb frühzeitig anzulegen: Sollen gKL zum Beispiel in der Q2 möglich sein, muss schon vor Beginn der neuen EF eine Klausurplanung für diesen Lernabschnitt hinterlegt sein (siehe Kapitel IV, gKL).

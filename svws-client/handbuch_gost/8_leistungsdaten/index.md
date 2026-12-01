@@ -1,151 +1,120 @@
 # Leistungsdaten einholen
 
-Bei den **Leistungsdaten** von Schülern und Schülerinnen handelt es sich um die in einem Lernabschnitt zugeordneten Fächer mit ihren Kursen und den jeweiligen Lehrkräften.
+Die **Leistungsdaten** einer Schülerin oder eines Schülers sind die in einem Lernabschnitt zugeordneten Fächer mit ihren Kursen und Lehrkräften. Vollständig sind sie, wenn auch **Noten**, **Fehlstunden** und weitere Bemerkungen eingetragen sind. Dafür gibt es drei Wege:
 
-Vollständig sind die Leistungsdaten, wenn auch die **Noten**, **Fehlstunden** und weitere Bemerkungen eingetragen werden.
+* individuell für jede Person im SVWS-Client oder in SchILD-NRW 3,
+* kursweise über Gruppenprozesse bzw. das Notenmodul,
+* über den **SVWS-WebNotenManager (WeNoM)**, mit dem Lehrkräfte ihre Noten von einem beliebigen Ort aus eintragen.
 
-* Diese Daten können für jede Person individuell in den SVWS-Client oder in SchILD-NRW 3 eingetragen werden.
-* Weiterhin können Sie Gruppenprozesse in diesen Programmen, zum Beispiel zum Eintragen von Daten "kursweise" verwenden.
-* Mit dem SVWS-WebNotenManager (WeNoM) steht ein hilfreiches Werkzeug zur Verfügung, mit dem Noten durch Lehrkräfte von einem beliebigen Ort eingetragen werden können.
+Dieses Kapitel beschreibt zuerst die Vorbereitung, dann die Erfassung im SVWS-Client und im WeNoM. Es folgen die Erfassung in SchILD-NRW 3, Zeugnisbemerkungen und Projektkurse, die Prüfung der Fachhochschulreife und schließlich die Leistungsübersichten für die Konferenz.
+
+## Vorbereitung
 
 ::: tip Kontrollieren Sie den Datenbestand
-Bevor der Notenprozess beginnt, ist es empfehlenswert, den Datenbestand auf Aktualität zu kontrollieren. Mitunter wechseln Schüler einen Kurs oder es wurden zu Schuljahresbeginn noch Fehler in der Kurszuweisung korrigiert. Ebenso kann es vorkommen, dass Lehrkraft-Wechseln vorgenommen werden mussten. Ist der Datenbestand hier nicht aktuell, werden mitunter Kurse an die falschen Lehrkräfte in den Notenmodulen ausgegeben und ein korrekter Noteneintrag ist somit nicht möglich. Auch die Kursart - GKM, GKS - oder die mitunter um-gewählten Abiturfächer sollten auf Korrektheit geprüft werden.
+Prüfen Sie vor dem Notenprozess, ob der Datenbestand aktuell ist. Mitunter wechseln Schülerinnen und Schüler einen Kurs, zu Schuljahresbeginn wurden noch Fehler in der Kurszuweisung korrigiert, oder es gab Lehrkraftwechsel. Ist der Datenbestand nicht aktuell, landen Kurse in den Notenmodulen bei den falschen Lehrkräften, und ein korrekter Noteneintrag ist nicht möglich. Prüfen Sie auch die Kursarten (GKM, GKS) und eventuell umgewählte Abiturfächer.
 :::
 
 ::: tip Wie viel Zeit benötigen Sie?
-Überlegen Sie an dieser Stelle, wie viel Zeit Sie benötigen, um die eingetragenen Noten zu Konferenzen oder Zulassungen zu verarbeiten oder fehlende Noten noch individuell einzufordern. Reichen Ihnen zwei Werktage oder sollen es besser vier sein? Es ist überlegenswert, den Zeitraum der Noteneintragung lieber um einen Werktag zu verkürzen und dafür diesen Werktag selbst länger Zeit zu haben.
+Überlegen Sie, wie viel Zeit Sie brauchen, um die eingetragenen Noten für Konferenzen oder Zulassungen zu verarbeiten und fehlende Noten einzufordern. Reichen zwei Werktage oder sollten es besser vier sein? Es kann sinnvoll sein, den Eintragungszeitraum um einen Werktag zu verkürzen und diesen Tag selbst zur Verfügung zu haben.
 :::
 
 ::: tip Welche anderen Daten sollen aufgenommen werden?
-Stellen Sie ebenfalls sicher, dass die gewünschten **Bemerkungen** im gewünschten Zeitraum eingetragen werden. Wer trägt eventuelles **Außerunterrichtliches Engagement** ein? Woher kommt die Information, wer sich in der Schülervertretung engagiert hat? Welche weiteren Informationen möchten Sie auf Zeugnissen ausgeben und wer ist in der Schule dafür verantwortlich, die notwendigen Daten rechtzeitig einzuholen und anschließend in SchILD-NRW, SVWS-WeNoM oder im SVWS-Client einzutragen?
+Stellen Sie sicher, dass die gewünschten **Bemerkungen** rechtzeitig eingetragen werden. Wer trägt **außerunterrichtliches Engagement** ein? Woher kommt die Information, wer sich in der Schülervertretung engagiert hat? Welche weiteren Informationen sollen auf die Zeugnisse, und wer holt sie rechtzeitig ein und trägt sie in SchILD-NRW 3, im WeNoM oder im SVWS-Client ein?
 
-Achten Sie darauf, dass Sie für alle diese Aspekte *Floskeln* definieren können, die ebenfalls an den SVWS-WeNoM zur Verwendung übertragen werden.
+Für all diese Bemerkungen können Sie *Floskeln* definieren, die auch an den WeNoM übertragen werden.
 :::
 
-Entscheiden Sie zuerst, wie **Fehlstunden** erfasst werden sollen. Sie können **Fehlstunden in der Sek II** als Gesamtsumme erfassen. Diese erscheinen dann unter **Schüler ➔ Akt. Halbjahr ➔ Allgemeine Angaben** oder, falls Sie **Fehlstunden fachbezogen** erfassen, jeweils in der Zeile für jeden Kurs.
+Legen Sie außerdem fest, wie **Fehlstunden** erfasst werden – als Gesamtsumme oder fachbezogen. Das wird in SchILD-NRW 3 eingestellt; siehe den folgenden Artikel „Eintrag von Leistungsdaten über SchILD-NRW 3“.
 
-Möchten Sie **Quartalsnoten** mit bei den Leistungsdaten der Schüler und Schülerinnen anzeigen und erfassen, muss diese Spalte in den **Globalen Einstellungen** aktiviert werden.
+### Globale Einstellungen in SchILD-NRW 3
 
-![Aktivieren Sie Quartalsnoten](./graphics/schild3_pjk_fachbez_aktivieren.png "Aktivieren Sie in den globalen Einstellungen die Verwendung von Quartalsnoten.")
+Unter **Verwaltung ➔ Einstellungen ➔ Globale Einstellungen** aktivieren Sie im Bereich **Ansicht** zwei Spalten, die für die Oberstufe nützlich sind:
 
-Unter **Verwaltung ➔ Einstellungen ➔ Globale Einstellungen** können Sie im Bereich **Ansicht** Quartalsnoten in SchILD-NRW 3 bei den Schüler-Leistungsdaten aktivieren. Um Projektkursthemen einzugeben werden das **Fachbezogene Bemerkungsfeld** benötigt.
+* **Quartalsnoten**, wenn Sie diese bei den Leistungsdaten anzeigen und erfassen möchten,
+* das **Fachbezogene Bemerkungsfeld**, das Sie zum Erfassen der Projektkursthemen benötigen (siehe „Zeugnisbemerkungen, Versetzungsberechnungen und Projektkurstitel“).
+
+![Aktivieren Sie Quartalsnoten und das fachbezogene Bemerkungsfeld](./graphics/schild3_pjk_fachbez_aktivieren.png "Aktivieren Sie in den globalen Einstellungen Quartalsnoten und das fachbezogene Bemerkungsfeld.")
 
 ::: tip Höhere Rechte
-Eventuell reichen Ihre Benutzerrechte nicht aus, in SchILD-NRW 3 globale Einstellungen zu verändern. Bitten Sie in diesem Falle Ihre SchILD-Administration, diese Einstellungen einmalig zu aktivieren.
-:::
-
-::: tip Die automatischen Berechnungen sind als Hilfestellung zu verstehen
-Alle Berechnungen in SchILD-NRW 3 und dem SVWS-Client für Abschlüsse, Versetzungen, Zulassungen, Erreichen des FHR und so weiter sind als Hilfestellungen zu verstehen. Die Verantwortung für die Korrektheit der Ergebnisse liegt immer bei den zuständigen Personen.
+Für die globalen Einstellungen werden hohe SchILD-Rechte benötigt. Reichen Ihre Rechte nicht aus, bitten Sie Ihre SchILD-Administration, diese Einstellungen einmalig zu aktivieren.
 :::
 
 ## Eintragungen über den SVWS-Client
 
 ### Eintragen individueller Noten
 
-Nutzen Sie im SVWS-Client in der **App Schüler** im **Tab Lernabschnitte** die Spalten *Quartalsnote* und *Note*, um direkt die Noten aufzunehmen.
+In der **App Schüler** tragen Sie im **Tab Lernabschnitte** die Noten direkt in die Spalten *Quartalsnote* und *Note* ein.
 
-Über die **App Noten** können Sie die gleiche Oberfläche wie im SVWS-WebNotenManager verwenden, indem Sie unter **Serververbindungen** das **Lokale Notenmodul** konfigurieren.
+### Das lokale Notenmodul
+
+Über die **App Noten** können Sie dieselbe Oberfläche wie im SVWS-WebNotenManager nutzen, indem Sie unter **Serververbindungen** das **Lokale Notenmodul** wählen. Es läuft ohne weitere Konfiguration direkt im SVWS-Client.
 
 ![Wahl lokales Notenmodul](./graphics/client_noten_lokalesnotenmodul.png "Wählen Sie das lokale Notenmodul.")
 
-Das *lokale Notenmodul* läuft ohne weitere Konfiguration direkt im SVWS-Client.
+Stellen Sie anschließend ein, welche Daten für welche Jahrgänge erfasst werden sollen:
 
 ![Konfiguration der Jahrgänge](./graphics/client_noten_konfiguration.png "Konfigurieren Sie, welche Daten eingetragen werden sollen.")
 
-Hier im Screenshot wurde bei der **Gruppierung** nach *Jahrgang* gruppiert. Der Vorteil ist, dass damit alle S1-Klassen ausgeblendet werden und nur noch die Jahrgänge stehenbleiben. Dann wurde das Noteneinsammeln der Quartalsnoten für EF und Q1 ausgewählt, andere Daten wie etwa "Zeugnisbemerkugen" sind zum Quartal an dieser Stelle uninteressant und sollen gar nicht zum Schreiben angeboten werden. "Teilleistungen" sollen erfasst werden.
-
-Nutzen Sie die ausführliche Erläuterung der App Noten hier in der Dokumentation für weitere Informationen. 
+Im Screenshot wurde nach *Jahrgang* gruppiert. Dadurch werden alle Klassen der Sekundarstufe I ausgeblendet, und nur die Jahrgänge bleiben stehen. Für EF und Q1 wurde das Einsammeln der Quartalsnoten gewählt. Andere Daten wie Zeugnisbemerkungen sind zum Quartal uninteressant und werden nicht zur Eingabe angeboten. Teilleistungen sollen erfasst werden.
 
 ![Eintragen von Noten](./graphics/client_noten_eintragen.png "Wählen Sie in der App Noten einen Kurs.")
 
-Anschließend können Sie über **Noteneingabe** die gewünschten **Leistungsdaten** ein, indem Sie einen Kurs anwählen.
+Über **Noteneingabe** wählen Sie einen Kurs und tragen die konfigurierten **Leistungsdaten** ein – im Beispiel Quartalsnoten und Mahnungen.
 
 ![Eintragen der gewünschten Daten](./graphics/client_noten_leistungsdaten.png "Tragen Sie die gewünschten Daten ein.")
 
-Sie können hier nun die Leistungsdaten eintragen, die zuvor konfiguriert wurden. Hier im Beispiel sind das die Quartalsnoten und Mahnungen.
+*Mahnungen* sind in der Oberstufe so nicht vorgesehen; die Oberstufenkoordination hat sich im Beispiel aber entschieden, sie für Beratungsprozesse zu ermöglichen. Außerdem ist die Eingabe von **Teilleistungen** freigeschaltet, in der GOSt zum Beispiel SoMi- oder Klausurnoten (SM1, SM2, K1, K2, ...). Diese Einstellungen dienen nur als Beispiel.
 
-*Mahnungen* sind in der Oberstufe so nicht vorgesehen, aber die Oberstufenkoordination hat sich hier im Beispiel entschieden, sie im Zuge von Beratungsprozessen doch zu ermöglichen.
+Die genaue Bedienung beschreiben die Artikel zur **App Noten** und zum **SVWS-WebNotenManager** in der Dokumentation zum SVWS-Client.
 
-Weiterhin ist freigeschaltet, dass auch **Teilleistungen** eingegeben werden können. Dies können in der GOSt zum Beispiel SoMi-Noten oder Klausurnoten sein (zum Beispiel SM1, SM2, K1, K2, K2, ...).
+## Erfassen der Noten über den SVWS-WebNotenManager
 
-Diese Einstellungen gelten als Beispiel für die Orientierung.
+Installation und Grundkonfiguration des WeNoM gehören nicht zu Ihren Aufgaben, sondern zu denen der Schulträger-IT und der schulischen Schulverwaltungs-Administration. Müssen Sie den WeNoM selbst installieren und verwalten, nutzen Sie die Supportangebote im Forum oder Ihre Fachberatung.
 
-Die genaue Verwendung der Notenmodule finden Sie in den Artikeln der **App Noten** und in den Artikeln zum **SVWS-WebNotenManager**.
+### Jahrgänge einstellen
 
-## Erfassen der Noten über SVWS-WeNoM
+Ihre Aufgabe als Oberstufenkoordination beginnt damit, für Ihre Jahrgänge einzustellen, welche Daten eingetragen werden sollen.
 
-Die Installation und Konfiguration von SVWS-WeNoM, damit Sie es benutzen können, ist nicht Teil Ihrer Aufgaben. Dies ist Aufgabe der Schulträger-IT zusammen mit der schulischen Seite der Schulverwaltungs-Administration.
+![Notenserver wählen](./graphics/client_wenom_anwählen.png "Wählen Sie Ihren Notenserver. Der Name kann abweichen.")
 
-Wenn Sie den WebNotenManager installieren und verwalten möchten oder müssen, nutzen Sie bitte die Supportangebote, indem Sie das Forum verwenden oder Ihre Fachberatung kontaktieren.
-
-### Stellen Sie die Jahrgänge ein
-
-Ihre Aufgabe als Oberstufen-Koordination beginnt beim Einstellen Ihrer Jahrgänge bezüglich der konkreten Daten, die eingetragen werden sollen.
-
-![Notenserver wählen](./graphics/client_wenom_anwählen.png "Wählen Sie Ihrer Notenserver. Der Name kann abweichen.")
-
-Gehen Sie über die **App Noten** und wählen Sie dort Ihren WebNotenManager aus. Der gewählte Name wird von Schule zu Schule abweichen. Sie werden aber immer das oben behandelte *Lokale Notenmodul* sehen, mit dem Sie im SVWS-Client Daten eintragen können. Hier möchten Sie aber den *SVWS-WebNotenManager* anwählen.
-
-Die übrigen Einstellungen sind genauso wie im oben ausgeführten *Lokalen Notenmodul*.
+Wählen Sie in der **App Noten** Ihren WebNotenManager aus; sein Name unterscheidet sich von Schule zu Schule. Daneben sehen Sie immer das oben beschriebene *Lokale Notenmodul*. Die übrigen Einstellungen funktionieren genauso wie dort.
 
 ![Einstellen der Jahrgänge](./graphics/client_noten_jahrgänge_einstellen.png "Stellen Sie Ihre Jahrgänge ein.")
 
-Hier im Beispiel wurden die EF und Q1 für die Noteneingabe geöffnet. Weiterhin wurden ein **Startdatum** und ein **Enddatum** für den Noteneintrag gesetzt. Bis auf die Quartalsnoten wurden alle möglichen Einträge und Spalten zur Ansicht und Eintragung geöffnet.
+Im Beispiel wurden EF und Q1 für die Noteneingabe geöffnet und ein **Startdatum** und **Enddatum** gesetzt. Bis auf die Quartalsnoten wurden alle Einträge und Spalten zur Ansicht und Eingabe geöffnet.
 
 ::: tip Teilleistungen
-Bei den **Teilleistungen** unten rechts fällt auf, dass bislang keine Teilleistungen für die Sekundarstufe II definiert wurden. Zu Teilleistungen konsultieren Sie bitte die passenden Artikel in der Dokumentation zum SVWS-Client und SchILD-NRW 3. Wurden welche für die SII definiert, können diese hier mit zum Noteneintrag angewählt werden. 
+Unten rechts ist zu sehen, dass für die Sekundarstufe II bislang keine Teilleistungen definiert wurden. Sind welche definiert, können sie hier für den Noteneintrag gewählt werden. Wie Teilleistungen eingerichtet werden, beschreiben die Dokumentationen zum SVWS-Client und zu SchILD-NRW 3.
 :::
 
-### Synchronisieren Sie die Daten zum Noteneintrag auf den SVWS-WeNoM
+### Daten mit dem WeNoM synchronisieren
 
-::: tip Dienstliche Emailadressen müssen vorliegen
-Stellen Sie sicher, dass jeder Lehrkraft eine **Dienstliche Emailadresse** zugeordnet ist. Eine Lehrkraft meldet sich über die Dienstliche Emailadresse als Benutzername und das eigene Kennwort beim WeNoM an.
+::: tip Dienstliche E-Mail-Adressen müssen vorliegen
+Jeder Lehrkraft muss eine **dienstliche E-Mail-Adresse** zugeordnet sein. Mit ihr als Benutzername und dem eigenen Kennwort melden sich die Lehrkräfte beim WeNoM an.
 :::
 
 ![Synchronisieren der Daten](./graphics/client_noten_synchronisieren.png "Gleichen Sie die Daten auf dem WebNotenManager und dem SVWS-Client im Verwaltungsnetz ab.")
 
-Nachdem Sie die Jahrgänge wie gewünscht eingestellt haben, müssen diese Daten von Ihrem SVWS-Server, der im Verwaltungsnetz läuft, auf den auf einem externen Server installierten SVWS-WebNotenManager übertragen werden.
-
-Gehen Sie über den **Tab Synchronisation** klicken Sie auf `Hochladen`. Dabei werden die Initialkennworte der Lehrkräfte, die Lehrkraftzugänge und deren Kurse auf den WeNoM übertragen. Ebenso werden die Einstellungen, die Sie gerade vorgenommen werden, auf dem WeNoM eingerichtet.
+Die Einstellungen und Daten müssen nun von Ihrem SVWS-Server im Verwaltungsnetz auf den WeNoM übertragen werden, der auf einem externen Server läuft. Klicken Sie im **Tab Synchronisation** auf `Hochladen`. Dabei werden die Lehrkraftzugänge mit ihren Initialkennwörtern, die Kurse und Ihre Einstellungen auf den WeNoM übertragen.
 
 ![Zugangsdaten exportieren](./graphics/client_noten_zugangsdaten_exportieren.png "Sie können über die App Noten die Zugangsdaten exportieren.")
 
-Lassen Sie den Lehrkräften die Adresse des WeNoM-Servers und ihre Initialkennworte zukommen. Diese können aus dem SVWS-Client exportiert werden: gehen Sie in die **App Noten** im Bereich **Administration Zugangsdaten** und klicken Sie in der Kopfzeile auf den CSV-Export.
-
-Diese Daten können Sie nun mit einem Tabellenkalkulationsprogramm wie MS Excel oder Open Office Calc zur Weitergabe aufbereiten.
-
-Alternativ können die Daten hier direkt gedruckt werden, klicken Sie hierzu auf `Zugangsdaten drucken`. 
+Teilen Sie den Lehrkräften die Adresse des WeNoM und ihre Initialkennwörter mit. Diese exportieren Sie in der **App Noten** im Bereich **Administration ➔ Zugangsdaten** über den CSV-Export in der Kopfzeile und bereiten sie mit einer Tabellenkalkulation wie MS Excel oder LibreOffice Calc auf. Alternativ drucken Sie sie direkt mit `Zugangsdaten drucken`. Geben Sie den Lehrkräften gegebenenfalls die Handreichung aus dem WeNoM-Handbuch der SVWS-Dokumentation mit.
 
 Die Lehrkräfte können nun ihre Daten eintragen.
 
-Reichen Sie gegebenenfalls die Handreichung aus dem WeNoM-Handbuch dieser Dokumentation weiter. Das WeNoM-Handbuch ist über die Kopfzeile hier verlinkt.
-
-Um einen Zwischen- oder Endstand der Daten wieder zurück in Ihren SVWS-Server im Verwaltungsnetz zu spielen, klicken Sie auf `Herunterladen`. Hierbei werden die eingebenen Daten zurückgespielt.
-
-An dieser Stelle lassen sich auch die unterschiedlichen **Bemerkungen** eintragen.
+Um einen Zwischen- oder Endstand zurück in Ihren SVWS-Server zu holen, klicken Sie auf `Herunterladen`. Auch die verschiedenen **Bemerkungen** lassen sich auf diesem Weg erfassen.
 
 ::: tip Die neuesten Einträge werden behalten
-Wurden in der Zwischenzeit Daten im Verwaltungsnetz und auf dem WeNoM verändert, wird ein Zeitstempel verglichen und der neueste Eintrag wird übernommen.
+Wurden Daten zwischenzeitlich sowohl im Verwaltungsnetz als auch im WeNoM geändert, wird anhand eines Zeitstempels der jeweils neueste Eintrag übernommen.
 :::
-
-Sollen im Anschluss an den Noteneintrag alle Daten auf dem WebNotenManager entfernt werden, können Sie `Den Löschdialog öffnen...`. Bei diesem können Sie wählen, ob alle - Sek I wie Sek II - Daten des Lernabschnitts entfernt werden oder ob auch alle Benutzerdaten, also die Lehrkräfte, mit gelöscht werden.
 
 ::: tip Das Ende des Noteneintrags sollte eindeutig sein
-Setzen Sie ein Enddatum für den Noteneintrag oder entfernen Sie die Möglichkeit zum Noteneintrag zum Ende des vorgesehenen Zeitraumes, damit "verspätete" Noten nicht noch nach der letzen Synchornisierung nachgetragen werden und unberücksichtigt bleiben.
+Setzen Sie ein Enddatum oder sperren Sie den Noteneintrag zum Ende des Zeitraums. Sonst können "verspätete" Noten nach der letzten Synchronisierung eingetragen werden und bleiben unberücksichtigt.
 :::
 
-## Eintragen über SchILD-NRW 3
-
-SchILD-NRW 3 bietet viele nützliche Funktionen zum Ein- und Nachtragen von Noten und Fehlstunden. Ebenso werden das **Konferenz- und Zeugnisdatum** über SchILD-NRW-3 per Gruppenprozess bei den Schülerinnen und Schülern eingetragen.
-
-Auch Ausschulungen von Abgängern und Abschlüssen lassen sich mit SchILD vornehmen.
-
-Konsultieren Sie hierzu den folgenden Artikel und die Artikel in der Dokumentation zu SchILD-NRW 3.
-
-### Für Wiederholer 
-
-Ebenso können in SchILD-NRW 3 bei Wiederholern schon im Reiter Schüler und dort in den Leistungsdaten die neue **Folgeklasse** eingetragen werden, daher kann ein Schüler von der Q1 in die Q1 gehen. Beim Schuljahreswechsel würde hier die Zurodnung automatisch vorgenommen werden.
+Sollen nach dem Noteneintrag alle Daten auf dem WeNoM entfernt werden, klicken Sie auf `Den Löschdialog öffnen...`. Dort wählen Sie, ob nur die Daten des Lernabschnitts (Sek I und Sek II) oder auch alle Benutzerdaten, also die Lehrkräfte, gelöscht werden.
 
 ---
 
-Sofern Sie die Noten eingesammelt und eingetragen haben, fahren Sie mit dem Artikel zu Bemerkungen und Projektkursen fort.
+Für das Nachtragen von Noten und Fehlstunden, das Setzen von Konferenz- und Zeugnisdatum und weitere Gruppenprozesse fahren Sie mit dem Artikel zum Eintrag über SchILD-NRW 3 fort.

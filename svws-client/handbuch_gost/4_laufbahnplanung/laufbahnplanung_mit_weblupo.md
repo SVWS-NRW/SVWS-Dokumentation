@@ -1,113 +1,79 @@
 # Laufbahnplanung mit WebLuPO
 
-Sie können Laufbahnplanungen von Schülern auch mit dem externen Programm **WebLuPO** durchführen lassen. WebLuPo nutzt die gleiche Laufbahnwahl-Oberfläche, die hier in diesem Artikel besprochen wurde.
+Laufbahnplanungen können Schülerinnen und Schüler auch mit dem externen Programm **WebLuPO** durchführen. WebLuPO nutzt dieselbe Oberfläche für die Laufbahnwahl wie der SVWS-Client.
 
-![Handbuch WebLuPO](./graphics/client_laufbahnplanung_handbuchweblupo.png "Das Handbuch zu WebLuPO finden Sie im Kopf dieser Dokumentation.")
+![Handbuch WebLuPO](./graphics/client_laufbahnplanung_handbuchweblupo.png "Das Handbuch zu WebLuPO ist Teil der SVWS-Dokumentation.")
 
-Schauen Sie hierzu in das im Kopf dieser Dokumentation verlinkte **Handbuch zu WebLuPO**.
+Die Bedienung von WebLuPO beschreibt das eigene **Handbuch zu WebLuPO** in der SVWS-Dokumentation. Hier im Handbuch der Oberstufenkoordination geht es um den Export und Import der WebLuPO-Dateien im SVWS-Client und um die anschließende Kontrolle der Laufbahnwahlen in der App Oberstufe.
 
-Hier im Handbuch der Oberstufenkoordination folgt in Kürze der Im- und Export von WebLuPO-Datein im SVWS-Client, um anschließend in der App Oberstufe die Laufbahnwahlen zu sichten und zu kontrollieren.
+WebLuPO ist ein im Browser aufrufbares Werkzeug für die **L**a**u**fbahn**p**lanung in der **O**berstufe. Sie können es im pädagogischen Netz betreiben oder über das Internet erreichbar machen. Es werden keine Daten an einen Server geschickt; alles wird lokal auf dem jeweiligen Rechner verarbeitet. Der Vorteil: Es gibt keine Datenschutzbedenken bezüglich eines Servers. Der Nachteil: Die Laufbahnwahldateien müssen verteilt und wieder eingesammelt werden.
 
-Bei WebLuPO handelt es sich über ein mit einem Browser aufrufbares Werkzeug für die **L**aufbahn **u**nd **P**lanung in der **O**berstufe. Sie können WebLuPO im pädagogischen Netz laufen lassen oder auch über das Internet erreichbar machen. Es werden keine Daten zu einem Server geschickt, sondern nur lokal auf einem Client verarbeitet.
+Es gibt mehrere Möglichkeiten, mit WebLuPO zu arbeiten:
 
-Der Vorteil hier ist, dass es keine Datenschutzbedenken bezüglich des Servers gibt - der Nachteil hingegen ist, dass die Laufbahnwahlen verteilt und wieder eingesammelt werden müssen.
+* **Gar nicht.** Finden die Beratungen in der Schule an überwachten Rechnern mit Zugang zum Verwaltungsnetz statt – etwa im Beratungsbüro, im Lehrerzimmer der Sek II oder im Koordinationsbüro –, können Sie direkt am SVWS-Client beraten und müssen kein WebLuPO betreiben.
+* **WebLuPO über das Internet.** Die Schülerinnen und Schüler wählen von zu Hause aus. Die Laufbahnwahldateien (.lp-Dateien) werden auf einem datenschutzkonformen Weg verteilt, eingesammelt und wieder in den SVWS-Client eingelesen. Vorteil: Die Schülerinnen und Schüler können sich in Ruhe mit der Wahl beschäftigen. Nachteil: Verteilen und Einsammeln müssen organisiert und die Nutzung von zu Hause unterstützt werden.
+* **WebLuPO im Computerraum.** WebLuPO läuft im pädagogischen Netz oder im Internet, und die 10er-Klassen oder kleinere Gruppen wählen gemeinsam mit den Jahrgangskoordinationen. Vorteil: Die .lp-Dateien liegen an einem festen Speicherort im Computerraum und lassen sich leicht einsammeln.
 
-Es gibt mehrere Möglichkeiten, mit WebLuPO zu arbeiten
-
-* **Gar nicht**. Führen Sie die Beratungen in der Schule zusammen mit den Schülerinnen und Schülern in einem Beratungsbüro, dem Lehrerzimmer Sek II an Rechnern oder dem Koordinatorenbüro aus, wo überwachte Rechner mit Zugang zum Verwaltungsnetz stehen, können Sie die Beratungen direkt am SVWS-Client durchführen. Sie müssen somit kein WebLuPO betreiben.
-* Die Schülerinnen und Schüler verwenden WebLuPO von zu Hause aus. Machen Sie **WebLuPO über das Internet** zugänglich und nutzen Sie einen datenschutzkonformen Weg, die *Schüler-Web-LuPO-Dateien* (.lp-Dateien) zu verteilen und einzusammeln, werden die Wahlbögen im Anschluss wieder im SVWS-Client eingesammelt. Der Vorteil ist, dass die SuS sich in aller Ruhe mit der Wahl beschäftigen können - der Nachteil ist hingegen, dass man das Verteilen und Einsammeln organisieren und die Fern-Verwendung supporten muss.
-* Die Verwendung von **WebLuPO im Computerraum**. Sie installieren WebLuPO im pädagogischen Netz oder im Internet und greifen 10er-klassenweise oder mit kleineren Gruppen, zum Beispiel halbe Klassen, auf WebLuPO zu und führen dann zusammen mit Jahrgangskoordinatoren die Wahlen durch. Der Vorteil hier ist, dass die .lp-Dateien an einem festen Speicherplatz im Computerraum liegen und dort auch wieder auflaufen und leicht zur Weiterarbeit eingesammelt werden können.
-
-Nutzen Sie die obigen Wege alleine oder in Kombination oder andere Möglichkeiten so, wie es an Ihrer Schule sinnvoll erscheint.
-
-:::tip Dateiendungen und MS Windows
-Hier im Handbuch werden die Schüler-Laufbahnwahldateien als ".lp"-Datei bezeichnet. Beachten Sie, dass MS Windows per Standard Dateiendungen ausblendet, Sie diese also nicht sehen.
-
-WebLuPO selbst läuft im Browser und setzt somit kein MS Windows voraus.
-:::
-
-![Schalter Laufbahnwahlbogen und Hilfe](./graphics/client_laufbahnplanung_laufbahnwahlbogen.png "Die Schaltflächen oben links sollten nicht übersehen werden.")
-
-Abschließend finden sich oben rechts zwei Schaltflächen:
-
-Über **Laufbahnwahlbogen** wird ein druckbarer Wahlbogen als .pdf-Datei generiert. Dieser fasst die Laufbahn wie beraten zusammen und behinhaltet ebenfalls die sehr wichtigen Felder für **Unterschriften**.
-
-:::tip Lassen Sie sich wichtige Meilensteine der Laufbahnberatung unterschreiben
-Werden wichtige Meilensteine der Laufbahnwahl erreicht, könnte es empfehlenswert sein, sich die jeweiligen Laufbahnwahlbögen unterschreiben zu lassen. Zeitpunkte hierfür könnte die abschließende Wahl zur EF sein, dann die Wahl der Leistungskurse in der Q-Phase oder der Abiturfächer.
-
-Mitunter fallen auch individuelle Beratungsprozesse an, bei denen darüber nachgedacht werden kann, eine Bemerkung einzutragen und sich den Bogen ebenfalls noch einmal unterschreiben zu lassen. Mitunter werden Laufbahnen gewünscht und trotz Beratung angestrebt, die eine erhebliche Arbeitsbelastung darstellen.  
-
-Weisen Sie die Schülerinnen und Schüler eventuell auch darauf hin, selbst ihre Wahlen - auch die Mündlichkeit und Schriftlichkeit - zu kontrollieren und die Laufbahnwahlbögen weiterhin im Blick zu haben.
-:::
-
-Der Knopf **Hilfe** bietet eine zusammenfassende Übersicht über den aktuellen Tab zur Laufbahnwahl.
+Nutzen Sie diese Wege einzeln, kombiniert oder anders – so, wie es an Ihrer Schule sinnvoll ist.
 
 ## WebLuPO-Dateien erzeugen
 
-Um die WebLuPO-Datei für eine Person zu exporieren und später wieder einzulesen, gehen Sie vor, wie hier oben beim Schalter **Exportieren** und **Importieren** beschrieben. Für einen kompletten Jahrgang nutzen Sie einen besseren Weg:
+Wie Sie die Datei für eine einzelne Person exportieren und wieder einlesen, beschreibt der Abschnitt „Schalter und Funktionen“ im Artikel zur Laufbahnplanung. Für einen kompletten Jahrgang gibt es einen besseren Weg:
 
 ![App Oberstufe, Laufbahnen exportieren](./graphics/client_laufbahnplanung_oberstufe_export.png "Exportieren Sie alle Laufbahnwahlbögen eines Abitur-Jahrgangs.")
 
-Gehen Sie über die `App Oberstufe`, dann wählen Sie Ihren gewünschten **Abiturjahrgang**.
+Öffnen Sie die **App Oberstufe** und wählen Sie den gewünschten **Abiturjahrgang**. Klicken Sie im **Tab Laufbahnen** auf `Exportiere alle`.
 
-Klicken Sie im **Tab Laufbahnen** auf `Exportiere alle`.
+Es wird eine gepackte Datei mit allen Laufbahnwahlen erzeugt, die Sie über Ihren Browser speichern. Standardmäßig heißt sie `Laufbahnplanungen.zip`; Sie können sie umbenennen, etwa indem Sie Abiturjahrgang und Jahrgang ergänzen. Anschließend entpacken Sie die Datei.
 
-Es wird eine gepackte Datei mit allein Laufbahnwahlen generiert, die Sie über die Download-Mechanik Ihres Browsers speichern. Per Standard heißt die Datei `Laufbahnplanungen.zip`, die Sie noch umbenennen können, etwa, in dem Sie den Abiturjahrgang und den Jahrgang hinzufügen.
+:::tip Zip-Dateien entpacken und Dateiendungen unter Windows
+Gepackte Dateien (.zip) – hier die Laufbahnwahldateien, später auch Reports und Zeugnisanlagen – müssen vor der Verwendung entpackt werden. Unter MS Windows klicken Sie im Explorer mit der rechten Maustaste auf die Datei und wählen "Alle extrahieren...". Ein Zip-Archiv kann viele Dateien enthalten.
 
-Diese Datei können Sie im Anschluss entpacken.
+Beachten Sie, dass MS Windows Dateiendungen standardmäßig ausblendet. Sie sehen also mitunter nicht, ob im Ordner eine .zip-Datei oder schon die entpackte .lp- bzw. .rtm-Datei liegt.
 
-:::tip Entpacken Sie die Dateien
-Wie Sie dies machen, hängt vom verwendeten Betriebssystem ab. Unter MS Windows klicken Sie im Windows-Explorer mit der rechten Maustaste auf die Datei und wählen Sie "Alle Extrahieren..."
+WebLuPO selbst läuft im Browser und setzt kein MS Windows voraus.
 :::
 
-Lassen Sie nun die Fachwahlen in einem Ihnen passenden WebLuPO-Modus durchführen. Am Ende von diesem Prozess haben Sie viele WebLUPO-Wahldateien, die wieder in den SVWS-Client eingelesen werden müssen.
+Lassen Sie nun die Fachwahlen in dem für Ihre Schule passenden WebLuPO-Modus durchführen. Am Ende haben Sie viele WebLuPO-Wahldateien, die wieder in den SVWS-Client eingelesen werden müssen.
 
-## WebLuPO Schüler-Laufbahnwahldateien wieder einlesen
+## Laufbahnwahldateien wieder einlesen
 
-Im Anschluss an den Beratungs- und Wahlprozess können Sie in der **App Oberstufe** bei **Laufbahnen** auf `Importieren...` klicken.
+Klicken Sie nach dem Beratungs- und Wahlprozess in der **App Oberstufe** im **Tab Laufbahnen** auf `Importieren...`. Es öffnet sich ein Auswahldialog.
 
-Es öffnet sich ein Auswahldialog.
-
-Typischerweise können Sie die oberste Datei einmal anklicken, dann scrollen sie nach unten, halten `SHIFT` gedrückt und klicken die unterste Datei an. Dann haben Sie alle Dateien ausgewählt. Bestätigen Sie die Auswahl und die Dateien werden eingelesen.
-
-Alternativ halten Sie `STRG` gedrückt und wählen Sie alle Dateien einzeln an, die Sie nun importieren möchten.
-
-Die Laufbahnwahlen sind nun im SVWS-Client eingelesen und können weiterverarbeitet werden.
+Klicken Sie die oberste Datei an, scrollen Sie nach unten, halten Sie `SHIFT` gedrückt und klicken Sie die unterste Datei an. Damit sind alle Dateien ausgewählt. Alternativ halten Sie `STRG` gedrückt und wählen die gewünschten Dateien einzeln an. Bestätigen Sie die Auswahl; die Dateien werden eingelesen und können im SVWS-Client weiterverarbeitet werden.
 
 ## Laufbahnplanung abschließen
 
-Um den Wahlprozess der Laufbahnen abzuschließen, müssen Sie alle Laufbahnen kontrollieren. Gehen Sie hierzu in der **App Oberstufe** in den **Tab Laufbahnen**.
+Um den Wahlprozess abzuschließen, kontrollieren Sie alle Laufbahnen in der **App Oberstufe** im **Tab Laufbahnen**. Achten Sie darauf, den richtigen Abiturjahrgang auszuwählen.
 
-Achten Sie darauf, den jeweils zu bearbeitenden Abiturjahrgang auszuwählen.
+Beheben Sie alle Fehler und prüfen Sie, ob alle Beratungen abgeschlossen sind. Auch später hinzugekommene Schülerinnen und Schüler brauchen gültige Laufbahnen.
 
-Finden Sie alle Fehler, prüfen Sie, ob alle Beratungsprozesse abgeschlossen sind. Ebenso sind auch noch später hinzugekommene Schüler mit gültigen Laufbahnen zu versehen. 
-
-:::tip Jahrgang 10
-Im Jahrgang 10 haben Sie mitunter noch Schüler in der Übersicht, die nicht in die gymnasiale Oberstufe weitergehen. Dies ist besonders an Gesamtschulen der Fall. Klickne Sie hier auf den Schalter **Nur mit Fachwahlen**, dann werden alle Personen ausgefiltert, die keine Laufbahn gewählt haben - also grundsätzlich 10er, die nicht in die GOSt gehen werden. 
-:::
-
-Wie im Tipp oben ausführt, können Sie die Schülerliste weiter filtern:
+Die Schülerliste lässt sich filtern:
 
 ![Filtern Sie die Schülermenge](./graphics/client_laufbahnplanung_gost_filter.png "Filtern Sie die Schülermenge.")
 
-Zusätzlich zum oben erwähnten Filter können Sie die Personen auf Schülerinnen und Schüler reduzieren, indem Sie über **Nur Fehler** nur die mit Fehlern anzeigen lassen. Alternative können Sie **Externe Schüler** ausblenden oder nur **Neuaufnahmen** anzeigen lassen.
+* **Nur mit Fachwahlen** blendet alle aus, die keine Laufbahn gewählt haben. Das ist besonders im Jahrgang 10 an Gesamtschulen nützlich, wo noch Schülerinnen und Schüler in der Übersicht stehen, die nicht in die gymnasiale Oberstufe wechseln.
+* **Nur Fehler** zeigt nur Laufbahnen mit Fehlern an.
+* Außerdem können Sie **Externe Schüler** ausblenden oder nur **Neuaufnahmen** anzeigen lassen.
 
 ## Fachwahlen sichten und Entscheidungen treffen
 
-Werfen Sie an dieser Stelle schon einen Blick in die **Zusammenfassung der Fachwahlen**.
+Werfen Sie nun einen Blick in die **Zusammenfassung der Fachwahlen**.
 
 ![Fachwahlen](./graphics/client_laufbahnplanung_fachwahlen.png "Die Fachwahlen lassen einen guten Überblick zu.")
 
-In dieser Tabelle werden alle aufgelistet. Jede Spalte zeigt erst die *Teilnehmer eines GKs*, dann die *Zahl der Schriftlichkeit* in diesen GKs. Für die Q-Phase werden hierzu noch die *LK* gerechnet. In der letzten Spalte sehen Sie eine Übersicht über die *Abiturfächer*.
+Die Tabelle listet alle Fächer auf. Jede Spalte zeigt zuerst die *Teilnehmenden eines GK*, dann die *Zahl der schriftlichen Belegungen*. Für die Q-Phase kommen die *LK* hinzu. Die letzte Spalte gibt einen Überblick über die *Abiturfächer*.
 
-Stellen Sie fest, dass sich Kurskombinationen nicht umsetzen lassen oder zeichnen sich an dieser Stelle Probleme mit dem Stundenplan oder auch dem vorhandenen Lehrpersonal ab, müssen eventuell Umwahlen beraten werden.
-
-Weiterhin lässt schon absehen, ob etwa ein Fach wie Musik bis zur Q2.2 angeboten werden muss oder ob es möglich ist, das Fach nur bis zu einem vorherigen Halbjahr laufen zu lassen.
+Lassen sich Kurskombinationen nicht umsetzen oder zeichnen sich Probleme mit dem Stundenplan oder dem vorhandenen Lehrpersonal ab, müssen eventuell Umwahlen beraten werden. Außerdem lässt sich schon absehen, ob ein Fach wie Musik bis zur Q2.2 angeboten werden muss oder nur bis zu einem früheren Halbjahr laufen kann.
 
 :::tip Ziele
-Das Ziel ist an dieser Stelle, zum einen eine Fachwahl für einen Jahrgang vorliegen zu haben, die sich tatsächlich in der Schule planen lässt. Sprechen Sie hierzu mit der Stundenplan-Erstellung oder anderen beteiligten Personen. Entscheidungen sind unter Umäständen mit der Schulleitung abzustimmen.
+Das erste Ziel ist eine Fachwahl für den Jahrgang, die sich an der Schule tatsächlich planen lässt. Sprechen Sie dazu mit den Verantwortlichen für den Stundenplan und anderen Beteiligten; Entscheidungen sind unter Umständen mit der Schulleitung abzustimmen.
 
-Das andere Ziel ist, dass jeder Schüler und jede Schüler mindestens eine garantiert gültige Laufbahn bis zum Abitur hat und über diese informiert ist.
+Das zweite Ziel ist, dass jede Schülerin und jeder Schüler mindestens eine garantiert gültige Laufbahn bis zum Abitur hat und darüber informiert ist.
 
-Eventuell sind auch Zielsetzungen des Schulkonzepts als wesentlicher Faktor zu beachten.
+Eventuell sind auch Ziele des Schulkonzepts als wesentlicher Faktor zu beachten.
 :::
+
+---
+
+Sind alle Fachwahlen eingegangen und kontrolliert, können Sie für den Jahrgang eine **Blockung** berechnen, die dem neuen Stundenplan zugrunde liegt.

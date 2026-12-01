@@ -1,53 +1,37 @@
 # Klausurplanung
 
-Im SVWS-Client ist die Funktionalität enthalten, einen Klausurplan berechnen zu lassen.
+Der SVWS-Client kann einen Klausurplan berechnen. Sind die Kurswahlen mit ihren Schriftlichkeiten, Leistungskursen und Abiturfächern erfasst und ist die Blockung in die Leistungsdaten der Schülerinnen und Schüler übertragen, liegen in der Datenbank alle Informationen dafür vor.
 
-Nach den Kurswahlen und der Wahl von Schriftlichkeiten von Kursen - und Leistungskursen oder Abiturfächern - und dem Übertragenn einer in die Leistungsdaten der Schülerinnen und Schülerinnen liegen in der Datenbank alle Informationen vor, einen Klausurplan zu rechnen.
+Dieser Artikel gibt einen Überblick. Die ausführliche Anleitung finden Sie in den Artikeln zur Klausurplanung (App Oberstufe, Tab Klausurplanung) in der Dokumentation zum SVWS-Client.
 
-In diesem Artikel wird eine Übersicht beschrieben, anschließend sind im Inhaltsverzeichnis die Artikel zur Klausurplanung verlinkt.
+:::tip Klausurplanung und gKL
+Für Jahrgänge nach der APO GOSt (2027) müssen Klausuren, in denen gleichwertige komplexe Leistungsnachweise möglich sein sollen, schon **vor** der Laufbahnwahl angelegt werden. Das Vorgehen beschreibt Kapitel IV im Artikel zu den gKL.
+:::
 
 ## Vorbereitungen
 
-Für die Planung von Klausuren werden erst für jedes Fach in einem Lernabschnitt und dem zugehören Quartal **Allgemeine Vorgaben** erstellt. Diese behinhalten auch die Klausurdauern.
+Zuerst werden für jedes Fach eines Lernabschnitts und das zugehörige Quartal **Allgemeine Vorgaben** erstellt. Sie enthalten auch die Klausurdauern. Für hypothetische Französischklausuren in der EF.1 im 1. Quartal könnten das zum Beispiel sein:
 
-Zum Beispiel könnten für die EF.1 im 1. Quartal die Rahmenbedingungen 
 * Klausurdauer 90 Minuten
 * Auswahlzeit 0 Minuten
-* Mit Audioteil
-für hypothetische Französisch-Klausuren festgeschrieben werden.
+* mit Audioteil
 
-Im Anschluss weisen Sie die Vorgaben einer **konkreten Jahrgangsstufe** zu. Wie auch schon bei den Vorlagen für das Blocken können diese nun für den konkreten Abiturjahrgang angepasst werden.
+Anschließend weisen Sie die Vorgaben einer **konkreten Jahrgangsstufe** zu. Wie bei den Vorlagen für Fächer und Beratung (Kapitel II) können sie dann für den konkreten Abiturjahrgang angepasst werden.
 
-Beachten Sie, dass es für die spätere Planung der Klausurräume empfehlenswert ist, zumindest die vorgesehenen **Räume** in ihrem Katalog mit der maximalen Personenanzahl einzupflegen.
+Für die spätere Raumplanung sollten Sie zumindest die vorgesehenen **Räume** mit ihrer maximalen Personenzahl im Katalog einpflegen.
 
-Ebenso nützlich ist es, einen **Stundenplan** anzulegen oder aus einem anderen Programm zu importieren, da der Klausurenwerkzeug anzeigen kann, welche anderen Kurse durch die Klausur ausfallen beziehungsweise wie viele Personenen in parallel stattfindenden Kursen fehlen werden.
+Ebenfalls nützlich ist ein **Stundenplan**, den Sie anlegen oder aus einem anderen Programm importieren. Dann zeigt die Klausurplanung an, welche anderen Kurse durch eine Klausur ausfallen bzw. wie viele Personen in parallel stattfindenden Kursen fehlen.
 
-## Klausurplanung
+## Ablauf der Klausurplanung
 
-Die eigentliche Klausurplanung findet im **Tab Schienen** statt. 
+In den Tabs der Klausurplanung werden *Zuordnungen per Drag & Drop* vorgenommen. Wählen Sie einen Termin an, erhalten Sie *Hinweise und Fehler*, zum Beispiel wenn jemand in einer Woche zu viele Klausuren schreibt.
 
-Lesen Sie für die detaillierte Erläuterung bitte die im Inhaltsverzeichnis folgenden Artikel.
+* Im **Tab Schienen** findet die eigentliche Planung statt: Die Klausuren werden möglichen **Terminen** zugeordnet. Diese "Termine" sind zunächst nur geplante Terminblöcke mit Kursen, aber noch ohne konkretes Datum. Beim *automatischen Blocken* können Sie zum Beispiel wählen, ob GK und LK getrennt bleiben oder ob Klausuren mit *"gleichem Fach und gleicher Lehrkraft"* im selben Terminblock geplant werden.
+* Im **Tab Kalender** sind die geblockten Termine nach Kalenderwochen (KW) aufgeteilt. Ist ein Stundenraster bzw. Stundenplan hinterlegt, werden die Termine in diese Struktur eingefügt. Verschieben Sie die Klausuren per Drag & Drop in die gewünschten Kalenderwochen.
+* Unter **Räume und Startzeiten** fügen Sie die im Schulkatalog definierten Räume hinzu und verteilen die Klausurtermine – auch automatisch – auf diese Räume. Startzeiten aus dem Stundenraster können Sie mit abweichenden Zeiten überschreiben.
+* Der **Tab Detailplan** zeigt eine tabellarische Übersicht der Planung.
+* Klausurversäumnisse erfassen Sie beim Schüler – in der **App Schüler** im **Tab Klausuren** über das blaue Symbol als `Nicht mitgeschrieben` – oder über den Klausurtermin. Im **Tab Nachschreiber** planen Sie anschließend Nachschreibtermine: Sie legen neue Termine an oder lassen einen späteren Haupttermin zu.
+* Der **Tab Nachschreibplan** zeigt diesen Plan als Übersicht.
+* Der **Tab Fehler & Hinweise** listet Verstöße gegen harte Regeln, die behoben werden müssen, sowie Hinweise, die teils wie Fehler zu beheben sind oder nach Prüfung akzeptiert werden können.
 
-Klausurplanung folgt dieser Struktur:
-
-In den unterschiedlichen Tabs werden *Zuordnungen durch Drag & Drop* vorgenommen. Ebenso bekommen Sie bei einer Anwahl eines Termins *Hinweise und Fehler* angezeigt, zum Beispiel ob jemand in einer Woche zu viele Klausuren schreibt. 
-
-* Im **Tab Schienen** werden die zu planenden Klausuren zu möglichen Klasur-**Terminen** zugeordnet. Diese "Termine" sind an dieser Stelle bislang nur "geplante Terminblöcke", denen zwar Kurse hinzugefügt werden, die jedoch noch keinem konkreten Datum zugeordnet sind. Sie können beim *automatischen Blocken* zum Beispiel wählen, ob GKs und LKs getrennt bleiben oder ob Klausuren mit *"gleichem Fach und gleicher Lehrkraft"* auch im gleichen Terminblock geplant werden soll.
-
-* Im **Tab Kalender** sind die gerade geblockten Termine in einer nach Kalenderwochen (KW) aufgeteilten Übersicht eingetragen. Wurde ein Stundenraster/Stundenplan hinterlegt, werden die Termine in dieser Struktur angelegt. Planen Sie Klausuren durch Drag & Drop in unterschiedliche Kalenderwochen ein.
-
-* Unter **Räume und Startzeiten** können Sie in Ihrem Schulkatalog definierte Räume zum Klausurschreiben hinzufügen und dann die KLausurtermine auf diese Räume verteilen. Dies geht auch automatisch. Sie können weiterhin vom aus dem Stundenraster hervorgehende Startzeiten mit abweichenden Startzeiten überschreiben.
-
-* Der **Tab Detailplan** zeigt eine tabellarische Übersicht der Planungen an.
-
-* Erfassen Sie Klausurversäumnisse direkt beim Schüler oder über den Klausurtermin und sie können anschließend über den **Tab Nachschreiber** Nachschreibetermine planen. Sie können neue Termine anlegen oder einen späteren Haupttermin zulassen. Sie können eine verpasste Klausur in der **App Schüler** und dort im **Tab Klausur** über das blaue Icon als `Nicht mitgeschrieben` markieren.
-
-* Im folgenden **Tab Nachschreibplan** wird dieser Nachschreibplan als Übersicht angezeigt.
-
-* Der letzte **Tab Fehler & Hinweise** gibt eine Übersicht über Fehler, die gegen Harte Regeln verstoßen und die geändert werden müssen. Ebenso werden Hinweise angezeigt, die teilweise wie Fehler zu beseitigen sind oder nach einer Prüfung akzeptiert werden können.
-
-In der gesamten **App Klausurplanung** steht oben rechts die Möglichkeit zur Verfügung, eine druckbare Datei der gewählten Klausurplanung zu erstellen.
-
----
-
-Lesen Sie im Inhaltsverzeichnis folgend die Detailartikel zur Klausurplanung.
+In der gesamten Klausurplanung können Sie oben rechts eine druckbare Datei der gewählten Planung erstellen.

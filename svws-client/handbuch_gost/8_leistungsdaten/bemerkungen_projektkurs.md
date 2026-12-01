@@ -1,50 +1,36 @@
 # Zeugnisbemerkungen, Versetzungsberechnungen und Projektkurstitel
 
-Es folgen weitere Vorbereitungen zur Zeugniserstellung, wie das Eintragen von Zeugnisbemerkgungen, das Ausführen von Versetzungs- und Abschlussberechnungen oder das Erfassen von Projektarbeitstiteln.
+Vor dem Zeugnisdruck folgen weitere Vorbereitungen: Zeugnisbemerkungen eintragen, Versetzungs- und Abschlussberechnungen ausführen und Projektkurstitel erfassen. Alle Arbeiten in diesem Artikel werden in SchILD-NRW 3 ausgeführt.
 
-## Zeugnisbemerkungen 
+## Zeugnisbemerkungen
 
-Sofern noch nicht beim Noteneinsammeln geschehen, können Sie im Anschluss Bemerkungen zum **Außerunterrichtlichen Engagement** setzen. Solche Bemerkungen können als **Floskel** im entsprechend benannten **Katalog** hinterlegt werden.
+Sofern nicht schon beim Noteneinsammeln geschehen, setzen Sie nun die Bemerkungen zum **außerunterrichtlichen Engagement**. Solche Bemerkungen können als **Floskeln** im entsprechenden **Katalog** hinterlegt werden.
 
 ## Versetzungs- und Abschlussberechnungen
 
-Die folgenden Arbeiten werden in SchILD-NRW 3 ausgeführt.
-
-Zeugnisbemerkungen zu einer Versetzung und vergleichbar werden automatisch erzeugt, wenn Sie in SchILD-NRW 3 in **Schüler ➔ Akt. Halbjahr ➔ Leistungsdaten** die `Versetzungs- und Abschlussberechnung` anklicken.
+Klicken Sie unter **Schüler ➔ Akt. Halbjahr ➔ Leistungsdaten** auf `Versetzungs- und Abschlussberechnung`. Dabei werden auch die passenden Zeugnisbemerkungen zur Versetzung erzeugt.
 
 ![Versetzungs- und Abschlussberechnung](./graphics/schild3_versetzungs-abschlussberechnung.png "Stoßen Sie individuell die Berechnungen zu Versetzung und Abschluss an.")
 
-Im Reiter *Protokoll zur Versetzungs- und Abschlussberechnung* finden Sie eine Zusammenfassung der Berechnungen. Diese sind im Falle einer nicht erreichten Versetzung oder, hauptsächlich ist dies in der Sekundarstufe I an Gesamtschulen interessant, für die diversen Abschlüsse am Ende der 10 in der SI aufschlussreich.
+Der Reiter *Protokoll zur Versetzungs- und Abschlussberechnung* fasst die Berechnungen zusammen. Das ist vor allem bei einer nicht erreichten Versetzung aufschlussreich (und in der Sekundarstufe I an Gesamtschulen für die Abschlüsse am Ende der 10).
 
-Sie finden das Ergebnis unterhalb der Leistungsdaten im Bereich **Zeugnis/Abschluss** und dann in den Feldern **Vers. Vermerk** und **Abschluss**.
+Das Ergebnis steht unterhalb der Leistungsdaten im Bereich **Zeugnis/Abschluss** in den Feldern **Vers. Vermerk** und **Abschluss**. Für die Oberstufe ist wichtig, dass hier auch der **schulische Teil der Fachhochschulreife (FHR)** angezeigt wird. Er kann frühestens im 2. Halbjahr der Q1 erreicht werden, wenn die Leistungen in zwei aufeinanderfolgenden Halbjahren den Kriterien entsprechen. Berechnet wird die FHR allerdings im eigenen Reiter **FHR** (siehe den folgenden Artikel), die Abiturdaten im Reiter **Abitur** (Kapitel X).
 
-![Zusammenfassung unterhalb der Leistungsdaten](./graphics/schild3_abschlussberechnung_ergebnisse.png "Die Ergenisse von Versetzungs- und Abschlussberechnungen werden unterhalb der Leistungsdaten anzeigt.")
+![Zusammenfassung unterhalb der Leistungsdaten](./graphics/schild3_abschlussberechnung_ergebnisse.png "Die Ergebnisse von Versetzungs- und Abschlussberechnungen werden unterhalb der Leistungsdaten angezeigt.")
 
-Für die Oberstufe hihngegen ist relevant: es wird hier der **schulische Teil der Fachhochschulreife (FHR)** mit angezeigt, der ab dem 2. Halbjahr der Q1 erstmalig erreicht werden kann und ansonsten ausgewiesen wird, wenn die Leistungen in zwei aufeinanderfolgenden Halbjahren den Kriterien entsprechen.
+Hier sehen Sie auch, ob das Datum der **Zeugniskonferenz** und der **Zeugnisausgabe** gesetzt ist (siehe „Konferenz- und Zeugnisdatum setzen“ im vorigen Artikel). Die Einträge lassen sich auch manuell überschreiben.
 
-::: tip Berechnung FHR und Abiturdaten
-Die Berechnung des FHR und der Abiturdaten findet **nicht** über die Versetzungs- und Abschlussberechnung statt, sondern wird in den eigenen Reitern **FHR** beziehungsweise **Abitur** angestoßen.
+Für eine ganze Schülergruppe führen Sie die Berechnung über **Gruppenprozesse ➔ Lernabschnitte, Versetzung ➔ Versetzungs-/Abschluss-Berechnung** aus. Dabei werden zuvor gemachte manuelle Änderungen überschrieben.
 
-Werden diese Reiter nicht bei **Schüler** angezeigt, müssen Sie im Schülercontainer *ausschließlich* auf Personen der Q-Phase gefiltert haben.
-:::
-
-An dieser Stelle können Sie auch ein gesetztes Datum für die **Zeugniskonferenz** und die **Zeugnisausgabe** einsehen beziehungsweise bemerken, dass diese Daten noch nicht zugewiesen wurden.
-
-Diese Einträge können Sie auch manuell überschreiben.
-
-![Versetzungsberechnungen per Gruppenprozess](./graphics/schild3_versetzungsberechnung_gruppenprozess.png "Lassen Sie diese Berechungen per Gruppenprozess für eine Schülerauswahl ausführen.")
-
-Diese Berechnungen lassen sich über **Gruppenprozesse ➔ Lernabschnitte, Versetzung** und dann über einen Klick auf `Versetzungs-/Abschluss-Berechnung` für die Auswahl im ganzen Schülercontainer durchführen lassen.
-
-Hierbei werden eventuell zuvor gemachte manuelle Änderungen wieder überschrieben.
+![Versetzungsberechnungen per Gruppenprozess](./graphics/schild3_versetzungsberechnung_gruppenprozess.png "Lassen Sie diese Berechnungen per Gruppenprozess für eine Schülerauswahl ausführen.")
 
 ## Projektkurse eintragen
 
-Im **Katalog ➔ Kurse** können Sie auf die Kurse des passenden Jahrgangs filtern und dann als **Zeugnisbezeichnung** den Titel des Projektkurses vergeben.
+### Titel des Projektkurses
+
+Filtern Sie im **Katalog ➔ Kurse** auf die Kurse des passenden Jahrgangs und Lernabschnitts und vergeben Sie als **Zeugnisbezeichnung** den Titel des Projektkurses. Oft liegt der Kurs in einem früheren Lernabschnitt – etwa wenn Sie zum Abitur auf die damalige Q1 filtern.
 
 ![Filtern Sie auf einen Projektkurs](./graphics/schild3_projektkurstitel_filter.png "Erzeugen Sie eine Zeugnisbezeichnung für Projektkurse. Filtern Sie erst auf die Kurse des Jahrgangs.")
-
-Nachdem Sie auf einen Jahrgang in einem Lernabschnitt gefiltert haben, können Sie eine **Zeugnisbezeichnung** für einen Projektkurs vergeben. Dieser Kurs ist häufig ein vorherigen Lernabschnitt, wenn Sie etwa zum Abitur auf die damalige Q1 filtern.
 
 ![Projektkurs Zeugnisbezeichnung](./graphics/schild3_projektkurs_zeugnisbezeichnung.png "Erzeugen Sie die Zeugnisbezeichnung für Projektkurse.")
 
@@ -52,38 +38,24 @@ Achten Sie darauf, dass die Zeugnisbezeichnungen in das vorgesehene Feld auf Ihr
 
 ### Thema der Projektkursarbeit
 
-Das auf Leistungsübersichten ausgegebene **Thema des Projektkurses** setzen Sie individuell bei jedem Schüler und jeder Schülerin. Sie können das Thema dieser **Projektkursarbeit** nicht direkt im Reiter **Schüler ➔ Abitur** eintragen, sondern müssen den Umweg über die **Fachbezogenen Leistungsbemerkungen** gehen.
+Das **Thema der Projektkursarbeit**, das auf Leistungsübersichten und dem Abiturzeugnis erscheint, setzen Sie individuell für jede Schülerin und jeden Schüler. Es lässt sich nicht direkt im Reiter **Schüler ➔ Abitur** eintragen, sondern nur über das **fachbezogene Bemerkungsfeld**. Dieses muss in den globalen Einstellungen aktiviert sein (siehe „Globale Einstellungen in SchILD-NRW 3“ im Artikel „Leistungsdaten einholen“).
 
-![Fachbezogenes Bemerkungsfeld](./graphics/schild3_pjk_fachbez_aktivieren.png "Aktivieren Sie das Fachbezogene Bemerkungsfeld, um Projektkursthemen zu erfassen.")
-
-Gehen Sie über **Verwaltung ➔ Einstellungen ➔ Globale Einstellungen** und dort zur **Ansicht**. Setzen Sie den Haken bei *Fachbezogenes Bemerkungsfeld zeigen*.
-
-::: tip Hohe SchILD-Rechte benötigt
-Für die globalen Einstellungen werden hohe SchILD-Rechte benötigt. Wenn Sie diese Einstellungen nicht vornehmen können, bitten Sie Ihre SchILD-Administration, diese Einstellung zu setzen.
-
-An dieser Stelle können Sie auch aktivieren, dass in SchILD-NRW 3 eine Spalte für *Quartalsnoten* bei den Leistungsdaten mit angezeigt wird.
-:::
-
-Nachdem diese Einstellung vorgenommen wurde, steht bei den Schülerinnen eine weitere Spalte in den *Leistungsdaten des Aktuellen Halbjahres* zur Verfügung:
+Dann steht in den *Leistungsdaten des aktuellen Halbjahres* eine weitere Spalte zur Verfügung:
 
 ![Projektkurs-Titel setzen](./graphics/schild3_pjk_titel.png "Setzen Sie in einem Halbjahr des Projektkurses den Titel der Projektkursarbeit.")
 
-Mit einem Doppelklick in der korrekten Spalte und Zeile - *Fachbez. Leistungsentw.* und der *Projektkurs* lässt sich ein freier Text eingeben. 
+Doppelklicken Sie in der Spalte *Fachbez. Leistungsentw.* in die Zeile des *Projektkurses* und geben Sie das Thema als freien Text ein.
 
-Gehen Sie anschließend auf den Reiter **Schüler ➔ Abitur** und klicken Sie auf `Thema ermitteln`, um das Thema aus den Fachbezogenen Bemerkungen in den Reiter Abitur zu holen:
+Klicken Sie anschließend im Reiter **Schüler ➔ Abitur** auf `Thema ermitteln`, um das Thema in den Reiter Abitur zu übernehmen. Für den ganzen Jahrgang geht das auch per Gruppenprozess (siehe Kapitel X).
 
-![alt text](./graphics/schild3_projektkurs_thema_holen.png "Ermitteln Sie im Reiter Schüler ➔ Abitur das Projektkursthema aus den Fachbezogenen Leistungsbemerkungen.")
+![Thema ermitteln](./graphics/schild3_projektkurs_thema_holen.png "Ermitteln Sie im Reiter Schüler ➔ Abitur das Projektkursthema aus den Fachbezogenen Leistungsbemerkungen.")
 
-Anschließend ist das Thema für eine Ausgabe auf *Leistungsübersichten Q1.1 bis Q2.1* und dem *Abiturzeugnis* eingetragen.
+Danach wird das Thema auf den *Leistungsübersichten Q1.1 bis Q2.1* und auf dem *Abiturzeugnis* ausgegeben.
 
 ## Teilleistungen
 
-Sofern Sie in der gymnasialen Oberstufe Teilleistungen erfassen möchten, konsultieren Sie die Artikel in der Dokumentation zum SVWS-Client und in der SchILD-NRW-3-Dokumentation zu diesen.
-
-Mit Teilleistungen können Sie zum Beispiel SoMi-Noten oder die Ergebnisse von Klausuren in Ihrer Datenbank erfassen und über Reports ausgeben. Hierbei fällt auch ein Mehraufwand für die Einrichtung und das Einsammeln an.
+Mit Teilleistungen können Sie zum Beispiel SoMi-Noten oder Klausurergebnisse in Ihrer Datenbank erfassen und über Reports ausgeben. Das bedeutet zusätzlichen Aufwand bei Einrichtung und Einsammeln. Wie Teilleistungen eingerichtet werden, beschreiben die Dokumentationen zum SVWS-Client und zu SchILD-NRW 3.
 
 ---
 
-Befinden Sie sich in der Q-Phase, prüfen Sie, ob der schulische Teil der Fachhochschulreife erreicht wurde.
-
-An diese Arbeitsprozesse folgt im Anschluss das Erzeugen von Leistungsübersichten zur Beratung und für eine Konferenz.
+Befinden Sie sich in der Q-Phase, prüfen Sie als Nächstes, ob der schulische Teil der Fachhochschulreife erreicht wurde. Danach folgen die Leistungsübersichten für Beratung und Konferenz.
