@@ -1,4 +1,4 @@
-# Das Große Handbuch Oberstufenkoordination
+# Das Große Handbuch Oberstufenkoordination NRW
 
 Dieses Handbuch richtet sich an Personen, die Aufgaben der **Oberstufenkoordination (Gy)** oder **Abteilungsleitungen der gymnasialen Oberstufe (Ge)** in NRW in Gänze oder Teilen wahrnehmen.
 
@@ -9,7 +9,9 @@ Ob sich jemand erstmals einarbeitet, sich im neuen SVWS-Client orientiert oder e
 
 Dieses Handbuch wurde mit dem Stand des Releases Juli/Oktober 2026 vom SVWS-Client (1.5.1) und SchILD-NRW 3 erstellt.
 
-Alle Screenshots werden mit einem Jahrgang der bisherigen APO GOSt erzeugt. Sobald diese Jahrgänge auslaufen, werden die Screenshots und Ausführungen auf die APO GOSt (2027) umgestellt.
+Screenshots wurden mit einem Jahrgang der bisherigen APO GOSt erzeugt. Wo dies relevant wurde, sind die Screenshots und Ausführungen auf die APO GOSt (2027) erweitert worden.
+
+Erstellung Version 1.0 durch Felix Frodermann, Dezember 2026 (CC0)
 :::
 
 ## Verwendete Programme
