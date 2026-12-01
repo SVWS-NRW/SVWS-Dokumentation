@@ -126,13 +126,13 @@ In der Regel werden Grundkurse als Refernzfach belegt, soll ein Leistungskurs be
 
 Es ist zu beachten, dass ein PJK keine fachlichen Pflichtbelegungen eines Grund- oder Leistungskurses abdeckt.
 
-## Gleichwertige Komplexe Lernleistungen
+## Gleichwertige Komplexe Leistungsnachweise
 
-Lesen Sie den Artikel zu den Gleichwertigen Komplexen Lernleistungen gKl.
+Lesen Sie den Artikel zu den Gleichwertigen Komplexen Leistungsnachweisen gKl, um diese für die Laufbahnwahlen zur Verfügung zu stellen.
 
 ## Laufbahnplaung mit WebLuPO
 
-Möchten Sie WebLuPO einsetzen, lesen Sie im Anschluss den folgenden Artikel zu WebLuPO.
+Möchten Sie WebLuPO einsetzen, lesen Sie im Anschluss den im Inhaltsverzeichnis verlinkten Artikel.
 
 ---
 
