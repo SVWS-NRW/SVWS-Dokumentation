@@ -1,6 +1,8 @@
-# Bemerkungen, Versetzungsberechnungen und Projektkurstitel
+# Zeugnisbemerkungen, Versetzungsberechnungen und Projektkurstitel
 
-## Bemerkungen 
+Es folgen weitere Vorbereitungen zur Zeugniserstellung, wie das Eintragen von Zeugnisbemerkgungen, das Ausführen von Versetzungs- und Abschlussberechnungen oder das Erfassen von Projektarbeitstiteln.
+
+## Zeugnisbemerkungen 
 
 Sofern noch nicht beim Noteneinsammeln geschehen, können Sie im Anschluss Bemerkungen zum **Außerunterrichtlichen Engagement** setzen. Solche Bemerkungen können als **Floskel** im entsprechend benannten **Katalog** hinterlegt werden.
 

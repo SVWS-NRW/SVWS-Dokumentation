@@ -4,7 +4,7 @@ Grundsätzlich werden alle Bereiche des SVWS-Clients oder von SchILD-NRW 3 in de
 
 Weitere Details sind den speziellen Artikeln zu entnehmen, die über das Inhaltsverzeichnis erreicht werden können.
 
-Andere Artikel sind vollständig hier in diesem Handbuch eingebunden. Der Bereich der "Blockung" zum Beispiel ist so groß, dass eine verknappte Übersicht für das Handbuch nicht sinnvoll erscheint.
+Manche Artikel, die zur Dokumentation des SVWS-Clients gehören, sind über das Inhaltsverzeichnis auch hier in diesem Handbuch eingebunden. Der Bereich der "Blockung" zum Beispiel ist so groß, dass eine verknappte Übersicht für das Handbuch nicht sinnvoll erscheint. Diese Artikel werden im Inhaltsverzeichnis mit einem Pfeil ➜ kenntlich gemacht. 
 
 ## I. Grundlegende Vorbereitungen der Datenbank
 
