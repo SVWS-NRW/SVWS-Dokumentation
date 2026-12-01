@@ -78,8 +78,12 @@ Hierbei kennzeichnet
 
 * eine rote Einfärbung, dass die notwendigen Kurse und Stundensummen nicht erreicht wurden. Es müssen weitere Kurse belegt werden.
 * eine gelbe Einfärbung, dass die Zahl der Kurse/Wochenstunden gerade ausreichend ist, bei einem Ausfall des Kurses wären die geforderten Kriterien nicht mehr erfüllt. Eine Abwahl eines Kurses ist somit nicht mehr möglich.
-* eine dellgrün Einfärbung deutet auf eine leichte Überbelegung hin, bei der auch die Kurszahl und Stundenzahl nicht zu einer erheblichen Arbeitsbelastung führt.
-* eine dunkelgrüne Einfärbung ist eine Belegung mit Abwahlmöglichkeiten. Hier ist zu beachten, dass die Kurse und Stunden mitunter viel Arbeit sind, oftmals sind hier aber auch noch Alternativen angewählt, die zum Übergang von der EF zur Q1 abgewählt werden oder die im Laufe der Q-Phase abgewählt werden. Bei Kurswahlen mit 39 Wochenstunden oder mehr könnte über eine weiteren Beratungstermin nachgedacht werden.
+* eine hellgrüne Einfärbung deutet auf eine passende bis leichte Überbelegung hin, bei der auch die Kurszahl und Stundenzahl nicht zu einer erheblichen Arbeitsbelastung führt.
+* eine dunkelgrüne Einfärbung ist eine Belegung mit Abwahlmöglichkeiten. Hier ist zu beachten, dass die Kurse und Stunden mitunter viel Arbeit sind, oftmals sind hier aber auch noch Alternativen angewählt, die zum Übergang von der EF zur Q1 abgewählt werden oder die im Laufe der Q-Phase abgewählt werden.
+
+:::tip APO GOSt 2027
+Nach der APO GOSt 2027 sind genau 40 Kurse zu belegen. Damit sind Stundensummen und Kursbelegungen weniger Schwankungen unterlegen als bei früheren APOs und die orientierenden Einfärbungen spielen eine geringere Rolle im Beratungsprozess.
+:::
 
 Der Schnitt über jeweils die EF und die Q-Phase wird als letzte Zeile angezeigt. In der EF werden oftmals Vertiefungskurse belegt, um auch noch die notwendige Stundenzahl zu erreichen. 
 
@@ -104,6 +108,23 @@ Die Laufbahnplanung bietet einige Funktionen, die hier als Übersicht aufgeliste
 ![Nur gewählte Fächer anzeigen](./graphics/client_laufbahnplanung_nurgewählte.png "Zeigen Sie nur belegte Fächer an und reduzieren Sie die angezeigten Spalten.")
 
 * **Fächer anzeigen: alle** ist zum Abschluss der Wahl sehr nützlich, da alle nicht angewählten Fächer ausgeblendet werden und sich die Zeilenanzahl stark reduziert. Nachdem die ersten Fachwahlen abgeschlossen sind, sollten Sie die Darstellung *Nur gewählte* nutzen.
+
+## Gleichwertige komplexe Leistungsnachweise
+
+Lesen Sie für die gKL den auf diesen folgenden Artikel. Kurzübersicht:
+1. Sie müssen in der Klausurplanung einen Klausurblock anlegen, der im Fach und Quartal für gKL geöffnet ist.
+2. Die Schülerinnen und Schüler müssen das das Fach schriftlich belegen.
+3. Nun können in der Laufbahnplanung gKL verplant werden.
+
+## Projektkurse
+
+Die Projektkurse nach der APO GOSt 2027 sind in der Q2 verankert und sind Kurse, deren Referenzfach schon in der EF belegt wurde und in der Q1 schriftlich belegt ist. Sie werden dreistündig unterrichtet.
+
+Ist ein Projektkurs an zwei Referenzfächer gekoppelt, müssen Lehrkräfte beide Fakulten abdecken, also als eine Lehrkraft mit beiden Fakulten oder zwei mit je einer. Nach der DB der Oberstufenkoordinierden vom November 2026 ist im Regelfall eine Lehrkraft mit beiden Fakulten vorgesehen.
+
+In der Regel werden Grundkurse als Refernzfach belegt, soll ein Leistungskurs belegt werden, finden sich Rahmenbedingungen in der APO GOSt und deren VVs.
+
+Es ist zu beachten, dass ein PJK keine fachlichen Pflichtbelegungen eines Grund- oder Leistungskurses abdeckt.
 
 ## Laufbahnplanung mit WebLuPO
 
