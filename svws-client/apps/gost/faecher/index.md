@@ -14,13 +14,21 @@ Im Beispiel oben sind die Fächer *ER* und *KR* im *Abiturjahrgang 2025*, der im
 
 Im zweiten Beispiel oben sind die *Vertiefungskurse* und *Projektkurse* zu sehen. Die Vertiefungskurse werden nur in der EF und der Q1 angeboten, wobei der *Vertiefungskurs Deutsch* nur in der EF belegt werden kann.
 
-Die *Projektkurse* werden ausschließlich in der Q1.1 und der Q1.2 belegt. Hier im Beispiel wurde die Wahloption, sie von 2-stündig auf 3-stündig umzustellen von der Schule gewählt. Die Referenzfächer wurden schon in der *Allgemeinen Vorlage* eingestellt.
+Die *Projektkurse* sind im Beispiel in der Q1 belegt. Nach der APO GOSt 2027 liegen sie in den beiden Halbjahren der Q2. 
+
+Hier im Beispiel wurde die Wahloption, sie von 2-stündig auf 3-stündig umzustellen von der Schule gewählt. Die Referenzfächer werden für alle Abiturjahrgänge einmalig in der *Allgemeinen Vorlage* konfiguriert.
 
 Zu den **Projektkursen** ist zu beachten, dass ein Referenzfach oder alternativ zwei Referenzfächer für alle Projektkurse in der *Allgemeinen Vorlage* global eingestellt werden.
 
 Von den zugeordneten *Referenzfächern* ist mindestens eines zu belegen, damit der Projektkurs angewählt werden kann.
 
 Anschließend können Sie für jeden *Abiturjahrgang* einstellen, welche der in der Allgemeinen Vorlage definierten Kurse tatsächlich zur Wahl stehen.
+
+:::tip Wann werden Einstellungen aus der Allgemeinen Vorlage übernommen?
+Ein *Abiturjahrgang* basiert bei seiner Erstellerung auf der *Allgemeinen Vorlage*. Wird diese im Anschluss noch einmal verändert, werden die Änderungen *nicht* in schon existierende Abiturjahrgänge übernommen.
+
+Die Ausnahme stellen Projektkurse dar, ihre Referenzfächer werden immer in der Allgemeinen Vorlage für alle Abiturjahrgänge gesetzt.
+:::
 
 ## Unzulässige Kombinationen
 
