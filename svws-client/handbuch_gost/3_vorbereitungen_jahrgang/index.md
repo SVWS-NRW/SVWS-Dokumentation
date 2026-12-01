@@ -2,7 +2,7 @@
 
 Aus Sicht der Fächer und der Jahrgangsleitung sind die Vorbereitungen getroffen.
 
-Bevor aber Schüler-Laufbahnen gewählt werden - ob direkt im SVWS-Client oder über Laufbahnwahldateien, die mit WebLuPO verarbeitet werden - sollte die Schülermenge des Jahrgans überprüft werden.
+Bevor aber Schüler-Laufbahnen gewählt werden - ob direkt im SVWS-Client oder über Laufbahnwahldateien, die mit WebLuPO verarbeitet werden - sollte die Schülermenge des Jahrgangs überprüft werden.
 
 ## Schüler aufnehmen & Jahränge bereinigen
 

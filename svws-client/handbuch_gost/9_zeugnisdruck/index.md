@@ -1,6 +1,6 @@
 # Zeugnisdruck
 
-Zeugnisse werden als Reports gedruckt, wie dies auch schon bei Kurslisten und Notenlisten gemacht wurde. Technisch kommen hier kein Neuerungen hinzu, lediglich muss sichergestellt werden, dass alle notwendigen Daten für den Zeugnisdruck auch erfasst sind.
+Zeugnisse werden als Reports gedruckt, wie dies auch schon bei Kurslisten und Notenlisten gemacht wurde. Technisch kommen hier keine Neuerungen hinzu, lediglich muss sichergestellt werden, dass alle notwendigen Daten für den Zeugnisdruck auch erfasst sind.
 
 Im Wesentlichen sind dies das korrekte Datum für *Konfernez*, *Zeugnis* und *Entlassung*. Kontrollieren Sie auch letztmalig die *Sprachenfolge*. Setzen Sie dann alle *Zeugnisbemerkungen*, dies sind typischerweise auch nur noch *Außerunterrichtliches Engagement*, von dem Sie entschieden haben, dass es auf dem Abschlusszeugnis aufgeführt wird.
 
@@ -14,7 +14,7 @@ Bevor Sie Zeugnisse drucken, markieren Sie alle Schülerinnen und Schüler korre
 
 * Eine tatsächliche *Versetzung* gibt es von der EF in die Q-Phase.
 * In der Q-Phase gehen die Schülerinnen und Schüler immer nur in das nächste Halbjahr über, ohne dass es einen eigenen Status hierfür gibt. Entscheiden Sie sich nach einem Beratungsprozess, dass wiederholt wird, würden Sie eine normale Leistungsübersicht ausstellen und dann den Schüler in **Folgeklasse** wieder in die Q1 beziehungsweise die Q2 eintragen.
-* In Kürze: Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Ein Abgangszeugnis wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt - oder die Schule verlässt, ohne einen Abschluss zu erreichen, der im *Bildungsgang* vorgesehen ist. Der "vorgesehne Abschluss" ist in der gymnasialen Oberstufe das *Abitur*. Konsultieren Sie für rechtssicheres Handeln die relevanten Rechtstexte (SchulG, APO GOSt) und gegebenfalls Ihre Schulaufsicht.
+* In Kürze: Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Ein Abgangszeugnis wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt - oder die Schule verlässt, ohne einen Abschluss zu erreichen, der im *Bildungsgang* vorgesehen ist. Der "vorgesehne Abschluss" ist in der gymnasialen Oberstufe das *Abitur*. Konsultieren Sie für rechtssicheres Handeln die relevanten Rechtstexte (SchulG, APO GOSt) und gegebenenfalls Ihre Schulaufsicht.
 * Das *Abschlusszeugnis* ist das Abiturzeugnis.
 
 Die **Anlagen** - also die unterschiedlichen Arten von Zeugnissen und Leistungsübersichten - für Ihren Zeugnisdruck in der Sek II werden auf der [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de) im Bereich der Reports verlinkt.
@@ -45,19 +45,19 @@ Hier im Beispiel oben wird noch in einen weiteren Unterordner extrahiert, der wi
 
 Hier werden die Anlagen direkt in unseren *Lernabschnitts-Ordner für die SII* entpackt und finden sich nun im Unterordner *"GymOb"*:
 
-![Anlangen aus der Zip](./graphics/reports_anlagen.png "Alle Anlangen aus dem Zeugnispaket stehen nun zur Verfügung-")
+![Anlagen aus der Zip](./graphics/reports_anlagen.png "Alle Anlagen aus dem Zeugnispaket stehen nun zur Verfügung-")
 
-Ein Blick von oben nach unten geht für die beiden Anlangen für die EF, 03 und 04 über die normale Laufbahnbescheinigung für die ersten drei Halbjahre der Q-Phase bis zur Anlage 05b, das Ergebnis des ersten Zentralen Abiturausschusses, der über die Zulassung zur Abiturprüfung entscheidet.
+Ein Blick von oben nach unten geht für die beiden Anlagen für die EF, 03 und 04 über die normale Laufbahnbescheinigung für die ersten drei Halbjahre der Q-Phase bis zur Anlage 05b, das Ergebnis des ersten Zentralen Abiturausschusses, der über die Zulassung zur Abiturprüfung entscheidet.
 
-Es folgen die diversen Anlagen zum Abgang in der Q-Phase - dies betrifft auch den Abgang vor der Abiturprüfung - und die unterschiedlichen Nicht-Zulassungen und auch das Abiturzeugnis selbst (Anlage 12) und schließlich die Anlangen, die bei Nicht-Bestehen der Abiturprüfung anzustellen sind; diese unterschieden sich darin, ob Wiederholungen zulässig sind oder nicht.
+Es folgen die diversen Anlagen zum Abgang in der Q-Phase - dies betrifft auch den Abgang vor der Abiturprüfung - und die unterschiedlichen Nicht-Zulassungen und auch das Abiturzeugnis selbst (Anlage 12) und schließlich die Anlagen, die bei Nicht-Bestehen der Abiturprüfung anzustellen sind; diese unterschieden sich darin, ob Wiederholungen zulässig sind oder nicht.
 
-Ganz unten folgt die *Zeugniseinstellungen.ini*, in der das Aussehen der diversen Anlangen konfiguriert werden kann. In dieser Datei lassen sich die Anlagen über eine Text-Datei konfigurieren.
+Ganz unten folgt die *Zeugniseinstellungen.ini*, in der das Aussehen der diversen Anlagen konfiguriert werden kann. In dieser Datei lassen sich die Anlagen über eine Text-Datei konfigurieren.
 
 ![Zeugniseinstellungen.ini](./graphics/reports_zeugniseinstellungen.png "Die Zeugniseinstellungen.ini zur Konfiguration der Anlagen.")
 
 Über die Schalter hinter der jeweiligen Textzeile können Sie steuern, wie die Zeugnisse generiert werden.
 
-Möchten Sie zum Beispiel die Unterschriftenbereieche generell *ohne* Vornamen erzeugen, setzen Sie
+Möchten Sie zum Beispiel die Unterschriftenbereiche generell *ohne* Vornamen erzeugen, setzen Sie
 
 `Unterschriften mit Vornamen=N`. 
 
@@ -161,7 +161,7 @@ Denken Sie daran, dass gedruckte Zeugnisse, besonders *Abschlusszeugnisse* und *
 
 Hier sind Dopplungen zu drucken und im Ordner im Schularchiv abzulegen.
 
-Sie können auch zusätzlich eine Dopplung als PDF erzeugen und digital abzulegen. Dies können Sie auch für alle gedruckten Zeugnisse vornehmen.
+Sie können auch zusätzlich eine Dopplung als PDF erzeugen und digital ablegen. Dies können Sie auch für alle gedruckten Zeugnisse vornehmen.
 
 Haben Sie die **Dokumentenverwaltung** und das **Zeugnisarchiv** in den Report-Einstellungen von SchILD-NRW 3 aktiviert, stehen diese Optionen hier im Druckdialog mit zur Verfügung.
 

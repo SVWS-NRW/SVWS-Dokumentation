@@ -44,15 +44,15 @@ Richten Sie einen Unterordner *Zeugnisse* ein, in dem Sie für alle Schuljahre d
 Richten Sie ebenso Ordner für die *EF*, *Q-Phase* und *Abitur* ein, in denen Sie alle für diese Phasen relevanten Reports ablegen.
 :::
 
-Beachten Sie, dass manche Reports als *gepackte .zip-Datei* heruntergeladen werden. Diese müssen Sie zuerst entpacken. Nehmen Sie zur Kenntnis, dass MS Windows per Standard Dateiendungen ausblendet, Sie sehen mitunter also nicht, ob Sie eine .zip oder schon die entpackte .rtm-Datei im Ordner liegen haben. In zip-Archieven können auch viele Dateien zusammen gepackt sein.
+Beachten Sie, dass manche Reports als *gepackte .zip-Datei* heruntergeladen werden. Diese müssen Sie zuerst entpacken. Nehmen Sie zur Kenntnis, dass MS Windows per Standard Dateiendungen ausblendet, Sie sehen mitunter also nicht, ob Sie eine .zip oder schon die entpackte .rtm-Datei im Ordner liegen haben. In ZIP-Archiven können auch viele Dateien zusammen gepackt sein.
 
-:::tip Nutzen Sie die Dokumenation!
+:::tip Nutzen Sie die Dokumentation!
 Nutzen Sie hierzu bitte die [Dokumentation von SchILD-NRW 3](https://schild3.svws-nrw.de/), in der das Installieren von Reports ausführlich erläutert ist.
 :::
 
 ## Bezugsquellen von Reports
 
-Sie erhalten die offziellen Reports, das sind die Basisreportsammlung, die Zeugnisse und alle vom MSB bereitgestellten Anlagen zum Zeugnisverfahren über die [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de).
+Sie erhalten die offiziellen Reports, das sind die Basisreportsammlung, die Zeugnisse und alle vom MSB bereitgestellten Anlagen zum Zeugnisverfahren über die [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de).
 
 Auf der Webseite kann auch das **SVWS Forum** eine sinnvolle Quelle für Reports sein. Sucht man einen Report oder hat einen und möchte eine kleine Anpassung vornehmen, lohnt es sich, dort einfach zu fragen.
 

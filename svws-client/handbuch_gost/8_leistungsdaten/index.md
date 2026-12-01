@@ -1,6 +1,6 @@
 # Leistungsdaten einholen
 
-Bei den **Leistungsdaten** von Schülern und Schülerinnen handelt es sich um die in einem Lernaschnitt zugeordneten Fächer mit ihren Kuresen und den jeweiligen Lehrkräften.
+Bei den **Leistungsdaten** von Schülern und Schülerinnen handelt es sich um die in einem Lernabschnitt zugeordneten Fächer mit ihren Kursen und den jeweiligen Lehrkräften.
 
 Vollständig sind die Leistungsdaten, wenn auch die **Noten**, **Fehlstunden** und weitere Bemerkungen eingetragen werden.
 
@@ -13,11 +13,11 @@ Bevor der Notenprozess beginnt, ist es empfehlenswert, den Datenbestand auf Aktu
 :::
 
 ::: tip Wie viel Zeit benötigen Sie?
-Überlegen Sie an dieser Stelle, wieviel Zeit Sie benötigen, um die eingetragenen Noten zu Konferenzen oder Zulassungen zu verarbeiten oder fehlende Noten noch individuell einzufordern. Reichen Ihnen zwei Werktage oder sollen es besser vier sein? Es ist überlegenswert, den Zeitraum der Noteneintragung lieber um einen Werktag zu verkürzen und dafür diesen Werktag selbst länger Zeit zu haben.
+Überlegen Sie an dieser Stelle, wie viel Zeit Sie benötigen, um die eingetragenen Noten zu Konferenzen oder Zulassungen zu verarbeiten oder fehlende Noten noch individuell einzufordern. Reichen Ihnen zwei Werktage oder sollen es besser vier sein? Es ist überlegenswert, den Zeitraum der Noteneintragung lieber um einen Werktag zu verkürzen und dafür diesen Werktag selbst länger Zeit zu haben.
 :::
 
 ::: tip Welche anderen Daten sollen aufgenommen werden?
-Stellen Sie ebenfalls sicher, dass die gewünschten **Bemerkungen** im gewünschten Zeitraum eingetragen werden. Wer trägt eventuelles **Außerunterrichtliches Engagement** ein? Woher kommt die Information, wer sihc in der Schülervertretung engagiert hat? Welche weiteren Informationen möchten Sie auf Zeugnissen ausgeben und wer ist in der Schule dafür verantwortlich, die notwendigen Daten rechzeitig einzuholen und anschließend in SchILD-NRW, SVWS-WeNoM oder im SVWS-Client einzutragen?
+Stellen Sie ebenfalls sicher, dass die gewünschten **Bemerkungen** im gewünschten Zeitraum eingetragen werden. Wer trägt eventuelles **Außerunterrichtliches Engagement** ein? Woher kommt die Information, wer sich in der Schülervertretung engagiert hat? Welche weiteren Informationen möchten Sie auf Zeugnissen ausgeben und wer ist in der Schule dafür verantwortlich, die notwendigen Daten rechtzeitig einzuholen und anschließend in SchILD-NRW, SVWS-WeNoM oder im SVWS-Client einzutragen?
 
 Achten Sie darauf, dass Sie für alle diese Aspekte *Floskeln* definieren können, die ebenfalls an den SVWS-WeNoM zur Verwendung übertragen werden.
 :::
@@ -60,7 +60,7 @@ Nutzen Sie die ausführliche Erläuterung der App Noten hier in der Dokumentatio
 
 Anschließend können Sie über **Noteneingabe** die gewünschten **Leistungsdaten** ein, indem Sie einen Kurs anwählen.
 
-![Eintragen der gewünschten Daten](./graphics/client_noten_leistungsdaten.png "Tragen Sie die gewünschen Daten ein.")
+![Eintragen der gewünschten Daten](./graphics/client_noten_leistungsdaten.png "Tragen Sie die gewünschten Daten ein.")
 
 Sie können hier nun die Leistungsdaten eintragen, die zuvor konfiguriert wurden. Hier im Beispiel sind das die Quartalsnoten und Mahnungen.
 
@@ -70,7 +70,7 @@ Weiterhin ist freigeschaltet, dass auch **Teilleistungen** eingegeben werden kö
 
 Diese Einstellungen gelten als Beispiel für die Orientierung.
 
-Die genaue Verwendung der Notenmodule finden Sie in die Artikeln der **App Noten** und in den Artikeln zum **SVWS-WebNotenManager**.
+Die genaue Verwendung der Notenmodule finden Sie in den Artikeln der **App Noten** und in den Artikeln zum **SVWS-WebNotenManager**.
 
 ## Erfassen der Noten über SVWS-WeNoM
 
@@ -80,20 +80,20 @@ Wenn Sie den WebNotenManager installieren und verwalten möchten oder müssen, n
 
 ### Stellen Sie die Jahrgänge ein
 
-Ihre Aufgabe als Oberstufen-Koordination beginnt beim Einstellen Ihrer Jahrgänge bzüglich der konkreten Daten, die eingetragen werden sollen.
+Ihre Aufgabe als Oberstufen-Koordination beginnt beim Einstellen Ihrer Jahrgänge bezüglich der konkreten Daten, die eingetragen werden sollen.
 
 ![Notenserver wählen](./graphics/client_wenom_anwählen.png "Wählen Sie Ihrer Notenserver. Der Name kann abweichen.")
 
-Gehen Sie über die **App Noten** und wählen Sie dort Ihrern WebNotenManager aus. Der gewählte Name wird von Schule zu Schule abweichen. Sie werden aber immer das oben behandelte *Lokale Notenmodul* sehen, mit dem Sie im SVWS-Client Daten eintragen können. Hier möchten Sie aber den *SVWS-WebNotenManager* anwählen.
+Gehen Sie über die **App Noten** und wählen Sie dort Ihren WebNotenManager aus. Der gewählte Name wird von Schule zu Schule abweichen. Sie werden aber immer das oben behandelte *Lokale Notenmodul* sehen, mit dem Sie im SVWS-Client Daten eintragen können. Hier möchten Sie aber den *SVWS-WebNotenManager* anwählen.
 
-Die übrigen Einstellungen sind genauso wie im oben ausgeführen *Lokalen Notenmodul*.
+Die übrigen Einstellungen sind genauso wie im oben ausgeführten *Lokalen Notenmodul*.
 
 ![Einstellen der Jahrgänge](./graphics/client_noten_jahrgänge_einstellen.png "Stellen Sie Ihre Jahrgänge ein.")
 
 Hier im Beispiel wurden die EF und Q1 für die Noteneingabe geöffnet. Weiterhin wurden ein **Startdatum** und ein **Enddatum** für den Noteneintrag gesetzt. Bis auf die Quartalsnoten wurden alle möglichen Einträge und Spalten zur Ansicht und Eintragung geöffnet.
 
 ::: tip Teilleistungen
-Bei den **Teilleistungen** unten rechts fällt auf, dass bislang keine Teilleistungen für die Sekundarstufe II definiert wurden. Zu Teilleistungen konsultieren Sie bitte die passenden Artikel in der Dokumenation zum SVWS-Client und SchILD-NRW 3. Wurden welche für die SII definiert, können diese hier mit zum Noteneintrag angewählt werden. 
+Bei den **Teilleistungen** unten rechts fällt auf, dass bislang keine Teilleistungen für die Sekundarstufe II definiert wurden. Zu Teilleistungen konsultieren Sie bitte die passenden Artikel in der Dokumentation zum SVWS-Client und SchILD-NRW 3. Wurden welche für die SII definiert, können diese hier mit zum Noteneintrag angewählt werden. 
 :::
 
 ### Synchronisieren Sie die Daten zum Noteneintrag auf den SVWS-WeNoM
@@ -118,7 +118,7 @@ Alternativ können die Daten hier direkt gedruckt werden, klicken Sie hierzu auf
 
 Die Lehrkräfte können nun ihre Daten eintragen.
 
-Reichen Sie gegebenfalls die Handreichung aus dem WeNoM-Handbuch dieser Dokumentation weiter. Das WeNoM-Handbuch ist über die Kopfzeile hier verlinkt.
+Reichen Sie gegebenenfalls die Handreichung aus dem WeNoM-Handbuch dieser Dokumentation weiter. Das WeNoM-Handbuch ist über die Kopfzeile hier verlinkt.
 
 Um einen Zwischen- oder Endstand der Daten wieder zurück in Ihren SVWS-Server im Verwaltungsnetz zu spielen, klicken Sie auf `Herunterladen`. Hierbei werden die eingebenen Daten zurückgespielt.
 

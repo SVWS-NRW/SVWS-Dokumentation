@@ -8,7 +8,7 @@ Die Ausgestaltung der gKL in jedem Fach wird über die Fachschaften festgelegt.
 
 ## Aufgabenfelder und Zahl der gKL
 
-In jedem Aufgabenfeld sind sowohl in der EF als auch in der Q-Phase je ein gKL abzulegen. Hier ist zu beachten, dass in jedem Fach mit gKL im jeweiligen Halbjahr auch mindestens eine Klausur zu schreiben ist. In der EF erfordert das gegebenfalls eine zweite schriftliche Prüfung und in Fremdsprachen in der Q schließt diese Vorgabe *gKL und mündliche Kommunikationsprüfung in einem Halbjahr* aus.
+In jedem Aufgabenfeld sind sowohl in der EF als auch in der Q-Phase je ein gKL abzulegen. Hier ist zu beachten, dass in jedem Fach mit gKL im jeweiligen Halbjahr auch mindestens eine Klausur zu schreiben ist. In der EF erfordert das gegebenenfalls eine zweite schriftliche Prüfung und in Fremdsprachen in der Q schließt diese Vorgabe *gKL und mündliche Kommunikationsprüfung in einem Halbjahr* aus.
 
 Religion kann das Aufgabenfeld II ersetzen. 
 
@@ -16,9 +16,9 @@ In Sport kann ein gKL unabhängig von der Vorgabe der Aufgabenfelder eine Klausu
 
 ## Klausurplanung
 
-Weiterhin muss in der App Oberstufe im Tab *Klausurplanung* für den Lernaschnitt und das Fach eine Klausur erzeugt werden, in dem ein gKL möglich ist. Es muss noch kein konkreter Klausurtermin geplant sein.
+Weiterhin muss in der App Oberstufe im Tab *Klausurplanung* für den Lernabschnitt und das Fach eine Klausur erzeugt werden, in dem ein gKL möglich ist. Es muss noch kein konkreter Klausurtermin geplant sein.
 
-Klausuren werden immer für ein bestimmtes Quartal geplant, Sie müssen also
+Klausuren werden immer für ein bestimmtes Quartal geplant, Sie müssen also in einem Halbjahr für jedes Quartal eigene Klausurphasen anlegen.
 
 Sie können eine Klausur für schriftliche Arbeiten verwenden und diese für gKL öffnen oder eine eigene Klausur anlegen, die nur für die gKL gilt. Somit können Sie schon zum Ende der 10 alle gKL bis zum Ende der Q2 in den Laufbahnwahlen beraten und planen. Bei der Laufbahnwahl am Ende der 10 sind mindestens die gKL der EF mit zu wählen.
 
@@ -28,7 +28,7 @@ Gehen Sie in die **App Oberstufe** und dort in den Tab **Klausurplanung**.
 
 Ist eine Klausur für einen gKL geöffnet, finden Sie diese Information rechts in der Spalte *"G"* als Symbol *Person vor einer Tafel*.
 
-Um den gKL zu setzen, wählen Sie ganz links in der Auswahhliste erst den Abiturjahrgang und dort das Halbjahr.
+Um den gKL zu setzen, wählen Sie ganz links in der Auswahlliste erst den Abiturjahrgang und dort das Halbjahr.
 
 ![Wahl von Abiturjahrgang/Halbjahr](./graphics/client_klausurplanung_gkl_abschnitt.png "Wählen Sie Abiturjahrgang und Halbjahr")
 
@@ -52,7 +52,7 @@ An dieser Stelle müssen keinen weiteren Angaben gemacht werden, also eine event
 
 Wurden in einem Quartal Klausurblöcke für einen gKL geöffnet, können diese in den Laufbahnwahlbögen gesetzt werden.
 
-Ein gewählter gKL wird im zughörigen Halbjahr durch einen Eintrag von 
+Ein gewählter gKL wird im zugehörigen Halbjahr durch einen Eintrag von 
 *S+* kenntlich gemacht. Hier im Beispiel ist das bei *Biologie* in EF.2 und Q1.1 zu sehen.
 
-Hier im Beispiel ist das 1. Quartal der Deutschklausur für gKL geöffnet, das 2. Quartal hingegeben nicht.
+Hier im Beispiel ist das 1. Quartal der Deutschklausur für gKL geöffnet, das 2. Quartal hingegen nicht.

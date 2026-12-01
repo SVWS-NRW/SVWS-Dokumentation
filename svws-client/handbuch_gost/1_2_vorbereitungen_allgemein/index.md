@@ -5,7 +5,7 @@ Diese Vorbereitungen sind in der Regel einmal vorzunehmen und auch nur dann, wen
 Spätere Anpassungen sind mitunter nötig, wenn sich rechtliche oder pädagogische Rahmenbedingungen ändern.
 
 :::tip Korrekte Einstellungen finden
-Als Quelle für statistisch korrekte Einstellungen für Fächer oder welche Kursarten gelten, damit die Prüfungsalgorithmen für Laufbahnen, Zulassungen und Abschlüsse funktioernen sind die Schlüsseltabellen und Eintragungshilfen der Amtlichen Schuldaten (ASD) für die jährliche Statistik empfehlenswert. Auch wenn eine Oberstufenkoordination ansonsten mit der Statistik nicht betraut ist, lohnt sich also eine Lektüre.
+Als Quelle für statistisch korrekte Einstellungen für Fächer oder welche Kursarten gelten, damit die Prüfungsalgorithmen für Laufbahnen, Zulassungen und Abschlüsse funktionieren sind die Schlüsseltabellen und Eintragungshilfen der Amtlichen Schuldaten (ASD) für die jährliche Statistik empfehlenswert. Auch wenn eine Oberstufenkoordination ansonsten mit der Statistik nicht betraut ist, lohnt sich also eine Lektüre.
 :::
 
 Starten Sie SchILD-NRW 3 und loggen Sie sich ein:
@@ -34,7 +34,7 @@ In **SchILD-NRW 3** kennzeichnet ein * die **statistikrelevante Felder***. Unter
 
 Sie müssen einen Datenbankbenutzer haben, der mit ausreichenden Rechten ausgestattet ist. Mit diesem Benutzer melden Sie sich sowohl bei SchILD-NRW 3 und dem SVWS-Client an. Sprechen Sie bitte hierzu bei Bedarf Ihren SVWS-Administrator an (typischerweise ist am Gym/Ge das "jemand der SchILD macht" oder ein Schulleitungsmitglied).
 
-:::tip Nehmen Sie Möglichkeit wahr, zu delegieren
+:::tip Nehmen Sie die Möglichkeit wahr, zu delegieren
 Sie sind Abteilungsleitung/Koordination - an vielen Schulen gibt es Beauftragte für Schulverwaltungsaufgaben/SchILD-Administration/die Statistik und vergleichbar. Eventuell müssen Sie die  Versetzungstabelle gar nicht selbst konfigurieren?
 
 Es empfiehlt sich jedoch, alle Einstellungen selbst auf Korrektheit zu prüfen. Dies gilt ganz besonders für die Fächer. Fehleinstellungen kosten am Ende schließlich Ihre Zeit und Nerven.
@@ -52,7 +52,7 @@ Ihr Benutzer sollte Folgendes auf jeden Fall können:
 + Das Notenmodul im SVWS-Client verwenden.
 + Alles bezogen auf die Oberstufe.
 
-Kontaktieren Sie hierzu Ihre schulinterne SchILD- und SVWS-Administration. Sind Sie ein Gymnasium oder eine Gesamtschule und haben diese Aufgabe nicht vergeben, kann darüber nachgedacht werden, jemanden zu beauftragen. Jede Schule in Bezug auf die Zusammenarbeit und Aufgabenverteilung in ihren Arbeitsprozessen individuell.
+Kontaktieren Sie hierzu Ihre schulinterne SchILD- und SVWS-Administration. Sind Sie ein Gymnasium oder eine Gesamtschule und haben diese Aufgabe nicht vergeben, kann darüber nachgedacht werden, jemanden zu beauftragen. Jede Schule ist in Bezug auf die Zusammenarbeit und Aufgabenverteilung in ihren Arbeitsprozessen individuell.
 
 :::tip Funktionsbezogene Rechte
 Ist ein Recht *"Funktionsbezogen"* bedeutet das, dass eigetragene Klassenlehrkräfte (also in der GOSt die Jahrgangsleitungen/Jahrgangsberatungslehrkräfte) oder **Abteilung**sleitungen, denen die Jahrgänge zugeordnet werden, für Ihre Klassen/Abteilungen diese *Rechte (funktionsbezogen)* besitzen.
@@ -60,7 +60,7 @@ Ist ein Recht *"Funktionsbezogen"* bedeutet das, dass eigetragene Klassenlehrkr�
 
 ## Jahrgangstabelle, Klassen- und Versetzungstabelle
 
-Damit Zuordnungen von Rechtsbedingungen der APO-GOSt für Versetzungen und andere Prüfungen funktionieren, müssen SuS korrekt definiertere Jahrgänge und Klassen zugeordnet sein.
+Damit Zuordnungen von Rechtsbedingungen der APO-GOSt für Versetzungen und andere Prüfungen funktionieren, müssen SuS korrekt definierte Jahrgänge und Klassen zugeordnet sein.
 
 ### Jahrgänge
 
@@ -70,7 +70,7 @@ Richten Sie zuerst die Jahrgänge mit dem SVWS-Client beziehungsweise in SchILD-
 
 Sie finden die Apps, hier die **App Schule** entweder links oder oben in der Kopfleiste des SVWS-Clients. Dann klappen Sie die Kataloge auf.
 
-Öffenen Sie im SVWS-Client die **App Schule ➜ Kataloge ➜ Jahrgänge**.
+Öffnen Sie im SVWS-Client die **App Schule ➜ Kataloge ➜ Jahrgänge**.
 
 ![Die Jahrgangstabelle im SVWS-Client](./graphics/client_jahrgaenge.png "Kontrollieren Sie die Jahrgangstabelle.")
 
@@ -88,7 +88,7 @@ Hier im Screenshot ist zu sehen, dass die Beispielschule ein Gymnasium ist, da d
 
 An einer Gesamtschule sehen die Restabschnitte anders aus: Zählen Sie von der Q2 von *2* über *4* und *6* zur EF hoch, dann setzen Sie bei *Jahrgang  10* wieder mit *2* ein und zählen von dort wieder jeweils zwei Abschnitte hoch. Der Hintergrund ist, dass an der Gesamtschule erst Jahrgang 05 bis 10 abgeschlossen werden und die GOSt dann für die dort angemeldeten SuS neu einsetzt.
 
-Haben Sie noch alte Jahrgänge, die nicht mehr gebraucht werden - typischerweise "11", "12" und "13" - hier gelistet, stellen Sie diese einfach auf "nicht sichtbar", inde, Sie den Haken entfernen.
+Haben Sie noch alte Jahrgänge, die nicht mehr gebraucht werden - typischerweise "11", "12" und "13" - hier gelistet, stellen Sie diese einfach auf "nicht sichtbar", indem Sie den Haken entfernen.
 
 Ein BK kann hier alle Jahrgänge der unterschiedlichen Bildungsgänge einrichten, also eine GOSt bis zur 13 oder auch eine alternative Oberstufe bis Klasse 14.
 
@@ -102,7 +102,7 @@ Wählen Sie ebenfalls die passende Schulgliederung und Prüfungsordnung aus. Die
 
 ![Details zu Klassen, hier die EF](./graphics/s3_klassen_detail.png "Details zu EF.")
 
-Die Details sind in den meisten Fällen unkompliziert: Die Gliderung ist vorgegeben, Ganztagsunterricht gibt es nicht, alles ist eine Regelklasse und die APO-GOSt ist ebenfalls normalerweise nicht differenziert. Hier im Beispiel wurde der EF die Vorgängerklasse EF gegeben, da eine individuelle Zuordnung zur 10.1, 10/B oder ähnlich ohnehin nicht in der Klassentabelle abzubilden ist.
+Die Details sind in den meisten Fällen unkompliziert: Die Gliederung ist vorgegeben, Ganztagsunterricht gibt es nicht, alles ist eine Regelklasse und die APO-GOSt ist ebenfalls normalerweise nicht differenziert. Hier im Beispiel wurde der EF die Vorgängerklasse EF gegeben, da eine individuelle Zuordnung zur 10.1, 10/B oder ähnlich ohnehin nicht in der Klassentabelle abzubilden ist.
 
 Nehmen Sie zur Kenntnis, dass sich an dieser Stelle eine **Noteingabe sperren** lässt, so dass niemand - ohne die Berechtigung, Klassen zu bearbeiten - außerhalb der Notenzeiträume irgendwelche Änderungen vornehmen kann, obwohl der verwendete Benutzer dies eigentlich könnte. 
 

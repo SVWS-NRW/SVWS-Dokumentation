@@ -13,7 +13,7 @@ Dieser Artikel deckt nicht ab, dass auch externe Programme wie etwa Stundenplanu
 :::tip Der SVWS-Client generiert PDF-Dateien
 Wenn Sie die Druckoptionen des SVWS-Clients verwenden, werden immer erst PDF-Dateien erzeugt, die über den Internet-Browser gespeichert werden und dann gedruckt werden können.
 
-Klicken Sie direkt auf **Öffnen**, um das Dokument direkt zu öffnen (als zipfile) oder direkt anzeigen zu lassen (als pdf), damit es zu einem physischen Drucker gesendet werden kann.
+Klicken Sie direkt auf **Öffnen**, um das Dokument direkt zu öffnen (als ZIP-Datei) oder direkt anzeigen zu lassen (als pdf), damit es zu einem physischen Drucker gesendet werden kann.
 :::
 
 Möchte man nur eine Kursliste generieren, geht ein schneller Weg über den SVWS-Client. Nutzen Sie die **App Schüler**, um Personen mit Haken zu markieren, um dann die im SVWS-Client hinterlegte allgemeine Schülerliste zu erzeugen.
@@ -69,7 +69,7 @@ Klappen Sie oben rechts die Liste mit den Druckoptionen auf, können diese Optio
 
 ### Kursplanung und Fachwahlen
 
-Die großen **Tabs Kursplanung** und **Klausurplanung** bieten ebenfalls Druckausgaben, wie sie ahnand des **Tabs Laufbahnen** besprochen wurden.
+Die großen **Tabs Kursplanung** und **Klausurplanung** bieten ebenfalls Druckausgaben, wie sie anhand des **Tabs Laufbahnen** besprochen wurden.
 
 Um in diesem Handbuch nicht eine parallele Dokumentation zu allen Details zu erstellen, nutzen Sie bitte die Dokumentationsartikel zu diesen Funktionen.
 

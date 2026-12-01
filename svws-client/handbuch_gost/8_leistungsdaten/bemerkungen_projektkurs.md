@@ -78,7 +78,7 @@ Anschließend ist das Thema für eine Ausgabe auf *Leistungsübersichten Q1.1 bi
 
 ## Teilleistungen
 
-Sofern Sie in der gymnasialen Oberstufe Teilleistungen erfassen möchten, konsultieren Sie die Artikel in der Dokumentaiton zum SVWS-Client und in der SchILD-NRW-3-Dokumentation zu diesen.
+Sofern Sie in der gymnasialen Oberstufe Teilleistungen erfassen möchten, konsultieren Sie die Artikel in der Dokumentation zum SVWS-Client und in der SchILD-NRW-3-Dokumentation zu diesen.
 
 Mit Teilleistungen können Sie zum Beispiel SoMi-Noten oder die Ergebnisse von Klausuren in Ihrer Datenbank erfassen und über Reports ausgeben. Hierbei fällt auch ein Mehraufwand für die Einrichtung und das Einsammeln an.
 

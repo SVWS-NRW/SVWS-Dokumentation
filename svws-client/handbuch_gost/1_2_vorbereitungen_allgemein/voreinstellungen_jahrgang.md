@@ -1,6 +1,6 @@
 # Konfigurieren von Abiturjahrgängen
 
-Um Schüler und Schülerinnen in ihre Laufbahnen wählen zu lassen, müssen die Rahmenbedingungen ihres Abitursjahrgangs konfiguriert werden.
+Um Schüler und Schülerinnen in ihre Laufbahnen wählen zu lassen, müssen die Rahmenbedingungen ihres Abiturjahrgangs konfiguriert werden.
 
 In diesem Kapitel finden die hierzu notwendigen Informationen als Übersicht: zuerst sind die **Fächer** für ihren Jahrgang zu konfigurieren, dann kann für die **Beratung** der Beratungsbogen vorausgefüllt werden.
 
@@ -12,15 +12,15 @@ Klicken Sie erst auf die **App Oberstufe**, es öffnet sich direkt der **Tab Fä
 
 ![App Obererstufe mit Jahrgangsauswahl](./graphics/client_appoberstufe.png "Die App Oberstufe mit der Jahrgangsauswahl links.")
 
-Sie sehen in der Auswahhliste links die **Allgemeine Vorlage**, die übernommen wird, wenn Sie mit dem `Plus +` einen neuen Abiturjahrgang generieren. Darunter sind die schon erzeugten **Abiturjahrgänge**.
+Sie sehen in der Auswahlliste links die **Allgemeine Vorlage**, die übernommen wird, wenn Sie mit dem `Plus +` einen neuen Abiturjahrgang generieren. Darunter sind die schon erzeugten **Abiturjahrgänge**.
 
 Beachten Sie hier, dass Sie direkt oben links den *aktuellen Lernabschnitt* wählen können und somit verändert sich die jeweilige Einordnung eines existierenden Abiturjahrgangs als Stufe *10, EF, Q1 oder Q2*. Interessant ist diese Möglichkeit zum Beispiel, um für den *zukünftigen Lernabschnitt* die korrekten Stufenbezeichnungen zugeordnet zu bekommen.
 
-Die Ansicht zeigt direkt den **Fächer**. Zuerst soll hier die **Allgemeine Vorlage** erzeugt werden.
+Die Ansicht zeigt direkt die **Fächer**. Zuerst soll hier die **Allgemeine Vorlage** erzeugt werden.
 
 ![Allgemeine Vorlage für die Fächer](./graphics/client_appoberstufe_faecher1.png "Die Allgemeine Vorlage für die Fächer.")
 
-Hier im Screenshot ist nun zu sehen, dass es für Deutsch und Englisch LKs geben soll, während die ab der 7 einsetzenden Sprachen nur bis zur EF gewählt werden können. Musik wird auch als LK angeboten, Kunst hingegen ist nur als GK anwählbar. Der Instrumentalpraktischen Grundkurs soll nach der allgemeinen Vorlage erst einmal gar nicht zur Wahl stehen.
+Hier im Screenshot ist nun zu sehen, dass es für Deutsch und Englisch LKs geben soll, während die ab der 7 einsetzenden Sprachen nur bis zur EF gewählt werden können. Musik wird auch als LK angeboten, Kunst hingegen ist nur als GK anwählbar. Der instrumentalpraktische Grundkurs soll nach der allgemeinen Vorlage erst einmal gar nicht zur Wahl stehen.
 
 Ebenso ist zu sehen, dass Spanisch S0 neueinsetzend ist.
 
@@ -40,9 +40,9 @@ Ebenso können Sie Fächer- und Kurskombinationen fordern. Hier im Beispiel wird
 
 ![Welche ZK werden angeboten?](./graphics/client_appoberstufe_faecher_zks.png "Stellen Sie die angebotenen Zusatzkurse ein.")
 
-Aktivieren und deaktivieren Sie die angenbotenen Zusatzkurse.
+Aktivieren und deaktivieren Sie die angebotenen Zusatzkurse.
 
-Zusatzkurse sind ebenfalls als *geforderte* und/oder *unzulässige Kombinatationen* einstellbar.
+Zusatzkurse sind ebenfalls als *geforderte* und/oder *unzulässige Kombinationen* einstellbar.
 
 ## Vorlage für einen Jahrgang
 
@@ -54,12 +54,12 @@ Bevor Sie das nun tun: Lesen Sie bitte erst noch den **Tab Beratung** weiter unt
 
 Es werden alle Einstellungen aus einer existierenden *Allgemeinen Vorlage* übernommen und können nun für den jeweiligen Jahrgang angepasst werden.
 
-Typischerweise kann hier verändert werden, ob ein Fach nun als LK zusätzlic oder nicht mehr als LK wählbar ist. Ebenso wird hier eingestellt, welcher Projektkurs in diesem Jahrgang tatsächlich angeboten werden soll. Wählen Sie also alle anderen Projektkurse ab.
+Typischerweise kann hier verändert werden, ob ein Fach nun als LK zusätzlich oder nicht mehr als LK wählbar ist. Ebenso wird hier eingestellt, welcher Projektkurs in diesem Jahrgang tatsächlich angeboten werden soll. Wählen Sie also alle anderen Projektkurse ab.
 
 Hier können Sie für diesen Jahrgang spezifische geforderte und unzulässige Kombinationen anpassen.
 
 :::tip Änderungen der Allgemeinen Vorlage
-Ändern Sie im nachhinein die Allgemeine Vorlage, werden diese Änerungen nicht automatisch in schon erstelle Jahränge übernommen.
+Ändern Sie im Nachhinein die Allgemeine Vorlage, werden diese Änderungen nicht automatisch in schon erstelle Jahränge übernommen.
 :::
 
 ## Tab Beratung
@@ -68,9 +68,9 @@ Um den Beratungsprozess zu entlasten können Sie den Wahlbogen auch schon voraus
 
 ![Beratung allgemeine Vorlage](./graphics/client_beratung_allgemeinevorlage.png "Füllen Sie die Allgemeine Vorlage im Tab Beratung aus.")
 
-Zum Beispiel könnten Sie bei allen Schülerinnen und Schülern schon *"Sport" als "Mündlichen" GK* voreintragen oder allen schon *"Englisch Schriftlich"* geben. Ebenso haben alle schon Mathe angewählt. Sofern bei diesen Voreinstellungen Änderungen gewünscht sind, können diese dann in den indivduellen Wahlbögen vorgenommen werden.
+Zum Beispiel könnten Sie bei allen Schülerinnen und Schülern schon *"Sport" als "mündlichen" GK* voreintragen oder allen schon *"Englisch Schriftlich"* geben. Ebenso haben alle schon Mathe angewählt. Sofern bei diesen Voreinstellungen Änderungen gewünscht sind, können diese dann in den individuellen Wahlbögen vorgenommen werden.
 
-Klicken Sie in in jeder Fach-Zeile in die Spalte für den Lernabschnitt, um ein M oder S einzustellen. In der Qualiafikationsphase werden die Einstellungen bei einem Klick auf Q1.1 automatisch für die übrigen Halbjahre hochgeschrieben.
+Klicken Sie in in jeder Fach-Zeile in die Spalte für den Lernabschnitt, um ein M oder S einzustellen. In der Qualifikationsphase werden die Einstellungen bei einem Klick auf Q1.1 automatisch für die übrigen Halbjahre hochgeschrieben.
 
 Das Fenster zur Kurswahl wird im Detail in den Artikel zur Kurswahl noch beschrieben. Hier in Kürze: rechts werden Fehler dargestellt, unten Stundensummen. Da es sich um eine nicht vollständig ausgefüllte Vorlage handelt, werden hier naturgemäß noch viele Fehler stehenbleiben.
 
@@ -84,6 +84,6 @@ Legen Sie bei Wunsch noch einen **Mailtext** fest, falls Beratungsbögen per Ema
 Nachdem ein Abiturjahrgang eingestellt wurde, können die Schülerinnen und Schüler ihre Kurswahlen vornehmen.
 :::
 
-Nehmen Sie bei Wunsch die über diese Einführung hinausgehenden Artikel in der **App Oberstufe** zur Einstellungen bezüglich der **Tabs Fächer und Beratung** Kenntnis.
+Nehmen Sie bei Wunsch die über diese Einführung hinausgehenden Artikel in der **App Oberstufe** zu den Einstellungen bezüglich der **Tabs Fächer und Beratung** Kenntnis.
 
 Das Handbuch selbst geht in **Kapitel III - Vorbereiten eines Jahrgangs** weiter, in dem noch einmal sichergestellt wird, dass die Schülermenge des betreffenden Oberstufenjahrgangs aktuell ist. 

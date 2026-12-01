@@ -6,10 +6,10 @@ Typische Alternativen sind die Wahl der Leistungskurse, der Abiturfächer, event
 
 Gleichzeitig werden die Laufbahnen durch die Jahrgangskoordinationen und die dafür verantwortliche **Oberstufenkoordination** auf Gültigkeit geprüft, so dass alle Schüler mindestens eine garantiert zulässige Laufbahn von der EF über die Q2 bis zum Abitur haben und diese auch so vollständig - natürlich vorbehaltlich später eventuell möglicher Umwahlen - gewählt ist. 
 
-:::tip APO GOSt und Kommmentare
-Konsultieren Sie unbedingt zusätzlich zu diesem Handbuch die jeweils für einen Jahrgang gültige APO GOSt und die zugehörigen Verwaltungsvorschriften und Kommentare. Die Oberstufenkoordination klärt eventuelle Unklarheiten mit der zuständigen übergeordneten Stelle. Dieses Handbuch versteht sich als praktische Anleitung, nicht als rechtlich belastbare Erläutung einer Prüfungsordnung.
+:::tip APO GOSt und Kommentare
+Konsultieren Sie unbedingt zusätzlich zu diesem Handbuch die jeweils für einen Jahrgang gültige APO GOSt und die zugehörigen Verwaltungsvorschriften und Kommentare. Die Oberstufenkoordination klärt eventuelle Unklarheiten mit der zuständigen übergeordneten Stelle. Dieses Handbuch versteht sich als praktische Anleitung, nicht als rechtlich belastbare Erläuterung einer Prüfungsordnung.
 
-Sind Sie neu in der Oberstufenberatung, ist an dieser Stelle zu empfehlen, die Paragrahpen der APO GOSt bezüglich der Belegpflichten und vorgesehenen Kurse/Kursarten zu lesen.
+Sind Sie neu in der Oberstufenberatung, ist an dieser Stelle zu empfehlen, die Paragraphen der APO GOSt bezüglich der Belegpflichten und vorgesehenen Kurse/Kursarten zu lesen.
 
 Auch die in Schulverwaltungssoftware enthaltenen Prüfalgorithmen sind als Unterstützung zu verstehen: die Verantwortung für die Korrektheit der Beratungsprozesse liegt immer bei den zuständigen Menschen.
 :::
@@ -26,7 +26,7 @@ Planen Sie im Vorfeld und räumen Sie ausreichend Vorlauf ein.
 
 ## Im SVWS-Client 
 
-Öffenen Sie im SVWS-Client eine Schülerin aus dem *Jahrgang 10* oder aus *einem der Oberstufenjahrgänge*.
+Öffnen Sie im SVWS-Client eine Schülerin aus dem *Jahrgang 10* oder aus *einem der Oberstufenjahrgänge*.
 
 ![Schülermenge Gost, dann gibt es die Laufbahnplanung](./graphics/client_laufbahnplanung.png "Der Tab der Laufbahnplanung ist nun zugänglich.")
 
@@ -130,7 +130,7 @@ Es ist zu beachten, dass ein PJK keine fachlichen Pflichtbelegungen eines Grund-
 
 Lesen Sie den Artikel zu den Gleichwertigen Komplexen Leistungsnachweisen gKl, um diese für die Laufbahnwahlen zur Verfügung zu stellen.
 
-## Laufbahnplaung mit WebLuPO
+## Laufbahnplanung mit WebLuPO
 
 Möchten Sie WebLuPO einsetzen, lesen Sie im Anschluss den im Inhaltsverzeichnis verlinkten Artikel.
 

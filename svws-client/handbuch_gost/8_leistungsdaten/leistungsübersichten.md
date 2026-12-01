@@ -14,7 +14,7 @@ Vor der Konferenz sollte noch einmal geprüft werden, ob alle Daten wie Konferen
 
 Öffnen Sie dann die Reportverwaltung:
 
-![Reportverwaltung SchILD-NRW 3](./graphics/schild3_reports_übersicht.png "Öffenen Sie die Leistungsübersichten in der Reportverwaltung.")
+![Reportverwaltung SchILD-NRW 3](./graphics/schild3_reports_übersicht.png "Öffnen Sie die Leistungsübersichten in der Reportverwaltung.")
 
 Wählen Sie das Verzeichnis Ihrer *Basisreportsammlung* an.
 
@@ -27,7 +27,7 @@ Nutzen Sie die Anleitung in der SchILD-NRW-3-Dokumentation zur Installation der 
 Hier im Beispiel wurde die *Q1* ausgewählt. Im Screenshots sind drei Leistungsübersichten für die Q-Phase zu sehen:
 * die erste ist für die Beamerprojektion optimiert.
 * die zweite ist für einen Listendruck oder die Verteilung als pdf vorgesehen.
-* in der dritten Leistungsüberscht sind ebenfalls *Teilleistungen* enthalten.
+* in der dritten Leistungsübersicht sind ebenfalls *Teilleistungen* enthalten.
 
 Doppelklicken Sie auf den gewünschten Report. Stellen Sie sicher, dass im Auswahlmenü `die ganze Gruppe` oder die ausgewählten Schüler angewählt sind, wenn die Liste für mehr als die eine aktiv angewählte Person erzeugt werden soll.
 

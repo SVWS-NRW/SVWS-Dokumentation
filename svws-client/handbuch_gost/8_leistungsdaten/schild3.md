@@ -26,12 +26,12 @@ Nehmen Sie an dieser Stelle den Haken bei **Status** zur Kennntis, falls Sie **E
 
 ![Schüler Leistungsdaten](./graphics/schild3_schüler_leistungsdaten.png "Tragen Sie individuelle Leistungsdaten ein.")
 
-Sie finden nun über die Reiter **Schüler ➔ Akt. Halbjahr ➔ Leistungsdaten** die *Lernaschnitte* und dann dort die Fächer/Kurse mit den Eintragungsmöglichkeiten für die **Noten**, **Fehlstunden** und **Unentschuldigten Fehlstunden**.
+Sie finden nun über die Reiter **Schüler ➔ Akt. Halbjahr ➔ Leistungsdaten** die *Lernabschnitte* und dann dort die Fächer/Kurse mit den Eintragungsmöglichkeiten für die **Noten**, **Fehlstunden** und **Unentschuldigten Fehlstunden**.
 
 Je nach persönlicher Vorliebe könenn die **Noten** auch als **Punkte** dargestellt werden.
 
 ::: tip Abiturfächer
-Ebenso können hier die **Abiturfächer** direkt eingetragen werden. Üblicherweise werden diese jedoch über die Laufbahnplanung im SVWS-Client mit verwaltet und dann bein Übertragen einer Blockung automatisch gesetzt und somit nicht mehr über SchILD-NRW 3 verwaltet. Technisch lassen sich die Abiturfächer aber nach wie vor in SchILD-NRW 3 verändern.
+Ebenso können hier die **Abiturfächer** direkt eingetragen werden. Üblicherweise werden diese jedoch über die Laufbahnplanung im SVWS-Client mit verwaltet und dann beim Übertragen einer Blockung automatisch gesetzt und somit nicht mehr über SchILD-NRW 3 verwaltet. Technisch lassen sich die Abiturfächer aber nach wie vor in SchILD-NRW 3 verändern.
 :::
 
 ## Eintrag über Gruppenprozesse
@@ -76,7 +76,7 @@ Der Gruppenprozess **Fächer ohne Noten suchen** ist mitunter wertvoll, wenn Sie
 
 Der Gruppenprozess **Fächer ohne Lehrkraft suchen** kann ausprobiert werden und jeder im Vorfeld gefundene und behobene Fehler ist gut. In der Praxis stellt sich jedoch aber eher das Problem, dass ein Fach/Kurs eine falsche Lehrkraft zugeordnet hat, da ein Lehrkraftwechsel nicht korrekt nachgetragen wurde. Bei diesem Problem hilft der Gruppenprozess somit nicht weiter.
 
-Erfassen Sie Fehlstunden als Gesamtzahl, können Sie diese über **Fehlstunden-Summen manuell eingeben** komfortabel in den **Allgemeinen Angaben** des Lernaschnitts bei den Schülermenge nachtragen.
+Erfassen Sie Fehlstunden als Gesamtzahl, können Sie diese über **Fehlstunden-Summen manuell eingeben** komfortabel in den **Allgemeinen Angaben** des Lernabschnitts bei den Schülermenge nachtragen.
 
 Ebenso bilden Sie die Summen aus den fachbezogenen eingetragenen Fehlstunden über **Fehlstunden-Summen autom. berechnen**. Dieser Gruppenprozess muss immer ausgeführt werden, wenn Fehlstundensummen fachbezogen nachgetragen wurden. Dies gilt auch, wenn noch Fehlstunden später "entschuldigt" wurden. Dass hier nicht aktualisiert wird, ist eine häufige Fehlerquelle.
 

@@ -14,7 +14,7 @@ Versorgen Sie Ihre Wiederholer. Diese können in SchILD und im SVWS-Client erst 
 
 Unter SchILD-NRW 3 können Sie Abiturdaten exportieren. Dieser Vorgang ist nach dem Schuljahreswechsel nicht mehr möglich. Speichern Sie daher diese Datei, die eventuell ein Schulträger haben möchte, direkt zum Abschluss des Abiturprozesses an einem sinnvollen Ort ab.
 
-Gehen Sie in SchILD-NRW 3 auf **Verwaltung** und wählen Sie dort **Export** und anschliend klicken Sie auf `Abiturdaten`. 
+Gehen Sie in SchILD-NRW 3 auf **Verwaltung** und wählen Sie dort **Export** und anschließend klicken Sie auf `Abiturdaten`. 
 
 Wählen Sie ein Verzeichnis, zum Beispiel ein Unterordner zum aktuellen Schuljahr in Ihrem Abiturverzeichnis und klicken Sie auf `Daten exportieren`. 
 
@@ -22,7 +22,7 @@ Wählen Sie ein Verzeichnis, zum Beispiel ein Unterordner zum aktuellen Schuljah
 
 ## Archivablage kontrollieren
 
-Kontrollieren Sie, dass Sie alles archiviert haben, das Sie archiveren wollen und/oder müssen.
+Kontrollieren Sie, dass Sie alles archiviert haben, das Sie archivieren wollen und/oder müssen.
 
 ---
 

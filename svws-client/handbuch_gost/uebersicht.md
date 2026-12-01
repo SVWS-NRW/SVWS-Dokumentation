@@ -1,6 +1,6 @@
 # Inhaltsübersicht
 
-Grundsätzlich werden alle Bereiche des SVWS-Clients oder von SchILD-NRW 3 in deren Dokumenationen beschrieben. Hier werden die Informationen bei Bedarf knapp doppelt aufgenommen, so dass die Oberstufenkoordination in diesem Handbuch nahtlos abgedeckt wird.
+Grundsätzlich werden alle Bereiche des SVWS-Clients oder von SchILD-NRW 3 in deren Dokumentationen beschrieben. Hier werden die Informationen bei Bedarf knapp doppelt aufgenommen, so dass die Oberstufenkoordination in diesem Handbuch nahtlos abgedeckt wird.
 
 Weitere Details sind den speziellen Artikeln zu entnehmen, die über das Inhaltsverzeichnis erreicht werden können.
 
@@ -8,7 +8,7 @@ Manche Artikel, die zur Dokumentation des SVWS-Clients gehören, sind über das 
 
 ## I. Grundlegende Vorbereitungen der Datenbank
 
-In diesem Kapitel wird erkläutert, wie Sie die grundlegende Einstellungen und Anpassungen Ihrer Daten vornehmen, die nur einmal sauber vorgenommen werden müssen.
+In diesem Kapitel wird erkläutert, wie Sie die grundlegenden Einstellungen und Anpassungen Ihrer Daten vornehmen, die nur einmal sauber vorgenommen werden müssen.
 
 Ebenso kann hier eine Bearbeitung notwendig werden, wenn sich die rechtlichen oder pädagogischen Rahmenbedingungen ändern, wenn also neue Fächer vorgesehen sind oder sich deren Statistikbezeichnungen ändern oder an Ihrer Schule ein neues Fach angeboten wird.
 
@@ -19,11 +19,11 @@ Hat man eine bestehende und über Jahre gewachsene Datenbank übernommen, lohnt 
 
 ## II. Vorlagen im Allgemeinen und für bestimmte Jahrgänge
 
-In diesem Kapitel wird beschrieben, wie die Rahmenbedinungen an der Schule allgemein und für konkrete Abiturjahrgänge sind.
+In diesem Kapitel wird beschrieben, wie die Rahmenbedingungen an der Schule allgemein und für konkrete Abiturjahrgänge sind.
 
 Das bedeutet, es werden die Projektkurse eingestellt oder es wird definiert, welche Fremdsprachen belegt werden können oder welche Fächer grundsätzlich als Grundkurs (GK) oder Leistungskurs (LK) zur Verfügung stehen können.
 
-Im Anschluss an diese allgemeine Einstellung wird für jeden Abiturjahrgang festgelegt, welche Rahmenbedinungen dort im Allgemeinen gelten: Vielleicht gab as in einem Abiturjahrgang den Projektkurs "Tolles Bio-Projekt!" (PJBio), aber im nächsten Abiturjahrgang wird dieser nicht angeboten, dafür aber eventuell ein "Großartiges Erziehungswissenschaft-Physik-Projekt" (PJEP).
+Im Anschluss an diese allgemeine Einstellung wird für jeden Abiturjahrgang festgelegt, welche Rahmenbedingungen dort im Allgemeinen gelten: Vielleicht gab es in einem Abiturjahrgang den Projektkurs "Tolles Bio-Projekt!" (PJBio), aber im nächsten Abiturjahrgang wird dieser nicht angeboten, dafür aber eventuell ein "Großartiges Erziehungswissenschaft-Physik-Projekt" (PJEP).
 
 Auch Profile von verpflichtend zusammen belegten Fächern oder von Fächern, die sich gegenseitig ausschließen werden hier besprochen.
 
@@ -45,7 +45,7 @@ Ebenso lassen sich in den Kursen Plätze für Externe Schülerinnen einstellen, 
 
 An dieser Stelle ist eventuell eine Rückkopplung mit dem vorherigen Kapitel notwendig, beziehungsweise muss im vorherigen Kapitel schon an die Blockung gedacht werden und Schüler müssen so beraten werden, dass sich eine Blockung erstellen lässt, in der alle Laufbahnwahlen wie beraten abgebildet sind.
 
-Hier werden auch Umwahlen abgeckt sowie das Festlegen von mündlichen und schriftlichen Grundkursen (GKM und GKS) wie den Leistungskursen und den Abiturfächern.
+Hier werden auch Umwahlen abgedeckt sowie das Festlegen von mündlichen und schriftlichen Grundkursen (GKM und GKS) wie den Leistungskursen und den Abiturfächern.
 
 ## VI. Listendruck und der Reportexplorer
 
@@ -57,7 +57,7 @@ Nun müssen Kurslisten gedruckt werden. In diesem Kapitel wird auch erstmals das
 
 Nachdem Kurse belegt werden müssen auch schriftliche Leistungen erbracht werden. Im SVWS-Client ist eine praktische Funktion zur Planung von Klausuren basierend auf den belegten Kursen enhalten, um möglichst effizient alle Klausuren zu verplanen.
 
-Während der Klausurplanung werden die Schriebenden auf Räume mit gegebenen Raumgrößen verteilt.
+Während der Klausurplanung werden die Schreibenden auf Räume mit gegebenen Raumgrößen verteilt.
 
 ## VIII. Der SVWS-WebNotenManager und Leistungsdaten
 
@@ -67,7 +67,7 @@ Dieses Kapitel erläutert diese Möglichkeiten und erläutert ebenfalls den Druc
 
 ## IX. Zeugnisdruck und Versetzung
 
-Nachdem alle Noten eingeholt sind, muss gesichtet werden, ob eine Versetzung in die EF erreicht wurde, ob gegebenfalls über ein Fortführen der Q-Phase nachzudenken ist, ob der schulische Teil der Fachhochschulreife (FHR) erreicht wurde oder ob die Abiturzulassung erreicht wurde.
+Nachdem alle Noten eingeholt sind, muss gesichtet werden, ob eine Versetzung in die EF erreicht wurde, ob gegebenenfalls über ein Fortführen der Q-Phase nachzudenken ist, ob der schulische Teil der Fachhochschulreife (FHR) erreicht wurde oder ob die Abiturzulassung erreicht wurde.
 
 Es gibt unterschiedliche Zeugnisse wie am Ende der EF, Abgangszeugnisse oder Abschlusszeugnisse und die Leistungsübersichten der Q-Phase.
 
@@ -77,7 +77,7 @@ Zum Abschluss werden die Schülerinnen und Schüler für die Versetzung, den Abs
 
 ## X. Abitur
 
-Das Abitur besteht über das vorherige Kapitel hinaus aus der Abiturzulassung und den Abiturprüfungen, an die sich gegebenfalls noch freiwillige Nachprüfungen und Bestehensprüfungen anschließen.
+Das Abitur besteht über das vorherige Kapitel hinaus aus der Abiturzulassung und den Abiturprüfungen, an die sich gegebenenfalls noch freiwillige Nachprüfungen und Bestehensprüfungen anschließen.
 
 Während des Prozesses finden weiterhin die Sitzungen des Zentralen Abiturausschusses statt, für die ebenfalls einige Drucke auszuführen sind.
 

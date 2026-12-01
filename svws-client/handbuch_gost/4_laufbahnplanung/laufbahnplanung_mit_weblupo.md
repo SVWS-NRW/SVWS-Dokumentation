@@ -21,7 +21,7 @@ Es gibt mehrere Möglichkeiten, mit WebLuPO zu arbeiten
 Nutzen Sie die obigen Wege alleine oder in Kombination oder andere Möglichkeiten so, wie es an Ihrer Schule sinnvoll erscheint.
 
 :::tip Dateiendungen und MS Windows
-Hier im Handbuch werden die Schüler-Laufbahnwahldateien als ".lp"-Datei bezeichnet. Beachten Sie, dass MS Windows per Standard Dateienungen ausblendet, Sie diese also nicht sehen.
+Hier im Handbuch werden die Schüler-Laufbahnwahldateien als ".lp"-Datei bezeichnet. Beachten Sie, dass MS Windows per Standard Dateiendungen ausblendet, Sie diese also nicht sehen.
 
 WebLuPO selbst läuft im Browser und setzt somit kein MS Windows voraus.
 :::
@@ -52,12 +52,12 @@ Gehen Sie über die `App Oberstufe`, dann wählen Sie Ihren gewünschten **Abitu
 
 Klicken Sie im **Tab Laufbahnen** auf `Exportiere alle`.
 
-Es wird eine gepackte Datei mit allein Laufbahnwahlen generiert, die Sie über die Download-Mechanik Ihres Browsers speichern. Per Standard heißt die Datei `Laufbahnplanungen.zip`, die Sie noch umbennnen können, etwa, in dem Sie den Abiturjahrgang und den Jahrgang hinzufügen.
+Es wird eine gepackte Datei mit allein Laufbahnwahlen generiert, die Sie über die Download-Mechanik Ihres Browsers speichern. Per Standard heißt die Datei `Laufbahnplanungen.zip`, die Sie noch umbenennen können, etwa, in dem Sie den Abiturjahrgang und den Jahrgang hinzufügen.
 
 Diese Datei können Sie im Anschluss entpacken.
 
-:::tip Enpacken Sie die Dateien
-Wie Sie dies machen, hängt vom verwendeten Betriebssystem ab. Unter MS Windws klicken Sie im Windows-Explorer mit der rechten Maustaste auf die Datei und wählen Sie "Alle Extrahieren..."
+:::tip Entpacken Sie die Dateien
+Wie Sie dies machen, hängt vom verwendeten Betriebssystem ab. Unter MS Windows klicken Sie im Windows-Explorer mit der rechten Maustaste auf die Datei und wählen Sie "Alle Extrahieren..."
 :::
 
 Lassen Sie nun die Fachwahlen in einem Ihnen passenden WebLuPO-Modus durchführen. Am Ende von diesem Prozess haben Sie viele WebLUPO-Wahldateien, die wieder in den SVWS-Client eingelesen werden müssen.
