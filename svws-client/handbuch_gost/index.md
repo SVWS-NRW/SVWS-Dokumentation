@@ -2,7 +2,7 @@
 
 Dieses Handbuch richtet sich an Personen, die Aufgaben der **Oberstufenkoordination (Gy)** oder **Abteilungsleitungen der gymnasialen Oberstufe (Ge)** in NRW in Gänze oder Teilen wahrnehmen.
 
-Weiterhin gibt unter vielel Bezeichnungen es einen Jahrgang betreuende "Jahrgangskoordindatoren", "Beratungslehrer", über Entlastungsstunden und/oder Beförderungsstellen unterstützende Lehrkräfte, die Teile dieses Handbuch hilfreich finden könnten.
+Weiterhin gibt es unter vielen Bezeichnungen einen Jahrgang betreuende "Jahrgangskoordinatoren", "Beratungslehrer", über Entlastungsstunden und/oder Beförderungsstellen unterstützende Lehrkräfte, die Teile dieses Handbuch hilfreich finden könnten.
 
 :::tip Handbuch 1.0
 Ob sich jemand erstmals einarbeitet, sich im neuen SVWS-Client orientiert oder etwas noch einmal nachschlagen möchte: Hier ist das Handbuch!
@@ -47,7 +47,7 @@ Alle diese Möglichkeiten können Sie über die [Webseite des MSB zu Schulverwal
 Aus der Praxis hat sich der Rat ergeben: Bei Problemen ist es oft zeiteffektiv, die Hilfemöglichkeiten schnell in Anspruch zu nehmen, anstatt alleine viel Zeit drauf zu verwenden. Die Fachberatung hilft gerne!
 :::
 
-Dieses Handbuch ist nicht als rechtliche Beratung zum Beispiel aber nicht beschränkt auf die APO-GOSt zu verstehen.
+Dieses Handbuch ist nicht als rechtliche Beratung, zum Beispiel aber nicht beschränkt auf die APO-GOSt, zu verstehen.
 
 ## Das Schuljahr in der Übersicht
 
@@ -73,7 +73,7 @@ Dann gibt es Aufgaben der **Schulischen Administration**. Dieser Bereich ist sch
 
 Darüber hinaus wird die Oberstufenkoordination auch von **Jahrgangskoordinatoren** (oder Jahrgangsberatungslehrkräften oder...)
 
-Wichtig ist an dieser Stelle, dass Ihnen klar ist, welche Rolle(n) Sie haben und wann und wo Sie andere Personen beauftragen, die Grundlagen für Ihre Arbeit zu schaffen. Zum Beispiel: Sind Sie persönlich verantwortlich, den SVWS-WebNotenManager aufzusetzen, für das Oberstufen-Noteneinsammeln vorzubereiten und dann die Noten einzusammeln? Oder fallen diese Aufgaben bei Ihnen in den Bereich der IT beziehungsweise an einen SVWS-Beauftragten (m/w/d)?
+Wichtig ist an dieser Stelle, dass Ihnen klar ist, welche Rolle(n) Sie haben und wann und wo Sie andere Personen beauftragen, die Grundlagen für Ihre Arbeit zu schaffen. Zum Beispiel: Sind Sie persönlich verantwortlich, den SVWS-WebNotenManager aufzusetzen, für das Oberstufen-Noteneinsammeln vorzubereiten und dann die Noten einzusammeln? Oder fallen diese Aufgaben bei Ihnen in den Bereich der IT beziehungsweise an mit Schulverwaltungsorganisation beauftragte Person?
 
 Stellen Sie für sich und andere Rollenklarheit her, mit dem Ziel, effektiv und ohne vermeidbare Hektik durch das Schuljahr zu kommen.
 

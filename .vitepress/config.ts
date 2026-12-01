@@ -416,7 +416,7 @@ export default defineConfig(({ mode }) => {
 								{ text: 'Leistungsdaten verwalten', link: '/svws-client/handbuch_gost/8_leistungsdaten/', collapsed: true, items: [
 									{ text: 'Leistungsdaten mit SchILD-NRW 3', link: '/svws-client/handbuch_gost/8_leistungsdaten/schild3.md' },
 									{ text: 'Weitere Zeugnisdaten', link: '/svws-client/handbuch_gost/8_leistungsdaten/bemerkungen_projektkurs.md' },
-									{ text: '[Teilleistungen]' },
+									{ text: '[Teilleistungen]', link: '/svws-client/handbuch_gost/8_leistungsdaten/teilleistungen.md' },
 									{ text: 'FHR prüfen und berechnen', link: '/svws-client/handbuch_gost/8_leistungsdaten/fhr_q-phase.md' },
 									{ text: 'Übersichten drucken', link: '/svws-client/handbuch_gost/8_leistungsdaten/leistungsübersichten.md' },
 							 	] },
