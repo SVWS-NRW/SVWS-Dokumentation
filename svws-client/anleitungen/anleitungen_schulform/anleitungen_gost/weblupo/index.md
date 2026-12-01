@@ -32,7 +32,7 @@ Ebenso sind *Unzulässige Kombinationen* anzulegen, etwa, wenn sich bestimmte Ku
 
 Hierbei ist zu beachten: Konfigurieren Sie so wenig wie möglich, die allgemeinen Rahmenbedingungen, die durch die APO-GoST vorgegeben werden, sind schon im WebClient hinterlegt.
 
-Nachdem diese **Allgemeine Vorlage** erzeugt wurde, lassen sich links in der Auswahlliste die darauf basierenden Vorgaben für einen konkreten Abitur-Jahrgang festlegen. Erzeugen Sie einen neuen Abitur-Jahrgang mit einem Klick auf das **+**, dann ändern Sie die Vorlage gegebenfalls ab oder lassen Sie diese wie sie ist.
+Nachdem diese **Allgemeine Vorlage** erzeugt wurde, lassen sich links in der Auswahlliste die darauf basierenden Vorgaben für einen konkreten Abitur-Jahrgang festlegen. Erzeugen Sie einen neuen Abitur-Jahrgang mit einem Klick auf das **+**, dann ändern Sie die Vorlage gegebenenfalls ab oder lassen Sie diese wie sie ist.
 
 ### Tab Beratung
 
@@ -42,8 +42,8 @@ Unter dem **Tab Beratung** kann die Vorlage für SVWS-WebLuPO definiert werden, 
 
 Wechseln Sie auf den **Tab Laufbahn**, hier steht der *Schalter* `Export für alle` zur Verfügung, über den die SVWS-WebLuPO-Dateien erzeugt werden können.
 
-:::info Einzelene Schüler exportieren
-Möchten Sie zu einem späteren Zeitpunkt nur einzelene Schüler nach-exportieren, gehen Sie in der **App Oberstufe** zum **Tab Laufbahnen** und wählen dort den oder die zu exportierende Person an, dann ändert sich *Export für alle* zu `Exportiere Auswahl`.
+:::info Einzelne Schüler exportieren
+Möchten Sie zu einem späteren Zeitpunkt nur einzelne Schüler nach-exportieren, gehen Sie in der **App Oberstufe** zum **Tab Laufbahnen** und wählen dort den oder die zu exportierende Person an, dann ändert sich *Export für alle* zu `Exportiere Auswahl`.
 :::
 
 Es wird eine gepackte `.zip`-Datei erzeugt, in der die SVWS-WebLuPO-Dateien enthalten sind. Diese ist zu entpacken und die einzelnen Dateien sind je nach Schulorganisation an Schüler zu bringen.
@@ -62,7 +62,7 @@ Bei der Wahl fallen wieder SVWS-WebLuPO-Dateien an, die dort exportiert werden u
 
 Gehen Sie wieder in der **App Oberstufe** in den **Tab Laufbahnen** und wählen Sie den betreffenden *Abitur-Jahrgang* an.
 
-Klicken Sie nun auf `Importieren...` und wählen Sie im sich öffnenden Auswahlfenster die zu importierneden `.lp`-Dateien aus.
+Klicken Sie nun auf `Importieren...` und wählen Sie im sich öffnenden Auswahlfenster die zu importierenden `.lp`-Dateien aus.
 
 :::tip Mehrere Dateien anwählen
 Um alle Dateien auszuwählen, drücken Sie `Strg + A`, um mehrere Dateien zu selektieren, klicken Sie die Dateien mit gedrückter `Strg`-Taste an. Um Dateien *von* einem Schüler *bis* zu einem anderen anzuwählen, klicken Sie die oberste Datei an, dann klicken Sie mit gedrückter `Shift`-Taste die untere Datei an.

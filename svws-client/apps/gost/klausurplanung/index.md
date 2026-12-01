@@ -14,7 +14,7 @@ Es können für beide Quartale für jedes Fach und Kursart Vorgaben der jeweilig
 
 Zusätzliche Fächer können mit **+** ergänzt werden.
 
-Verändert werden können diese Parameter, welche die Rahmenbedindungen einer Klausur wiedergeben:
+Verändert werden können diese Parameter, welche die Rahmenbedingungen einer Klausur wiedergeben:
 
 ![gost_klausurplanung_vorlage_2](.\graphics\gost_klausurplanung_vorlage_2.png "Stellen Sie die Rahmenbedingungen für eine Klausur ein.")
 

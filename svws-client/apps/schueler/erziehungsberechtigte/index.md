@@ -1,4 +1,4 @@
-# Erziehungsberechtige
+# Erziehungsberechtigte
 In diesem Bereich werden Ihnen die Erziehungsberechtigten einer Schülerin beziehungsweise eines Schülers angezeigt und bearbeitet.
 
 ![Erziehungsberechtigte](./graphics/SVWS_schueler_erziehungsberechtigte.png "Tragen Sie hier die Erziehungsberechtigten ein.")
@@ -13,7 +13,7 @@ Hier sehen Sie beispielhaft eingetragene Erziehungsberechtigte sowie einen eigen
 
 Wählen Sie die *Erzieherart* aus. Dazu können Sie unter den eingetragenen Erzieherarten per Auswahlmenü wählen.
 
-![Auswahlfenster Erzieherart auswählen](./graphics/SVWS_schueler_erzieherart-auswahl.png "Es wird ein Auswahlenster aufgerufen, um die Erzieherart auszuwählen.")
+![Auswahlfenster Erzieherart auswählen](./graphics/SVWS_schueler_erzieherart-auswahl.png "Es wird ein Auswahlfenster aufgerufen, um die Erzieherart auszuwählen.")
 
 Wählen Sie die gewünschte *Erzieherart*. Weitere Möglichkeiten können in der **App Schule** ➜ **Kataloge** ➜ **Erzieherarten** bearbeitet und bei Bedarf ergänzt werden.
 

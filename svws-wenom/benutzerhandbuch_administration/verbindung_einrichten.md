@@ -1,6 +1,6 @@
 # Verbindung einrichten
 
-Die Einrichtung der Verbindung zur Synchronisation zwischen dem SVWS-Server und dem externen WeNoM-Server obliegt der für die Schule zuständigen **schulfachlichen Administration**, gegebenfalls also der Schulleitung, Stellvertretung oder Beauftragte/technische Koordinatoren/Schuladmins. Es werden somit höhere Rechte beim Benutzer des SVWS-Servers benötigt.
+Die Einrichtung der Verbindung zur Synchronisation zwischen dem SVWS-Server und dem externen WeNoM-Server obliegt der für die Schule zuständigen **schulfachlichen Administration**, gegebenenfalls also der Schulleitung, Stellvertretung oder Beauftragte/technische Koordinatoren/Schuladmins. Es werden somit höhere Rechte beim Benutzer des SVWS-Servers benötigt.
 
 Zur Einrichtung eines neuen WebNotenManagers im SVWS-Server drücken Sie das Pluszeichen unter **Noten -> Administration -> Serververbindungen -> Server**.
 

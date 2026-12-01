@@ -14,15 +14,15 @@ Einige aufgeführte Fehlertypen können unter Umständen vollständig verschwind
 
 ## Schulkonfiguration
 
-* Fehler in der Gliederung, zum Beispiel dass eine - zur Zeit der Dokuerstellung - aktuelle Q2 läuft noch als G8. 
+* Fehler in der Gliederung, zum Beispiel dass eine - zur Zeit der Dokumenterstellung - aktuelle Q2 läuft noch als G8. 
 
-* Nicht ASD-konforme Jahrgangsbeichnungen. Zum Beispiel könnte eine Stufe *EF* aus historischen Gründen noch *11* heißen.
+* Nicht ASD-konforme Jahrgangsbezeichnungen. Zum Beispiel könnte eine Stufe *EF* aus historischen Gründen noch *11* heißen.
 
 ## Schülerinnen und Schüler
 
-* Schüler mit *Status Abgang* haben noch *Kurszuweisungen*. Das ist nicht immer erkennbar. Dies sind oft Bedienereingaben, kam aber bei ungünstigen Szenarian auch schon ohne Fehler durch Benutzer vor. Dadurch scheitern Teile der Klausurplanung, möglicherweise dann auch Untisexporte, u.a.
+* Schüler mit *Status Abgang* haben noch *Kurszuweisungen*. Das ist nicht immer erkennbar. Dies sind oft Bedienereingaben, kam aber bei ungünstigen Szenarien auch schon ohne Fehler durch Benutzer vor. Dadurch scheitern Teile der Klausurplanung, möglicherweise dann auch Untisexporte, u.a.
 
-* **Nicht existende Schüker sind als Externe noch vorhanden:** Zu *löschende Schüler*, die nicht an der Schule angekommen sind, werden auf einen falschen Status gesetzt (etwa *Extern*) und somit mit fehlerhaften/unvollständigen Angaben in Abijahrgängen geladen. Schüler können in solchen Fällen schadlos gelöscht werden, da sie durch Zurücksetzen der Löschmarkierung wieder aktiviert werden können.
+* **Nicht existende Schüler sind als Externe noch vorhanden:** Zu *löschende Schüler*, die nicht an der Schule angekommen sind, werden auf einen falschen Status gesetzt (etwa *Extern*) und somit mit fehlerhaften/unvollständigen Angaben in Abijahrgängen geladen. Schüler können in solchen Fällen schadlos gelöscht werden, da sie durch Zurücksetzen der Löschmarkierung wieder aktiviert werden können.
 
 * **Mysterium Deutschförderung unmöglich:** Nach der Statistik kommen Schüler aus dem Ausland und werden so auch korrekt mit "Schule aus dem Ausland" erfasst. Die *Klassenart* ist aber nicht *Deutschförderung*. Das führt dazu, dass die Schüler beim Schuljahreswechsel *Versetzt* werden und die Herkunft *Eigene Schule* im *Schulbesuch* bekommen. Damit können die im folgenden Schuljahr nicht mehr an der *Deutschförderung* teilnehmen und es gibt einen Fehler, dessen Ursache jedoch im vergangenen Schuljahr zu suchen ist. 
 

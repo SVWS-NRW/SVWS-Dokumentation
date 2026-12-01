@@ -10,7 +10,7 @@ Wählt man hier einen Lernabschnitt - ein spezifisches *Halbjahr* - werden die D
 
 Einige der Daten werden automatisch aus anderen Daten in der Datenbank ausgefüllt, andere sind einzutragen. Im Screenshot wurde der Lernabschnitt der Klasse 9 gewählt.
 
-![Daten zur Klasse 9 bei dieser Schülern](./graphics/SVWS_schueler_lernabschnitte_klassendaten.png "Die Klassendaten sind teilweise direkt eingetragen, teilweise übernommen.")
+![Daten zur Klasse 9 bei diesen Schülern](./graphics/SVWS_schueler_lernabschnitte_klassendaten.png "Die Klassendaten sind teilweise direkt eingetragen, teilweise übernommen.")
 
 Wird hier zum Beispiel die Klasse *09a* gewählt, werden die Daten für die **Klassenleitung** automatisch übernommen.
 
@@ -28,7 +28,7 @@ Bei der Gliederung und Organisationsform lassen sich die Werte abrufen, die für
 
 ![Mögliche Einträge in den Feldern "Organisationsform" und "Klassenart"](./graphics/SVWS_schueler_lernabschnitte_auswahlfelder.png "Mögliche Einträge der Dropdown-Felder für Organisationsform und Klassenart.")
 
-In der Organsiationsform etwa sind die unterschiedlichen Ganz- und Halbtagsoptionen auswählbar. Bei der Klassenart eine Profilklasse, der Standardfall der Regelklasse oder eine dediziert ausgewiesene Deutschförderklasse.
+In der Organisationsform etwa sind die unterschiedlichen Ganz- und Halbtagsoptionen auswählbar. Bei der Klassenart eine Profilklasse, der Standardfall der Regelklasse oder eine dediziert ausgewiesene Deutschförderklasse.
 
 Die **Förderschwerpunkte** dürfen leer bleiben. Schauen Sie in die Schlüsseltabellen und Eintragungshilfen von IT.NRW zur amtlichen Schulstatistik, welche Förderschwerpunkte in welcher Kombination der beiden Felder zulässig sind.
 

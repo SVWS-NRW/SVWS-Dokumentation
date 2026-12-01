@@ -1,13 +1,13 @@
 # Vermerkarten
 
-**Vermerke** sind eine sehr flexible and mächtige Möglichkeit, zusätzliche Informationen über Schülerinnen zu erfassen.
+**Vermerke** sind eine sehr flexible und mächtige Möglichkeit, zusätzliche Informationen über Schülerinnen zu erfassen.
 
 Die Vermerke sind über **Vermerkarten** strukturiert, die sich hier im Katalog definieren lassen.
 
 ![Kataloge Vermerkarten](./graphics/svws_kataloge_vermerkarten.png "Legen Sie Vermerkarten an, die später bei Schülern genutzt werden sollen.")
 
 ::: warning Datenschutzbestimmungen beachten
-Beachten Sie bitte schon bei der Anlange von Vermerkarten die geltenden Bestimmungen zum Datenschutz!
+Beachten Sie bitte schon bei der Anlage von Vermerkarten die geltenden Bestimmungen zum Datenschutz!
 :::
 
 ## Eine Anwendung als Beispiel

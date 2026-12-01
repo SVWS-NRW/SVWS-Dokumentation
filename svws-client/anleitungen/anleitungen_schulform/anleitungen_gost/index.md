@@ -1,6 +1,6 @@
 # Anleitungen zur Gymnasialen Oberstufe
 
-In diesem Bereich finden sich Anleitungen zur Gynmasialen Oberstufe, die nicht einem konkreten Tab zuzuordnen sind.
+In diesem Bereich finden sich Anleitungen zur Gymnasialen Oberstufee, die nicht einem konkreten Tab zuzuordnen sind.
 
 Die Grundlagen zur Konfigurationen der Abiturjahrgänge mit den
 

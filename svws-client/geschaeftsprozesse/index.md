@@ -268,12 +268,12 @@ Eine Ausführliche Beschreibung der Geschäftsprozesse befindet sich im [Benutze
 | Einwilligungen anlegen und verwalten ||||
 | Zugangsdaten und Einwilligungen für Lernplattformen verwalten ||||
 
-### Erziehungsberechtige
+### Erziehungsberechtigte
 
 |   |   |   |   |
 |---|---|---|---|
 | Datensätze anlegen ||||
-| Unterschiedliche Arten von Erziehungsberechtigen zuweisen ||||
+| Unterschiedliche Arten von Erziehungsberechtigten zuweisen ||||
 | Informationspflicht eintragen (erhält Anschreiben) ||||
 
 ### Ausbildungsbetriebe

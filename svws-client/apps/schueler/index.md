@@ -22,7 +22,7 @@ Im grünen Viereck sind die **Filter** aufgeführt.
 
 * Mit dem Filtern auf den **Status** kann man beispielsweise aktive oder auch Schüler mit Abschluss auswählen. Per Standard ist *Aktiv* und *Extern* gesetzt, so dass die Schüler angezeigt werden, welche die im normalen Schulbetrieb befindlichen Personen abbilden.
 
-Es lassen sich mehrere Status gleichzeigt anwählen:
+Es lassen sich mehrere Status gleichzeitig anwählen:
   * Im Zuge der Aufnahme lassen sich Personen im Status *Warteliste* parken. Personen, die für das kommende Schuljahr aufgenommen wurden, erhalten den Status *Aufnahme*.
   * Schüler, die ihre Bildungslaufbahn an der Schule hinter sich haben, verfügen über den Status *Abgang* oder *Abschluss*. Letzteren Status erhalten sie, wenn sie einen von ihrem vorgesehenen Bildungsgang erhaltenen Abschluss erlangt haben.
   * Unter *Ehemlige* werden die Personen gesammelt, die aufgrund der automatischen Löschfristen nur noch einen rudimentären Datensatz, zum Beispiel ohne Leistungsdaten, haben.

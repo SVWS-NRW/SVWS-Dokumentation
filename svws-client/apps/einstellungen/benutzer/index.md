@@ -20,13 +20,13 @@ Per Checkbox angewählte Benutzer können **gelöscht** werden.
 
 Vergeben Sie einen **Anzeigenamen**, einen **Anmeldenamen** und ein erstes **Passwort**.
 
-Beim Anmeldenamen empfiehlt es sich bei Lehrkräften, das *Kürzel* zu verwenden. Das Passwort muss unter Umständen Mindestanfordernungen in Bezug auf Länge, Groß- und Kleinschreibung und/oder Sonderzeichen genügen.
+Beim Anmeldenamen empfiehlt es sich bei Lehrkräften, das *Kürzel* zu verwenden. Das Passwort muss unter Umständen Mindestanforderungen in Bezug auf Länge, Groß- und Kleinschreibung und/oder Sonderzeichen genügen.
 
 Das **X** oben rechts bricht die Eingabe ab.
 
-Ein Klicka auf `Weiter` legt den Benutzer an.
+Ein Klick auf `Weiter` legt den Benutzer an.
 
-## Benuter verwalten
+## Benutzer verwalten
 
 Ein angelegter und dann in der Auswahlliste angewählter Benutzer kann bearbeitet werden.
 
@@ -46,17 +46,17 @@ Dieser Benutzer hat nun die Rechte der Benutzergruppe.
 
 Hat ein Benutzer ein Einzelrecht, wird dies durch einen Haken in der Checkbox ☑ kenntlich gemacht.
 
-Manche Rechte sind in in Gruppen zusammengefasst. Hat ein Nutzer alle Rechte in einer Gruppe, wird die ganze Gruppe ebenfalls mit einer abgehakten Checkbox ☑ gekennzeichnet. Hat ein Nutzer mindestens ein Recht in der Gruppe, aber nicht alle, wird eine mit einem Punkt markierte Checkbox verwendet.
+Manche Rechte sind in Gruppen zusammengefasst. Hat ein Nutzer alle Rechte in einer Gruppe, wird die ganze Gruppe ebenfalls mit einer abgehakten Checkbox ☑ gekennzeichnet. Hat ein Nutzer mindestens ein Recht in der Gruppe, aber nicht alle, wird eine mit einem Punkt markierte Checkbox verwendet.
 
-Einem Benutzer können mehrere Benutzergruppen zugewiesen werden, so dass dieser Benutzer Rechte von mehreren Gruppen erhält. Eine Beutzergruppe entspricht einer Rolle, der die Person an Ihrer Schule nachkommt.
+Einem Benutzer können mehrere Benutzergruppen zugewiesen werden, so dass dieser Benutzer Rechte von mehreren Gruppen erhält. Eine Benutzergruppe entspricht einer Rolle, der die Person an Ihrer Schule nachkommt.
 
-Zusätzlich können einem Benutzer indivdiuell weitere Rechte gegeben werden.
+Zusätzlich können einem Benutzer individuell weitere Rechte gegeben werden.
 
 Hier im Screenshot ist zu sehen, dass die Person der Gruppe *Lehrer* zugeordnet wurde und zusätzlich noch individuell die Rechte *Vermerke ändern* und *KAoA-Daten ändern* erhält.
 
 ![Benutzer als Administrator gekennzeichnet](./graphics/SVWS_Benutzer_administrator.png "Ist ein Benutzer ein Administrator, wird dies hier angezeigt.")
 
-Die **Benutzergrupppe Administrator** nimmt eine Sonderrolle ein. Ein Admininistrator darf alles.
+Die **Benutzergruppe Administrator** nimmt eine Sonderrolle ein. Ein Administrator darf alles.
 
 In der Benutzerverwaltung ist ein *Administrator* noch einmal oberhalb der Kompetenzen gekennzeichnet.
 

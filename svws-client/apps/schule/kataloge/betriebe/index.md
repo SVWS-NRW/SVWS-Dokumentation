@@ -2,7 +2,7 @@
 
 Über den Katalog **Betriebe** können für die Schule relevante Unternehmen erfasst werden.
 
-Besonders für ein BK sind die Ausbildungsbetriebe relevant, aber auch andere Schulformen können eventuelle Praktiumsbetriebe erfassen. Ebenso kann das Sekretariat relevante Betriebe hinterlegen.
+Besonders für ein BK sind die Ausbildungsbetriebe relevant, aber auch andere Schulformen können eventuelle Praktikumsbetriebe erfassen. Ebenso kann das Sekretariat relevante Betriebe hinterlegen.
 
 ![Auswahlliste der Betriebe mit den Details](./graphics/svws_schule_kataloge_betriebe_auswahl.png "Wählen Sie einen Betrieb aus und setzen Sie die allgemeinen Details.")
 

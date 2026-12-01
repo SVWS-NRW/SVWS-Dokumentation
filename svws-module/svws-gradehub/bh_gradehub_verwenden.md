@@ -123,7 +123,7 @@ Klicken Sie auf `Datei Speichern`, um Ihre Änderungen wieder in eine Lehrkraft-
 
 Je nach Browser kann es vorkommen, dass sich eine Browser-Meldung öffnet.
 
-![Nachfrage des Browsers](./graphics/svws_gradehub_speichern_browserfrage.png "Es öffnet sich möglicherweise eine Nachfrage des Browers. Wir bestätigen mit OK.")
+![Nachfrage des Browsers](./graphics/svws_gradehub_speichern_browserfrage.png "Es öffnet sich möglicherweise eine Nachfrage des Browsers. Wir bestätigen mit OK.")
 
 In einem solchen Fall bestätigen Sie diese Nachfrage. IN diesem Fall Klicken wir auf `OK`. 
 

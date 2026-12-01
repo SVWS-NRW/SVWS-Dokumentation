@@ -17,10 +17,10 @@ Der Client versucht schon beim ersten Aufruf in folgender Reihenfolge automatisc
 + Verbindung zum gleichen Host - der Server befindet sich auf der gleichen Adresse wie der Client und verwendet dessen Port, sofern vorhanden.
 + Verbindung zum gleichen Hostnamen - der Server befindet sich auf der gleichen Adresse, es wird aber der Standardport für HTTPS, Port 443, verwendet.
 
-Sind diese Verbindungsversuche erfolglos, muss die Adresse ensprechend angepasst werden. Wird zum Beispiel ein Server unter einem anderen Port verwendet, muss die Adresse inklusive Port angegeben werden.
+Sind diese Verbindungsversuche erfolglos, muss die Adresse entsprechend angepasst werden. Wird zum Beispiel ein Server unter einem anderen Port verwendet, muss die Adresse inklusive Port angegeben werden.
 
 ::: info Abweichender Port
-Wird ein vom Client und Standardport abweichender Port verwendet, zum Beispiel, weil der Server nicht priviligiert unter Port 1443 läuft und der Client auf Port 3000, dann speichert der Client diesen Port für zukünftige Verbindungen in der sogenannten WebStorage-API des Browsers und versucht diesen Port als dritte Option bei weiteren Anmeldungen. Diese dritte Option ist nur möglich, wenn der benutzte Browser bereits eine erfolgreiche Verbindung aufbauen konnte.
+Wird ein vom Client und Standardport abweichender Port verwendet, zum Beispiel, weil der Server nicht privilegiert unter Port 1443 läuft und der Client auf Port 3000, dann speichert der Client diesen Port für zukünftige Verbindungen in der sogenannten WebStorage-API des Browsers und versucht diesen Port als dritte Option bei weiteren Anmeldungen. Diese dritte Option ist nur möglich, wenn der benutzte Browser bereits eine erfolgreiche Verbindung aufbauen konnte.
 
 Sollten mehrere Server parallel unter verschiedenen Ports laufen, wird der zuletzt benutzte Port gespeichert. Dieser kann aber bei jeder Neuanmeldung nachbearbeitet werden.
 :::

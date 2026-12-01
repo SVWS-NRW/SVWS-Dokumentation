@@ -1,12 +1,12 @@
 # Religionen
 
-Über diesen Katalog werden die zur in Menüs Auswahl stehenden Konfessionen beziehungsweise Religionszugehörigkeiten definiert.
+Über diesen Katalog werden die in Menüs zur Auswahl stehenden Konfessionen beziehungsweise Religionszugehörigkeiten definiert.
 
 ![Katalog mit den Religionen](./graphics/SVWS_kataloge_religionen.png "Konfigurieren Sie die Religionen Ihrer Schule.")
 
 Stellen Sie das intern verwendete **Kürzel**, die angezeigte **Bezeichnung** und die auf Zeugnissen ausgegebene **Zeugnisbezeichnung** ein.
 
-Achten Sie bei letzterer darauf, dass diese in die Felder der offziellen Zeugnisformulare passt.
+Achten Sie bei letzterer darauf, dass diese in die Felder der offiziellen Zeugnisformulare passt.
 
 Stellen Sie zur korrekten Erfassung der Religionszugehörigkeiten das dazugehörende **Statistikkürzel** ein. Hier gilt: es ist möglich, unterschiedliche Konfessionen zu erfassen, die dann für die Statistik nur zu einem Statistikeintrag zusammengefasst werden.
 

@@ -8,7 +8,7 @@ Es ist also möglich, dass ein Fach an Ihrer Schule mehrfach angelegt wird (zum 
 
 In der Auswahlliste sind die für die Schule konfigurierten Fächer auszuwählen. Wurde ein Fach ausgewählt, können im Bereich rechts die Details zu diesem Fach eingestellt werden.
 
-![Die Auswahlliste für die Auswahl von Fächern mit den Sortieroptionen](./graphics/SVWS_kataloge_faecher_auswahlliste.png "Wählen Sie ein Fach aus der Auswahlliste und nutzen Sie gegebenfalls die Sortieroptionen.")
+![Die Auswahlliste für die Auswahl von Fächern mit den Sortieroptionen](./graphics/SVWS_kataloge_faecher_auswahlliste.png "Wählen Sie ein Fach aus der Auswahlliste und nutzen Sie gegebenenfalls die Sortieroptionen.")
 
 Über die kleinen **Hoch-Runter-Pfeile ⇅** lässt sich die Auswahlliste wahlweise nach dem *Kürzel* oder der *Bezeichnung* sortieren.
 
@@ -16,7 +16,7 @@ In der Auswahlliste sind die für die Schule konfigurierten Fächer auszuwählen
 
 Über das **Plus +** unterhalb der Liste lassen sich neue Fächer anlegen.
 
-Sie können an dieser Stelle auch die Standardsortierung der Sekundarstufe II anwenden lassen. Dabei geht jedoch die aktuell hinterlegt Sortierreihenfolge verloren. Die vom SVWS-Client eingestellte Standardsortierung orientiert an den Fachbereichen der Gymnasialen Oberstufe. Die Sortierung von Fächern, die nicht einem Fachbereich der gymnasialen Oberstufe zugeordnet werden können, bleibt erhalten. Soll die Reihenfolge geändert werden, bestätigen Sie mit **OK**, andernfalls klicken Sie auf **Abbrechen**.
+Sie können an dieser Stelle auch die Standardsortierung der Sekundarstufe II anwenden lassen. Dabei geht jedoch die aktuell hinterlegte Sortierreihenfolge verloren. Die vom SVWS-Client eingestellte Standardsortierung orientiert an den Fachbereichen der Gymnasialen Oberstufe. Die Sortierung von Fächern, die nicht einem Fachbereich der gymnasialen Oberstufe zugeordnet werden können, bleibt erhalten. Soll die Reihenfolge geändert werden, bestätigen Sie mit **OK**, andernfalls klicken Sie auf **Abbrechen**.
 
 ## Allgemein und Zeugnisdaten
 
@@ -28,15 +28,15 @@ Sie können an dieser Stelle auch die Standardsortierung der Sekundarstufe II an
 
 Unter den allgemeinen Einstellungen legen Sie die grundsätzlichen Daten des Faches fest:
 * Das **Kürzel** und die an Ihrer Schule verwendete **Bezeichnung**.
-* Wählen Sie auch die **Statistik-Bezeichnung**, mit der das Fach erfasst und für die amtliche Schulstatistik verbucht wird. Beachten Sie hier die jeweils aktuellen *Eintragungshilfen* und *Schlüsseltabellen* von IT.NRW zur amtlichen Schulstatistik. Viele Fehler mit Fächern sind in der Praxis, etwa bei Abschlussberechungen und so weiter, auf fehlerhafte oder veraltete Statistikwerte zurückzuführen. Die *Fachgruppe*, zu der das Fach gehört, wird automatisch mit dem **Statistik-Fach** gesetzt.
-* Wird das Fach bilingual unterrichtet, setzen Sie die **Bilingaule Sachfachsprache**.
+* Wählen Sie auch die **Statistik-Bezeichnung**, mit der das Fach erfasst und für die amtliche Schulstatistik verbucht wird. Beachten Sie hier die jeweils aktuellen *Eintragungshilfen* und *Schlüsseltabellen* von IT.NRW zur amtlichen Schulstatistik. Viele Fehler mit Fächern sind in der Praxis, etwa bei hiAbschlussberechnungen und so weiter, auf fehlerhafte oder veraltete Statistikwerte zurückzuführen. Die *Fachgruppe*, zu der das Fach gehört, wird automatisch mit dem **Statistik-Fach** gesetzt.
+* Wird das Fach bilingual unterrichtet, setzen Sie die **Bilinguale Sachfachsprache**.
 * Über die **Sortierung** lässt sich die Reihenfolge des Faches im Katalog und den Dropdown-Menüs festlegen. Die Liste beginnt mit der Position *0*. Nutzen Sie die Pfeile, um eine andere Sortierung festzulegen oder tragen Sie direkt einen neuen Wert ein.
 
 ### Zeugnis
 
 In diesem Bereich steuern Sie, ob und wie die Fächer auf Zeugnissen erscheinen.
 
-Die **Bezeichungen** für das normale **Zeugnis** und das **Überweisungszeugnis** sollten so gesetzt werden, dass sie in die Felder auf den Standard-Zeugnisformularen passen.
+Die **Bezeichnungen** für das normale **Zeugnis** und das **Überweisungszeugnis** sollten so gesetzt werden, dass sie in die Felder auf den Standard-Zeugnisformularen passen.
 
 Mit dem Schalter **Auf Zeugnis** lässt sich steuern, ob ein Fach grundsätzlich für Zeugnisse berücksichtigt werden soll.
 

@@ -105,7 +105,7 @@ Ihre Datenbank ist nun angelegt und verwenbar. Die nächsten Schritte können se
 
 ## SchILD-NRW 3
 
-Anschließend können Sie sich mit dem **Admin** oder mit einem der gegebenfalls neu angelegten Datenbankbenutzern in SchILD-NRW 3 anmelden und auch diesen Client verwenden.
+Anschließend können Sie sich mit dem **Admin** oder mit einem der gegebenenfalls neu angelegten Datenbankbenutzern in SchILD-NRW 3 anmelden und auch diesen Client verwenden.
 
 SchILD-NRW 3 und der SVWS-Client greifen beide auf das gleiche Schema mit den gleichen Daten zu und Änderungen über das eine Programm stehen damit auch im anderen zur Verfügung.
 

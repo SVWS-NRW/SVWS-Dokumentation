@@ -20,7 +20,7 @@ Ganz am Ende der Liste findet sich die Schaltfläche, mit der sich eine verände
 Hierbei werden alle Einstellungen überschrieben und die Sortierung richtet sich nach dem Jahrgang und der Parallelität.
 :::
 
-Über das **+** in dieser Fußzeile öffnet sich das Fenster, in der eine neue Klasse angelegt werden kann. Tragen Sie die passenden Einstellungen ein, die dann in den Klassendetails angezeigt werden.
+Über das **+** in dieser Fußzeile öffnet sich das Fenster, in dem eine neue Klasse angelegt werden kann. Tragen Sie die passenden Einstellungen ein, die dann in den Klassendetails angezeigt werden.
 
 ## Klassendetails
 
@@ -38,9 +38,9 @@ Aus der 5.1 würde also für die amtliche Schulstatistik die 05A. Hier würden S
 
 Hat die Schule mehrere Standorte, werden diese über **Teilstandort** alphabetisch durchgezählt und hier würde angegeben, an welchem Standort die Klasse primär verortet ist.
 
-Über die **Sortierung** lässt sich im Klassenkatalog manuell einstellen, in welcher Reihenfolge die Klassen anzeigt werden. Automatisch werden Klassen nach Jahrgängen sortiert, aber an Grundschulen mit anders benannten Klassen oder an Berufskollegs mit einer komplexeren Struktur sind hier durch Benutzer festgelegte Sortierfolgen möglichen.
+Über die **Sortierung** lässt sich im Klassenkatalog manuell einstellen, in welcher Reihenfolge die Klassen angezeigt werden. Automatisch werden Klassen nach Jahrgängen sortiert, aber an Grundschulen mit anders benannten Klassen oder an Berufskollegs mit einer komplexeren Struktur sind hier durch Benutzer festgelegte Sortierfolgen möglich.
 
-Weiterhin werden unter **Schulgliederung** und **Prüfungsordnung** eventuell geltende Daten eingestellt. Im Normalfall gilt **\*\*\* - Standard für diese Schulform**. Als Gliederungen sind für die Schule eingestellte Gliederungen wählbar, an Gynmasien wäre das beispielsweise G8, G9 oder ob es sich um ein Aufbaugymnasium handelt.
+Weiterhin werden unter **Schulgliederung** und **Prüfungsordnung** eventuell geltende Daten eingestellt. Im Normalfall gilt **\*\*\* - Standard für diese Schulform**. Als Gliederungen sind für die Schule eingestellte Gliederungen wählbar, an Gymnasien wäre das beispielsweise G8, G9 oder ob es sich um ein Aufbaugymnasium handelt.
 
 Über **Klassenart** lässt diese einstellen; hierbei sind die gültigen Rechtsvorschriften zu Rate zu ziehen. Der Standard ist *Regelklasse*.
 

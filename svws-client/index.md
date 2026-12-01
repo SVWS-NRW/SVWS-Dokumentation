@@ -14,7 +14,7 @@ Sofern Sie kein Icon auf dem Desktop haben, klicken Sie links im Inhaltsverzeich
 
 ![Oberfläche des SVWS-Clients](./graphics/svws_client.png "Die Oberfläche des SVWS-Clients nach dem Start.")
 
-Auf der linken Seite im Screenshot sehen Sie die unterschiedlichen Arbeitsbereiche des SVWS-Clients, die hier **"Apps"** genannt werden. Mit diesen Verwalten Sie Ihre Schule, die Schülerschaft, die Lehrkräfte und so weiter.
+Auf der linken Seite im Screenshot sehen Sie die unterschiedlichen Arbeitsbereiche des SVWS-Clients, die hier **"Apps"** genannt werden. Mit diesen verwalten Sie Ihre Schule, die Schülerschaft, die Lehrkräfte und so weiter.
 
 Der SVWS-Client arbeitet auf Basis des SVWS-Servers. Alle Änderungen über den SVWS-Client stehen damit wechselseitig anderen Client-Anwendungen zur Verfügung, die auf den SVWS-Server zugreifen.
 

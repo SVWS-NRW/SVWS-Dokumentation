@@ -4,7 +4,7 @@ Dieses Kapitel beschreibt die wichtigsten Bereiche der Benutzeroberfläche und i
 
 ## Klassenübersichtstabelle
 
-Die zentrale Tabellenansicht zeigt pro Klasse die aufbereiteten Datensätze — Schülernamen, Leistungsnoten, Status und gegebenfalls Kommentarspalten.
+Die zentrale Tabellenansicht zeigt pro Klasse die aufbereiteten Datensätze — Schülernamen, Leistungsnoten, Status und gegebenenfalls Kommentarspalten.
 
 Nutzen Sie die *Kopfzeilen zum Sortieren*, die Suchleiste für schnelles Filtern und das **Dropdown-Menü** links oben, um zwischen Klassen zu wechseln beziehungsweise nur eine einzige *Klasse oder Lerngruppe* anzuzeigen.
 

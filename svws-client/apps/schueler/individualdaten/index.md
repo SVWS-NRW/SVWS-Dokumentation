@@ -24,7 +24,7 @@ Zu den Geburtsdaten lassen sich **Geburtsdatum**, der **Geburtsort** und ein eve
 
 Unter dem Menüpunkt Anleitungen ist eine [ausführliche Anleitung zum Drucken einer Schulbescheinigung](../../../anleitungen/anleitungen_allgemein/drucken_schulbescheinigung/index.md "Anleitung Schulbescheinigung drucken") zu finden.
 
-An dieser Stellen können Sie auch eine **Wiedervorlage** für eine Person definieren, um zu einem gesetzten Datum wieder an einen Vorgang erinnert zu werden.
+An dieser Stelle können Sie auch eine **Wiedervorlage** für eine Person definieren, um zu einem gesetzten Datum wieder an einen Vorgang erinnert zu werden.
 
 Greifen Sie zur Erklärung der Wiedervorlagen auf den Artikel unter **Anleitungen** zu.
 

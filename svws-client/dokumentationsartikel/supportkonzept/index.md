@@ -10,7 +10,7 @@ Diese Webseite teilt sich in drei große Teile:
     * Es finden sich Hinweise zur Laufbahnplanung mit *SVWS-WebLuPO* aus Sicht eines Anwenders.
 2. **Administration**
     * Unter dem Punkt *SVWS-Installation* finden sich die Information für SVWS-Admins in der Schule oder IT-Dienstleister, mit denen sich die SVWS-Umgebung installieren lässt und eine Migration angestoßen wird.
-    * Unter *Einwicklung, Projekte, Schulungen* finden sich weitergehende Informatione für Interessierte, die in die Softwareenticklung einsteigen möchten. Dieser Bereich ist für Anwender in Schule und IT nicht relevant.
+    * Unter *Entwicklung, Projekte, Schulungen* finden sich weitergehende Informationen für Interessierte, die in die Softwareenticklung einsteigen möchten. Dieser Bereich ist für Anwender in Schule und IT nicht relevant.
 3. **Entwicklung** für technische Informationen für Entwickler und zur SVWS-Umgebung gehörende weitergehende Projekte. Für Anwender und Administratoren der Umgebung sind hier keine Informationen hinterlegt.
 
 ## Weiterer Support

@@ -11,7 +11,7 @@ Weiterhin unterstützt der SVWS-Client auch eine Klausurplanung basierend auf de
 Die Themen decken Vorbereitungen zu Laufbahnplanungen der neuen EF über die Wahlen bis hin zu Kurswahlen und zum Abitur ab. Nehmen Sie hier auch das Benutzerhandbuch zu SVWS-WebLuPO zur Kenntnis, das in der Kopfzeile verlinkt ist.
 
 ::: tip Tipp: Arbeiten Sie mit dem Linksymbol und dem Zurück-Button
-Bei den Prozessen, in denen individuelle Laufbahnwahlen korrigiert, geblockt und schließlich zugewiesen werden, findet sich vor Personen an vielen Stelle das **Linksymbol 🔗**. Es empfiehlt sich, viel mit diesem Symbol und dem **Zurück-Button** des Browsers zu arbeiten.
+Bei den Prozessen, in denen individuelle Laufbahnwahlen korrigiert, geblockt und schließlich zugewiesen werden, findet sich vor Personen an vielen Stellen das **Linksymbol 🔗**. Es empfiehlt sich, viel mit diesem Symbol und dem **Zurück-Button** des Browsers zu arbeiten.
 :::
 
 ## Abiturjahrgang

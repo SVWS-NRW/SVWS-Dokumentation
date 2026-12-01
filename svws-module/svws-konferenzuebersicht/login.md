@@ -16,7 +16,7 @@ Im linken Bereich sind nun die Login-Daten anzugeben:
 Nutzen Sie ein eigenes **Zertifikat**, klicken Sie an, dass dem **Zertifikat vertrauen**.
 
 ::: warning Fehler bei der Verbindung
-Wenn die Verbindung fehlschlägt, prüfen Sie URL/Adresse, die Zugangsdaten, die Rechte des verwendeten Datenbank-Nutzers und gegebenfalls eventuelle Firewall- oder Proxyserver-Einstellungen. Bei großen Datenmengen kann der Download einige Sekunden dauern.
+Wenn die Verbindung fehlschlägt, prüfen Sie URL/Adresse, die Zugangsdaten, die Rechte des verwendeten Datenbank-Nutzers und gegebenenfalls eventuelle Firewall- oder Proxyserver-Einstellungen. Bei großen Datenmengen kann der Download einige Sekunden dauern.
 :::
 
 ## Offline per Datei-Upload

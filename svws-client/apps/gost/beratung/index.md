@@ -26,6 +26,6 @@ Im Feld rechts neben der Beratungsbogenvorlage können **Beratungslehrer der Stu
 
 ![Die Beratungslehrer werden in einem Jahrgang hinterlegt](./graphics/SVWS_Oberstufe_Beratung_4.png "Hinterlegen Sie die Beratungslehrer des Jahrgangs.") 
 
-Abschließend können **Textverlagen** für den Ausdruck der Beratungsbögen oder einen Email-Versand eingetragen werden. 
+Abschließend können **Textvorlagen** für den Ausdruck der Beratungsbögen oder einen Email-Versand eingetragen werden. 
 
 ![Es können Textbausteine für den E-Mailversand eingetragen werden.](./graphics/SVWS_Oberstufe_Beratung_3.png "Tragen Sie passende Texte ein, die beim E-Mailversand verwendet werden.") 

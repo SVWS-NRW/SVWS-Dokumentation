@@ -20,7 +20,7 @@ Der SVWS-Server kann auch an zentraler Stelle betrieben werden und mehrere Schul
 
 Dazu bekommt jede Schule ein eigenes Schema, das auch einen eigenen Schema-Datenbankbenutzer bekommt. Dadurch wird schon auf der Ebene der Schemata, der "Datenbanken", ausgeschlossen, dass Schulen auf Daten fremder Schulen zugreifen können.
 
-Die Verwaltung der verschiedenen Schemata kann auch mit dem AdminClient geschehen. Ebenso stehen den Schulträgern hierzu API-Endpunkte zur Verfügung, die die Schema-Verwaltung über eine priviligierte API ermöglichen.
+Die Verwaltung der verschiedenen Schemata kann auch mit dem AdminClient geschehen. Ebenso stehen den Schulträgern hierzu API-Endpunkte zur Verfügung, die die Schema-Verwaltung über eine privilegierte API ermöglichen.
 
 ## Login und Übersicht
 Rufen Sie den `https://[Server]/admin` auf, um den **AdminClient** zu starten.

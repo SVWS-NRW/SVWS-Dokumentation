@@ -13,10 +13,10 @@ Im folgenden Beispiel werden **zunächst die Leistungskurse** und **anschließen
 
 Es sind einige erkennbare und nicht erkennbare Regeln und Fixierungen enthalten:
 
-![Beispiel1](./graphics/SVWS_Oberstufe_Kursplanung_Bsp1_LK-Regeln.png "Hier wurden LK-Schinen geblockt und dann für andere Kurse gesperrt.")
+![Beispiel1](./graphics/SVWS_Oberstufe_Kursplanung_Bsp1_LK-Regeln.png "Hier wurden LK-Schienen geblockt und dann für andere Kurse gesperrt.")
 
 + Einige **LKs** wurden in Schienen **fixiert** (schwarze Pinnadeln).
-+ Die Schienen 3 bis 11 wurden für **Leistunskurse gesperrt** (graue Felder bei LKs).
++ Die Schienen 3 bis 11 wurden für **Leistungskurse gesperrt** (graue Felder bei LKs).
 + Die Schienen 1 und 2 wurden für **GKs und ZKs gesperrt** (graue Felder bei GKs, i.d.R. redundant durch LK-Setzung in Schienen 1 und 2).
 + Die Kurse SP-LK1 und BI-LK2 sind **Koop-Kurse** (Unterricht an anderer Schule, Haken bei Koop gesetzt).
 + Der Kurs BI-LK2 wurde auf **maximal zwei Schüler** begrenzt. Diese zwei Schüler belegen gleichzeitig M-LK1, daher sollen **nur diese beiden** in BI-LK2 (Diese Regel ist nur unter **Regeln Detailansicht** sichtbar).
@@ -30,15 +30,15 @@ Hier kann jetzt ein Ergebnis ausgewählt werden:
 
 ![Beispiel1-Auswahl](./graphics/SVWS_Oberstufe_Kursplanung_Bsp1-Auswahl.png "Arbeiten Sie mit den Ergebnissen einer Berechnung, die Ihnen zielführend erscheinen.")
 
-Ebenso können definitiv unbrauchbare Ergbnisse gelöscht werden. Wird der Haken direkt bei **ID** gesetzt, werden alle Ergebnisse markiert.
+Ebenso können definitiv unbrauchbare Ergebnisse gelöscht werden. Wird der Haken direkt bei **ID** gesetzt, werden alle Ergebnisse markiert.
 
-Der Haken des Wunschergebnisses (und eventuell die Startvorlage) können entfernt werden. Dann können alle anderen Ergbnisse auf einmal gelöscht werden.
+Der Haken des Wunschergebnisses (und eventuell die Startvorlage) können entfernt werden. Dann können alle anderen Ergebnisse auf einmal gelöscht werden.
 
 
 :::info Regeln verändern nach einer Berechnung
 Änderungen der Regeln sind nicht mehr möglich, solange mehrere Ergebnisse vorliegen. Es können jetzt nur Kurse-Schienen- oder Kurs-Schüler-Zuordnungen geändert werden.
 
-Zum **Ändern von Regeln** für neue Berechnungen darf entweder **nur ein Ergebnis stehen bleiben** oder die **Blockung muss abgeleitet werden**. Letzteres hat den Vorteil, dass auf die bisherigen Ergbnisse immer wieder zurückgegriffen werden kann.
+Zum **Ändern von Regeln** für neue Berechnungen darf entweder **nur ein Ergebnis stehen bleiben** oder die **Blockung muss abgeleitet werden**. Letzteres hat den Vorteil, dass auf die bisherigen Ergebnisse immer wieder zurückgegriffen werden kann.
 :::
 
 ## GK-Blockung
@@ -66,7 +66,7 @@ Ergänzend können die hier schon **Schüler in Ziel-Kursen fixiert** werden.
 
 
 ### Zusatzbeispiel Kerngruppen/Parallelkurse
-Hier wird dargestellt, wie zum Beispiel in einer **EF feste Gruppen für D, M und E-Kurse** gebildet werden. Das heißt, die Schülergruppe hat die Fächer D, M und E immer gemeinsam, gegebenfalls kann auch Sport ergänzt werden.
+Hier wird dargestellt, wie zum Beispiel in einer **EF feste Gruppen für D, M und E-Kurse** gebildet werden. Das heißt, die Schülergruppe hat die Fächer D, M und E immer gemeinsam, gegebenenfalls kann auch Sport ergänzt werden.
 
 Über **Kurse: Schülerzuordnung** kann eine feste Schülergruppe mehreren Kursen zugewiesen (und dort fixiert) werden.
 

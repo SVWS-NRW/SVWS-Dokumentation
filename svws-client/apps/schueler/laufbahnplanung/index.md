@@ -2,7 +2,7 @@
 
 ![Die Planung der Schülerlaufbahn, indem für die Lernabschnitte Kursbelegungen gewält werden](./graphics/schueler_laufbahnplanung_1.png "Klicken Sie die zu belegenden Kurse an und legen Sie die Kursart fest.")
 
-Gibt es für einen Schüler oder Schülerin schon eine Laufbahnplanung für die gymnasiale Oberstufe, wird diese im Tab **Laufbahnplanung** angezeigt.
+Gibt es für einen Schüler oder eine Schülerin schon eine Laufbahnplanung für die gymnasiale Oberstufe, wird diese im Tab **Laufbahnplanung** angezeigt.
 
 ## Neuaufgenommene Schüler
 Für nachträglich aufgenommene Schüler ist die Laufbahnplanung vollständig auch für vergangene Abschnitte zu ergänzen. Hierfür sind die jeweiligen Lernabschnitte zuvor anzulegen (dies ist derzeit in SchILD-NRW vorzunehmen).
@@ -31,7 +31,7 @@ Die **graue Schraffierung** im der Abbildung oben der EF.1 bedeutet, dass für d
 
 Dennoch notwendige Änderungen müssen dann erst in den Leistungsdaten getätigt werden. Zum Beispiel Fach/Kurs löschen, Kursart oder Kurs ändern.
 
-Der **Link hinter EF.1** zeigt an, dass ein Kursplanung für den Abschnitt vorliegt und verweist auf diesen.
+Der **Link hinter EF.1** zeigt an, dass eine Kursplanung für den Abschnitt vorliegt und verweist auf diesen.
 
 :::info Leistungsdaten und die Kursplanung sind unabhängig
 Es ist möglich, dass Leistungsdaten ohne Kursplanung vorliegen - aber auch, dass eine Kursplanung ohne Leistungsdaten vorliegt.

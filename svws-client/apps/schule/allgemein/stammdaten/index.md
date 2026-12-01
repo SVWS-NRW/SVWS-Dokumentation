@@ -16,4 +16,4 @@ Geben Sie grundlegende Daten zur Verwendung eines SMTP-Mailservers zur Versendun
 
 ![Emaileinstellungen für die Schule](./graphics/SVWS_schule_übersicht_email.png "Eingabe der Daten für einen Emailserver zum Versand von Emails aus dem SVWS-Client.")
 
-Die **konkreten Anmeldedaten** werden in der Schaltfläche zum aktuell angemeldeten **Benutzer** ganz oben links in der Kopfteile des SVWS-Clients eingebenen.
+Die **konkreten Anmeldedaten** werden in der Schaltfläche zum aktuell angemeldeten **Benutzer** ganz oben links in der Kopfzeile des SVWS-Clients eingegeben.

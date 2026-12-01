@@ -8,7 +8,7 @@ In der *"Allgemeinen Vorlage"* werden grundsätzlich alle Fächer in ihren Gemei
 
 ![Beispiel für zulässige Fachwahlen](./graphics/SVWS_Oberstufe_Faecher_1.png "Alle hier gezeigten Fächer sind durch die Oberstufe belegbar, KR und ER jedoch nur als GK.")
 
-Im Beispiel oben sind die Fächer *ER* und *KR* im *Abiturjahrgang 2025*, der im aktuellen Schuljahr der Datenbank die *Q1* ist, durchgehend durch Schülerinnen belegbar. Diese Fächer stehen stehen aber nicht als LK zur Wahl.
+Im Beispiel oben sind die Fächer *ER* und *KR* im *Abiturjahrgang 2025*, der im aktuellen Schuljahr der Datenbank die *Q1* ist, durchgehend durch Schülerinnen belegbar. Diese Fächer stehen aber nicht als LK zur Wahl.
 
 ![Beispiel für Projektkurse/Vertiefungskurse](./graphics/SVWS_Oberstufe_Faecher_1_Beispiel2.png "Im Beispiel sind Vertiefungs- und Projektkurse konfiguriert.")
 
@@ -25,16 +25,16 @@ Von den zugeordneten *Referenzfächern* ist mindestens eines zu belegen, damit d
 Anschließend können Sie für jeden *Abiturjahrgang* einstellen, welche der in der Allgemeinen Vorlage definierten Kurse tatsächlich zur Wahl stehen.
 
 :::tip Wann werden Einstellungen aus der Allgemeinen Vorlage übernommen?
-Ein *Abiturjahrgang* basiert bei seiner Erstellerung auf der *Allgemeinen Vorlage*. Wird diese im Anschluss noch einmal verändert, werden die Änderungen *nicht* in schon existierende Abiturjahrgänge übernommen.
+Ein *Abiturjahrgang* basiert bei seiner Erstellung auf der *Allgemeinen Vorlage*. Wird diese im Anschluss noch einmal verändert, werden die Änderungen *nicht* in schon existierende Abiturjahrgänge übernommen.
 
 Die Ausnahme stellen Projektkurse dar, ihre Referenzfächer werden immer in der Allgemeinen Vorlage für alle Abiturjahrgänge gesetzt.
 :::
 
 ## Unzulässige Kombinationen
 
-Sind an Ihrer Schule manche Kombiniationen unzulässig, lassen sich diese unter **unzulässige Kombinationen** hinterlegen.
+Sind an Ihrer Schule manche Kombinationen unzulässig, lassen sich diese unter **unzulässige Kombinationen** hinterlegen.
 
-Es genügt, eine unzulässige Kombinationen einmal einzutragen, schließt Fach A das Fach B aus, gilt dies auch automatisch andersherum.
+Es genügt, eine unzulässige Kombination einmal einzutragen, schließt Fach A das Fach B aus, gilt dies auch automatisch andersherum.
 
 :::tip Beachten Sie Importe
 Durch Importe wird eventuell eine Kombination doppelt eingetragen.
@@ -56,7 +56,7 @@ In einem solchen Fall kann eine der Eintragungen gelöscht werden.
 
 Bedingt die Wahl eines bestimmten Faches die Wahl eines anderen Faches, kann die Bedingung in der logischen Reihenfolge unter **geforderte Kombinationen** eingetragen werden.
 
-Die Gründe für geforderte Kombinationen können eine möglichen Profilbildung, aber auch organisatorisch bedingt sein.
+Die Gründe für geforderte Kombinationen können eine mögliche Profilbildung, aber auch organisatorisch bedingt sein.
 
 Zum Beispiel könnte bei einem sprachlichen Profil ein Deutsch-LK zwangsläufig an den Englisch-LK gekoppelt sein oder bei einem biochemischen Profil könnte das Belegen eines Bio-LKs auch das belegen eines Chemie-GKs erfordern.
 

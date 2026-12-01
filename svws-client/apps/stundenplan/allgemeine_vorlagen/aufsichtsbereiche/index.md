@@ -2,7 +2,7 @@
 
 Die **Allgemeinen Vorlagen** für *Räume*, *Pausenzeiten*, *Zeitraster*, *Klassen* und *Aufsichtsbereiche* werden bei der Stundenplanerstellung zusammengeführt.
 
-Über die Vorlage *Aufsichtsbereiche* lassen sich eben diese für die Schule definineren.
+Über die Vorlage *Aufsichtsbereiche* lassen sich eben diese für die Schule definieren.
 
 ![Der Katalog mit den Aufsichtsbereichen](./graphics/SVWS_kataloge_aufsichtsbereiche.png "Legen Sie Aufsichtsbereiche an.")
 

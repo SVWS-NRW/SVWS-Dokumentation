@@ -34,7 +34,7 @@ Um eine Aufsicht zu entfernen, ziehen wir sie aus dem Plan nach links in die Aus
 
 ![Entfernen einer Aufsicht per Drag & Drop](./graphics/SVWS_stundenplan_pausen_entfernen.png "Entfernen einer Aufsicht per Drag & Drop.")
 
-Der rot gestrichelte Rand um die Auswahliste zeigt beim Entfernen an, dass eine Lehrkraft aus der Aufsicht ausgetragen wird.
+Der rot gestrichelte Rand um die Auswahlliste zeigt beim Entfernen an, dass eine Lehrkraft aus der Aufsicht ausgetragen wird.
 
 Da nun die A- und B-Wochen mit anderen Lehrkräften belegt sind, wird *LAN1* aus dem Bereich *Alle*, der für beide Wochentypen gilt, entfernt.
 
@@ -88,7 +88,7 @@ Das folgende Beispiel dürfte in der Praxis unnötig komplex werden, dient hier 
 
 Die 3. Stunde am Montag und Dienstag sind nun in A-B-Wochen am Montag mit Englisch in der A-Woche und Physik in der B-Woche und am Dienstag mit Deutsch in der A-Woche und Englisch in der B-Woche verplant.
 
-Links in der Auswahliste ist zu sehen, dass bei Physik noch eine halbe Stunde fehlt. Bei Mathematik fehlt eine Stunde, weiterhin sind Praktische Philosphie, Biologie und Informatik noch gar nicht verplant. Der Vollständigkeit halber findet sich noch Deutsch, dem ebenfalls noch eine halbe Stunde fehlt.
+Links in der Auswahlliste ist zu sehen, dass bei Physik noch eine halbe Stunde fehlt. Bei Mathematik fehlt eine Stunde, weiterhin sind Praktische Philosphie, Biologie und Informatik noch gar nicht verplant. Der Vollständigkeit halber findet sich noch Deutsch, dem ebenfalls noch eine halbe Stunde fehlt.
 
 ## Anzeigen der Aufsichten
 

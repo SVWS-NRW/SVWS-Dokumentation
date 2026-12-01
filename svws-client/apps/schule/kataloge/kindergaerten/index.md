@@ -6,7 +6,7 @@ Erfassen Sie als Grundschule oder Schule mit einer Primarstufe die **Kindergärt
 
 Neben der **Bezeichnung**, den **Bemerkungen** und den Kontaktdaten sind auch die Adressdaten zu erfassen.
 
-![Adressdaten einees Kindergartens](./graphics/svws_kataloge_kindergaerten_adresse.png "Erfassen Sie die Adresssdaten der Kita.")
+![Adressdaten eines Kindergartens](./graphics/svws_kataloge_kindergaerten_adresse.png "Erfassen Sie die Adressdaten der Kita.")
 
 ## Eine Anwendung als Beispiel
 

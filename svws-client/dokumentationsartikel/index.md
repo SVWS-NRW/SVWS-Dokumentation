@@ -20,7 +20,7 @@ Aber es geht einfacher: bitten Sie den Schulträger, Ihnen ein Icon auf Ihrem De
 
 ### Achtung, eine Sicherheitswarnung!
 
-Unter Umständen kann es vorkommen, dass Sie eine "Sicherheitswarnung" angezeigt bekommen, wiel die "Verbindung nicht sicher" sei. Bitten Sie in diesem Fall den Schulträger, das **Sicherheits-Zertifikat** beim Server einzutragen.
+Unter Umständen kann es vorkommen, dass Sie eine "Sicherheitswarnung" angezeigt bekommen, weil die "Verbindung nicht sicher" sei. Bitten Sie in diesem Fall den Schulträger, das **Sicherheits-Zertifikat** beim Server einzutragen.
 
 Dieses Zertifikat wurde bei der Installation mit erzeugt.
 
@@ -36,7 +36,7 @@ In einer App werden nach Bedarf **Tabs** angezeigt.
 
 ![Eventuelle Tabs in einer App](./graphics/SVWS_Tabs.png "Gibt es Tabs, werden diese angezeigt.")
 
-Die Tabs können sich auch dymanisch ändern, etwa je nach Jahrgang wird KAoA ein- oder ausgeblendet.
+Die Tabs können sich auch dynamisch ändern, etwa je nach Jahrgang wird KAoA ein- oder ausgeblendet.
 
 Verzweigen sich die Tabs, werden **Untertabs** eingeblendet.
 
@@ -48,11 +48,11 @@ Hier die Untertabs können sich dynamisch verändern, zum Beispiel werden bei de
 
 Gibt es etwas in einer Hauptliste auszuwählen, ist dies die **Auswahlliste**.
 
-![Die Auswahlliste](./graphics/SVWS_Auswahliste.png "Treffen Sie eine Auswahl in der Auswahlliste.")
+![Die Auswahlliste](./graphics/SVWS_Auswahlliste.png "Treffen Sie eine Auswahl in der Auswahlliste.")
 
-Eventuell kann es auch zwei Auswahllisten geben. In der zweiten Auswahllisten wird eine weitere Unterauswahlen getroffen. In der Klausurplanung zum Beispiel wäre erst ein Jahrgang, dann ein Halbjahr für diesen zu wählen.
+Eventuell kann es auch zwei Auswahllisten geben. In der zweiten Auswahllisten wird eine weitere Unterauswahl getroffen. In der Klausurplanung zum Beispiel wäre erst ein Jahrgang, dann ein Halbjahr für diesen zu wählen.
 
-An vielen Stellen lassen sich Listen mit dem Listeneinklappsymbol ![LIsteneinklappicon](./graphics/svws_listeneinklappsymbol.png "Klappen Sie Listen oder andere Elemente ein und aus.") einklappen, um mehr Platz für die Detailansichten zu haben. Möglichweise besonders hilfreich kann das in der **App Blockung** sein.
+an vielen Stellenn lassen sich Listen mit dem Listeneinklappsymbol ![LIsteneinklappicon](./graphics/svws_listeneinklappsymbol.png "Klappen Sie Listen oder andere Elemente ein und aus.") einklappen, um mehr Platz für die Detailansichten zu haben. Möglicherweise besonders hilfreich kann das in der **App Blockung** sein.
 
 ### Gruppenprozesse
 
@@ -85,7 +85,7 @@ Der SVWS-Client läuft auf allen modernen Browsern und ist unabhängig vom verwe
 
 ![Vor- und Zurücknavigation über den Browser](./graphics/SVWS_hilfe-root_SchaltflächenNavigation.png "Navigation über die Vor- und Zurückschaltflächen des Browsers oder über die Schaltflächen im Browser.")
 
-Sofern Personen - wie Lehrkräfte oder Schüler - in Auswahllisten angezeigt werden, findet sich an vielen Stellen ein **Linksymbol 🔗**, über das direkt zu dieser Person gesprungen werden kann.
+Sofern Personen - wie Lehrkräfte oder Schüler - in Auswahllisten angezeigt werden, findet sich an vielen Stellenn ein **Linksymbol 🔗**, über das direkt zu dieser Person gesprungen werden kann.
 
 ::tip Oberstufenberatung
 Diese Symbole sind besonders in der **App Oberstufe** bei der Laufbahnberatung sehr nützlich.
@@ -93,7 +93,7 @@ Diese Symbole sind besonders in der **App Oberstufe** bei der Laufbahnberatung s
 
 ### Zoom
 
-Die Funktionen des Browsers wird direkt unterstützt, zum Beispiel können Sie das Fenster **zoomen**. Klicken Sie hierzu auf die Zoom-Schaltflächen Ihres Browers oder drücken Sie `Strg +` oder `Strg -`. Über die Maus können Sie Zoomen, indem Sie **Strg** und mit dem **Mausrad hoch** oder **runter** rollen.
+Die Funktionen des Browsers werden direkt unterstützt, zum Beispiel können Sie das Fenster **zoomen**. Klicken Sie hierzu auf die Zoom-Schaltflächen Ihres Browsers oder drücken Sie `Strg +` oder `Strg -`. Über die Maus können Sie Zoomen, indem Sie **Strg** und mit dem **Mausrad hoch** oder **runter** rollen.
 
 ### Skalierung
 
@@ -109,7 +109,7 @@ Das Fenster passt sich an die Breite des Browserfensters an.
 
 ![Schaltflächen zum Ändern der Ansicht, zum Abmelden und zur Client-Info](./graphics/SVWS_hilfe-root_Ansicht.png "Die Schaltfläche zum Ändern der Ansicht wird je nach Breite des Browserfensters oben rechts oder unten links angezeigt.")
 
-Die Schaltflächen zum Abmelden und Ändern der Ansicht finden sich je nach Broweserbreite oben rechts oder unten links. Weiterhin wird hier die Version des SVWS-Clients über die Client-Info angezeigt.
+Die Schaltflächen zum Abmelden und Ändern der Ansicht finden sich je nach Browserbreite oben rechts oder unten links. Weiterhin wird hier die Version des SVWS-Clients über die Client-Info angezeigt.
 
 ### Statistikrelevante Felder
 
@@ -127,9 +127,9 @@ Schauen Sie in die Schüsseltabellen und Eintragungshilfen von IT.NRW zur Statis
 
 ### Plausibilitätsfehler
 
-An manchen Stellen werden offensichtliche Plausbilitätsfehler durch ein rotes Feld markiert.
+An manchen Stellen werden offensichtliche Plausibilitätsfehler durch ein rotes Feld markiert.
 
-![Rotes Geburtsdatum zeigt einen Plausbilitätsfehler](./graphics/SVWS_hilfe-root_plausibilitätsfehlert.png "Dieses Geburtsdatum wirkt unwahrscheinlich und wird rot markiert.")
+![Rotes Geburtsdatum zeigt einen Plausibilitätsfehler](./graphics/SVWS_hilfe-root_plausibilitätsfehlert.png "Dieses Geburtsdatum wirkt unwahrscheinlich und wird rot markiert.")
 
 Hier im Beispiel ist ein Geburtsjahr in einer Datenbank von 2022 nicht plausibel.
 
@@ -145,7 +145,7 @@ Für Drittsoftware wird kein Support übernommen und ein reibungsloses Funktioni
 
 Es gibt den **Datenbank-root**, dem **Datenbank-Admin** und die tatsächlichen **SVWS-Benutzer**.
 
-* Ein **normaler Nutzer** ist (meistens) eine reale Person mit individuellen Zugriffsrechten. An Nutzer vergebene *Rechte* regeln individuell für jeden Nutzer, welche Operationen auf der Datenbank erlaubt sind. Dies sind die Benutzer, über die mit den Daten gearbeitet wird. Einem solchen Benutzer können je nach verwendeten Client, etwa SchILD-NRW 3, "Administratorrechte" zugewiesen werden, um zum Beispiel die Datenbank zu sichern und wiederherzustellen. Dieser Typ von Benutzer ist der einzige, mit dem im täglichen Betrieb gearbeitet wird. Die anderen Nutzer sind nur technisch relevant:
+* Ein **normaler Nutzer** ist (meistens) eine reale Person mit individuellen Zugriffsrechten. An Nutzer vergebene *Rechte* regeln individuell für jeden Nutzer, welche Operationen auf der Datenbank erlaubt sind. Dies sind die Benutzer, über die mit den Daten gearbeitet wird. Einem solchen Benutzer können jje nach verwendetem Client, etwa SchILD-NRW 3, "Administratorrechte" zugewiesen werden, um zum Beispiel die Datenbank zu sichern und wiederherzustellen. Dieser Typ von Benutzer ist der einzige, mit dem im täglichen Betrieb gearbeitet wird. Die anderen Nutzer sind nur technisch relevant:
 
 * Der **Root-Benutzer** der MariaDB ist ein Super-Administrator-Zugang auf dem MariaDB-Server an sich. Er hat Zugriffsrechte auf alle Schemata auf dem Server und kann diese anlegen und löschen. Er kann beliebige weitere Datenbank-Administratoren anlegen. Im täglichen Betrieb wird dieser Nutzer nicht benötigt und häufig wird nur die IT diesen Nutzer haben. Geht das Root-Kennwort für die MariaDB verloren, kann dieses Passwort nicht mehr angezeigt oder verändert werden und neue Schemata können nicht mehr angelegt werden.
 

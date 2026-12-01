@@ -1,6 +1,6 @@
 # Stundenplan Allgemein Vorlagen
 
-In der **App Stundenplan** können zuerst Allgemeine Vorlagen definiert werden, mit denen sich dann konkreten Stundenpläne erstellen lassen.
+In der **App Stundenplan** können zuerst Allgemeine Vorlagen definiert werden, mit denen sich dann konkrete Stundenpläne erstellen lassen.
 
 Als eine solche Vorlage bietet es sich somit an, das Zeitraster der Schule mit den Stunden- und Pausenzeiten anzulegen und zu speichern.
 
@@ -18,7 +18,7 @@ Konfigurieren Sie die Daten, wann Unterrichtsbeginn ist, welche Raumwechselzeite
 
 Dann klicken Sie auf **+ Mo-Fr / 1.-9. erstellen**.
 
-Alternativ kann ein existierendes Raster *importiert* werden beziehungsweise ist es möglich, dass gerade erstelle zu *exportieren*.
+Alternativ kann ein existierendes Raster *importiert* werden beziehungsweise ist es möglich, dass gerade erstellte zu *exportieren*.
 
 ## Ein Raster bearbeiten
 
@@ -28,7 +28,7 @@ Das nun erstellte Stundenplanraster kann nun weiter bearbeitet werden. Sie könn
 
 Im Screenshot wurde die 9. Stunde ganz links angewählt und somit lässt sie sich in allen Wochentagen auf einmal löschen oder verschieben.
 
-Alternativ lässt sich die Stunde bearbeiten, in dem die Parameter rechts bearbeitet werden. Damit lassen sich nun auch die Pausenzeiten noch individuell anpassen, verschieben oder ganz löschen.
+Alternativ lässt sich die Stunde bearbeiten, indem die Parameter rechts bearbeitet werden. Damit lassen sich nun auch die Pausenzeiten noch individuell anpassen, verschieben oder ganz löschen.
 
 Dieses Löschen und Bearbeiten lässt sich auch nur für eine Stunde an einem bestimmten Wochentag vornehmen.
 
@@ -36,4 +36,4 @@ Oben rechts lassen sich noch weitere Stunden und Wochentage hinzufügen.
 
 ## Stundenraster verwenden
 
-Klicken Sie links in der Auswahliste nun auf das **+**, wird ein neuer Stundenplan auf dieser allgemeinen Vorlage anlegt, dem auch ein **Gültigkeitsbereich** in Bezug auf das Start- und Enddatum zugewiesen werden kann.
+Klicken Sie links in der Auswahlliste nun auf das **+**, wird ein neuer Stundenplan auf dieser allgemeinen Vorlage anlegt, dem auch ein **Gültigkeitsbereich** in Bezug auf das Start- und Enddatum zugewiesen werden kann.

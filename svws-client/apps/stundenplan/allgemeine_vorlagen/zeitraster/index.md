@@ -26,9 +26,9 @@ Analog lässt sich bei einer Anwahl des **Wochentags** dieser mit der dann **Woc
 
 Beim Hinzufügen von Stunden lassen sich die Zeiten für **Beginn** und **Ende** angegeben.
 
-Die Schaltfläche **Stundenzeiten aktualsieren** passt alle schon für diese Woche in der aktuellen Spalte eingetragenen Stunden an die neue Zeit an.
+Die Schaltfläche **Stundenzeiten aktualisieren** passt alle schon für diese Woche in der aktuellen Spalte eingetragenen Stunden an die neue Zeit an.
 
-Die Schaltflächen passen sich nun dynamisch an die vorhandenen Wochentage an, die in der aktull gewählten Spalte noch keine Stunde haben. Somit lassen sich die Stunden für die jeweiligen Wochentage hinzufügen.
+Die Schaltflächen passen sich nun dynamisch an die vorhandenen Wochentage an, die in der aktuell gewählten Spalte noch keine Stunde haben. Somit lassen sich die Stunden für die jeweiligen Wochentage hinzufügen.
 
 ![Standardraster Montag bis Freitag hinzufügen](./graphics/SVWS_Zeitraster_MoBisFrHinzuegen.png "Fügen Sie ein Standardraster Montag bis Freitag hinzu.")
 

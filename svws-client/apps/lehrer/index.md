@@ -6,18 +6,18 @@ Die Liste der Lehrkräfte ist analog zu den Schülern aufgebaut. Auf der **linke
 
 Diese Filter stehen zur Verfügung:
 * Über das **Suchfeld** lassen sich beliebige Zeichenfolgen im Vor- und Nachnamen finden.
-* Über den **Personaltyp** stehen über das Dropdown-Menü folgen Personalarten zur Auswahl:
+* Über den **Personaltyp** stehen über das Dropdown-Menü folgende Personalarten zur Auswahl:
   * *Lehrkraft*
   * *Sekretariat*
   * *Angestelltes Personal ohne Identnummer*
   * *Externe Lehrkraft, z.B. abgeordnet oder im Rahmen einer Kooperation*
   * *Sonstiges Personal*
 
-![Übersichtsliste der Lehrkräfte mit den Filtern](./graphics/SVWS_lehrkraefte_ListeUndFilter.png "Im hier grün markierten Bereich lassen sich Filter setzen, um die Auswahl in der Personalliste zu verfeiern.")
+![Übersichtsliste der Lehrkräfte mit den Filtern](./graphics/SVWS_lehrkraefte_ListeUndFilter.png "Im hier grün markierten Bereich lassen sich Filter setzen, um die Auswahl in der Personalliste zu verfeinern.")
 
 Über die nächsten beiden Schalter werden **Nur Sichtbare** oder **Nur Statistik-Relevante** Personen angezeigt.
 
-Über den ersten Schalter lassen sich etwa ehemalige Lehrkräfte aus der Liste ausblenden, die jedoch in der Datenbank erfasst sind, da sie in den den Leistungsdaten vergangener Lernabschnitte noch vorkommen.
+Über den ersten Schalter lassen sich etwa ehemalige Lehrkräfte aus der Liste ausblenden, die jedoch in der Datenbank erfasst sind, da sie in den Leistungsdaten vergangener Lernabschnitte noch vorkommen.
 
 Über den zweiten Schalter können Personen ein- und ausgeblendet werden, die als Personal erfasst sind, aber nicht für die Statistik heranzuziehen sind.
 

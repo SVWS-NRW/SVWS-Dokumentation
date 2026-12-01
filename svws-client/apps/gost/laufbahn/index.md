@@ -4,17 +4,17 @@
 
 Es wird die Schülerliste angezeigt, in der Regel sind anfangs alle Laufbahnen noch unvollständig und daher **mit Fehlern**.
 
-Später kann durch die Schieberegeler gewählt werden, welche Schülermenge angezeigt werden soll.
+Später kann durch die Schieberegler gewählt werden, welche Schülermenge angezeigt werden soll.
 
-+ **alle** Schüler anzeigt werden. Dies ist der Status, wenn alle Regler ausgeschaltet sind.
++ **alle** Schüler angezeigt werden. Dies ist der Status, wenn alle Regler ausgeschaltet sind.
 + **Nur Fehler** zeigt nur die Wahlen mit Laufbahnfehlern
 + Über **Externe ausblenden** werden externe Schüler ausgeblendet, die zwar in der Datenbank als Schüler des Jahrgangs erfasst sind, für die aber an dieser Schule keine Laufbahnwahlen verwaltet werden.
 * Der Schalter **Nur mit Fachwahlen** zeigt nur Schüler, die auch gewählt haben. Hierüber lassen sich etwa Schüler der kommenden EF ausblenden, die aber nicht in die EF wechseln.
-* Über **Neuaufnamen** werden auch neue Schüler angezeigt, die noch nicht den Status **aktiv** haben - zum Beispiel Schüler, die für die kommende EF aufgenommen wurden.
+* Über **Neuaufnahmen** werden auch neue Schüler angezeigt, die noch nicht den Status **aktiv** haben - zum Beispiel Schüler, die für die kommende EF aufgenommen wurden.
 
 Jede Schülerlaufbahnwahl kann direkt intern im SVWS-Client oder extern per SVWS-WebLuPO durchgeführt werden. Nach dem Einlesen der Wahlen lassen sich diese im SVWS-Client vollständig weiter verwalten.
 
-![Nutzen Sie das Linksymbol, um direkt zur individuellen Laufbahn zu springen](./graphics/SVWS_Oberstufe_Laufbahn_Link.png "Nutzen Sie dsa Linksymbol, um direkt zur individuellen Laufbahn zu springen.")
+![Nutzen Sie das Linksymbol, um direkt zur individuellen Laufbahn zu springen](./graphics/SVWS_Oberstufe_Laufbahn_Link.png "Nutzen Sie das Linksymbol, um direkt zur individuellen Laufbahn zu springen.")
 
 In der Auswahlliste gelangt man über das Linksymbol 🔗 **Zur Laufbahnplanung** in die individuelle Laufbahnplanung des jeweiligen Schülers.
 
@@ -45,7 +45,7 @@ Gehen Sie hierzu über die **App Schule**. Dort können Sie unter **Datenaustaus
 ::: warning Fächer passend einstellen, eventuell "Datei komprimieren" und Dateiendungen
 Achten Sie darauf, dass in LuPO und dem SVWS-Server die Fächer - "Fächer der Oberstufe" - korrekt und gleich eingestellt sind.
 
-Wenn Sie einen Fehler bekommen, dass die Datei nicht eingelesen kann, probieren Sie in LuPO die Funktion **Datei ➜ Datei komprimieren** aufzurufen.
+Wenn Sie einen Fehler bekommen, dass die Datei nicht eingelesen werden kann, probieren Sie in LuPO die Funktion **Datei ➜ Datei komprimieren** aufzurufen.
 
 Beachten Sie: Die Schülerdateien `.lpo` werden vom SVWS-Server *nicht* verarbeitet, er liest zum Import die Lehrerdatei `.lup` ein. SVWS-WebLuPO-Dateien enden auf `.lp`.
 :::

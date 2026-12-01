@@ -73,7 +73,7 @@ Konsultieren Sie hierfür die [Anleitung im Wiki von SchILD-NRW 3.](https://schu
 
 Im Anschluss kann das Schema sowohl mit dem SVWS-Client als auch mit SchILD-NRW 3 verwendet werden.
 
-Sie finden eine weitere Anleitung für das Erzeugen von Con-Files ebenfalls hier in dieser Dokumentation. Rufen Sie den Artikel *Schema-Neuanlange* links aus dem Inhaltsverzeichnis auf und scrollen Sie nach unten.
+Sie finden eine weitere Anleitung für das Erzeugen von Con-Files ebenfalls hier in dieser Dokumentation. Rufen Sie den Artikel *Schema-NeuAnlage* links aus dem Inhaltsverzeichnis auf und scrollen Sie nach unten.
 
 ## Weiteres Datenbankmanagement für ITler
 

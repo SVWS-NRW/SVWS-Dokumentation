@@ -17,7 +17,7 @@
    - Drücken Sie oben rechts auf die Schaltfläche `Schulbescheinigung drucken`.
 
    ::: tip Tipp
-   Beim Druck einer einzelnen Schulbescheinignung werden normalerweise keine Optionen angeboten. Möchten Sie die Ausgabe der Schulbescheinigung anpassen, nutzen Sie den Gruppenprozess, indem Sie vor dem einen Namen das Kästchen durch Anklicken aktivieren. Sie Können dann einen Gruppenprozess für nur eine Person verwenden.
+   Beim Druck einer einzelnen Schulbescheinigung werden normalerweise keine Optionen angeboten. Möchten Sie die Ausgabe der Schulbescheinigung anpassen, nutzen Sie den Gruppenprozess, indem Sie vor dem einen Namen das Kästchen durch Anklicken aktivieren. Sie können dann einen Gruppenprozess für nur eine Person verwenden.
    :::
 
    **b) Schulbescheinigung für mehrere Schüler erstellen**
@@ -32,7 +32,7 @@
    - Je nach verwendetem Internet-Browser wird die Schulbescheinigung in einem neuen Tab oder einem neuen Fenster automatisch geöffnet.
    - Es wird immer eine PDF-Datei erzeugt, die alle erstellten Schulbescheinigungen enthält. Diese Datei können Sie im Browser scrollen und durchsuchen.
 
-5. **Schulbescheiniung drucken oder speichern**
+5. **Schulbescheinigung drucken oder speichern**
    - Wie die Schulbescheinigung gedruckt oder gespeichert wird, hängt von Ihrem Internet-Browser ab.
    - In der Regel können Sie die Schulbescheinigung mit der Tastenkombination `Strg + P` oder über den Menüpunkt "Drucken" ausdrucken.
    - Alternativ können Sie die Schulbescheinigung auch als PDF-Datei speichern. Nutzen Sie dafür die Tastenkombination `Strg + S` oder den entsprechenden Menüpunkt, der z. B. "Seite speichern unter" heißen kann.

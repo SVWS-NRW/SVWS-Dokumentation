@@ -12,9 +12,9 @@ Alle Schüler aus der LuPO-Datei müssen über gültige Schüler-IDs verfügen. 
 
 Im Dateiwahldialog des Imports ist die Lehrerdatei `.lup` anzugeben, in der schon alle Schülerwahldateien durch einen Import in LuPO zusammengestellt wurden. Dieser Importdialog liest keine Schülerwahldateien `.lp` ein!
 
-![Dialog zur Auwahl von Lupo-Dateien zum Import](./graphics/svws_schule_datenaustausch_lupo.png "Wählen Sie aus, welche Dateien Sie importieren möchten und welche Daten dabei im SVWS-Server überschrieben werden.")
+![Dialog zur Auswahl von Lupo-Dateien zum Import](./graphics/svws_schule_datenaustausch_lupo.png "Wählen Sie aus, welche Dateien Sie importieren möchten und welche Daten dabei im SVWS-Server überschrieben werden.")
 
-Wählen Sie, ob die importieren Laufbahndaten von Schüler ersetzt werden sollen. Üblicherweise ist der Haken zu setzen.
+Wählen Sie, ob die importierten Laufbahndaten von Schüler ersetzt werden sollen. Üblicherweise ist der Haken zu setzen.
 
 Wurde der obere Haken angewählt, können Sie auch Daten ersetzen, die eigentlich in den SVWS-WebLuPO-Dateien durch die Schule vorher eingestellt wurden. Dies betrifft:
 + Texte für den Beratungsbogen

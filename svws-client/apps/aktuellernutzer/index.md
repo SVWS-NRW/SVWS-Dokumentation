@@ -12,9 +12,9 @@ Lesen Sie für die Wiedervorlage den Artikel zu diesen unter **Anleitungen**.
 
 In den **Nutzereinstellungen** kann dieser Nutzer selbst das **Passwort ändern**.
 
-![Die Übersicht über den aktuell angmeldeten Benutzer.](./graphics/SVWS_aktuellerNutzer_BasisdatenUndPasswort.png "Sehen Sie Daten zum aktuell angemeldeten Nutzer an. Ändern Sie weiterhin Ihr Passwort.")
+![Die Übersicht über den aktuell angemeldeten Benutzer.](./graphics/SVWS_aktuellerNutzer_BasisdatenUndPasswort.png "Sehen Sie Daten zum aktuell angemeldeten Nutzer an. Ändern Sie weiterhin Ihr Passwort.")
 
-Dieses wird zweimal eingebenen, dann wird die Änderung mit einem Klick auf _Passwort ändern_ ausgeführt.
+Dieses wird zweimal eingegeben, dann wird die Änderung mit einem Klick auf _Passwort ändern_ ausgeführt.
 
 Weiterhin lassen sich die Daten für den Zugriff auf einen **SMTP-Server** zum Verschicken von E-Mails einstellen und mit welcher E-Mailadresse diese versendet werden sollen.
 

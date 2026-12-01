@@ -83,7 +83,7 @@ Weiterhin kann auf diese Eigenschaften gefiltert werden:
 Die **Symbole** hinter den Namen stehen für das **Geschlecht** und die Eigenschaft **mündlich** oder **schriftlich** belegt.
 
 ## Umwahldialog
-Weiter rechts (gegebenfalls müssen Sie nach rechts scrollen oder den Container einklappen) befindet sich die Belegungsmatrix des ausgewählten Schülers.
+Weiter rechts (gegebenenfalls müssen Sie nach rechts scrollen oder den Container einklappen) befindet sich die Belegungsmatrix des ausgewählten Schülers.
 
 ![Umwahldialog](./graphics/Oberstufe_SVWS-Kursplanung_Umwahl.png "Verändern Sie Kursbelegungen und verschieben Sie Kurse in andere Schienen.")
 
@@ -160,7 +160,7 @@ Dazu gehören:
 + **Aufteilen**: Zunächst wie Hinzufügen. Befinden sich Schüler in dem Kurs, so wird ein weiterer Kurs mit identischem Fach und Kursart hinzugefügt und die Schüler des gewählten Kurses hälftig in beide Kurse verteilt.
 + **Zusammenlegen**: Es kann ein Kurs mit identischem Fach und Kursart gewählt werden, dessen Schüler werden dann in den ausgewählten Kurs übernommen, der dann leere Kurs wird unmittelbar gelöscht.
 + **Externe Schüler**: Durch **+** kann bereits die Zahl der zu erwartenden externen Schüler ergänzt werden. Dieser Wert wird dann bei den Kursdifferenzen berücksichtigt.
-+ **Zusatzkräfte**  können gegebenfalls eingetragen werden.
++ **Zusatzkräfte**  können gegebenenfalls eingetragen werden.
 + **Schienen**: Der Kurs kann auf weitere Schienen verteilt werden (zum Beispiel bei "Huckepackkursen" oder besonderen Stundenplankonstellationen).
 
 **3**: Der Kurs kann per Drag & Drop in eine andere Schiene **verschoben** werden. Mit der Pinnnadel kann der Kurs in der Schiene **fixiert** werden. Die Nadel ist dann schwarz gefärbt.
@@ -277,5 +277,5 @@ Es können auch zuvor Plätze für *Externe* reserviert werden.
 Wollen Sie eine Q2 blocken, ohne dass im SVWS-Server schon ein Blockungsergebnis für eine Q1 vorliegt, Ihre Schüler aber in der aktuellen Q1 verplant sind, müssen Sie die Schüler von Hand den notwendigen Kursen zuweisen und diese dann ebenfalls fixieren.
 
 ::: tip Es müssen nicht alle Kurse zugewiesen werden
-Hierbei ist zu beachten, dass nicht alle Kurse fixiert werden müssen: haben Sie zum Beispiel in einem Fach zwei GKs, reicht es, einen zu fixieren und die SuS werden in den anderen Kurs verteilt. Setzen Sie jedoch gegebenfalls über eine *Regel* eine passende *Maximale Schüleranzahl*. Haben Sie nur einen Kurs einer Kursart, sind keine Fixierungen und Regeln einzustellen.
+Hierbei ist zu beachten, dass nicht alle Kurse fixiert werden müssen: haben Sie zum Beispiel in einem Fach zwei GKs, reicht es, einen zu fixieren und die SuS werden in den anderen Kurs verteilt. Setzen Sie jedoch gegebenenfalls über eine *Regel* eine passende *Maximale Schüleranzahl*. Haben Sie nur einen Kurs einer Kursart, sind keine Fixierungen und Regeln einzustellen.
 :::

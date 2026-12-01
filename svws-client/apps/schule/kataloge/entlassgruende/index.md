@@ -2,7 +2,7 @@
 
 Im Katalog **Entlassgründe** sind die später zu verwendenden Gründe, warum jemand von der Schule entlassen wird, festzulegen.
 
-Hierbei ist zu beachten, dass die **Bezeichnung** mit einem **Schlosssymbol 🔒** versehen ist und daher nach der Anlage des Eintrags nicht mehr verändert werden kann. Somit wird das spätere Umdefinieren eines bei einer Person schon gesetzen Entlassgrunds verhindert. 
+Hierbei ist zu beachten, dass die **Bezeichnung** mit einem **Schlosssymbol 🔒** versehen ist und daher nach der Anlage des Eintrags nicht mehr verändert werden kann. Somit wird das spätere Umdefinieren eines bei einer Person schon gesetzten Entlassgrunds verhindert. 
 
 ![Katalogübersicht der definierten Entlassgründe](./graphics/svws_kataloge_entlassgruende.png "Legen Sie an der Schule verwendete Entlassgründe fest.")
 

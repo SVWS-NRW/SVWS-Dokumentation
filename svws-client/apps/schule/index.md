@@ -5,13 +5,13 @@ In der Übersicht **Schule** werden allgemeine Angaben zur Schule aufgenommen.
 
 Zuerst wird der Katalog **Stammdaten der Schule** als Übersicht angezeigt.
 
-Direkt oben auf der Seite werden Name und Schulnummer angezeigt, darunter lassen sich die **Stammdaten** mit den drei Bezeichungen zur Schule wie auch die Adresse und andere **Kontaktdaten** angeben.
+Direkt oben auf der Seite werden Name und Schulnummer angezeigt, darunter lassen sich die **Stammdaten** mit den drei Bezeichnungen zur Schule wie auch die Adresse und andere **Kontaktdaten** angeben.
 
 ## E-Mail-Server
 
 Geben Sie grundlegende Daten zur Verwendung eines SMTP-Mailservers zur Versendung von E-Mails ein.
 
-Die **konkreten Anmeldedaten** werden in der Schaltfläche zum aktuell angemeldeten **Benutzer** ganz oben links in der Kopfteile des SVWS-Clients eingebenen.
+Die **konkreten Anmeldedaten** werden in der Schaltfläche zum aktuell angemeldeten **Benutzer** ganz oben links in der Kopfzeile des SVWS-Clients eingegeben.
 
 ## Katalogübersicht
 

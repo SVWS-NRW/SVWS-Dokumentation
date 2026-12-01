@@ -1,6 +1,6 @@
 # Personaldaten
 
-In den Personaldaten lassen sich die berufsbezogenen Daten der Lehrkräfte und sonstigen Personals erfassen.
+In den Personaldaten lassen sich die berufsbezogenen Daten der Lehrkräfte und des sonstigen Personals erfassen.
 
 ![Die Personaldaten der Lehrkräfte.](./graphics/SVWS_lehrer_personaldaten.png "Erfassen Sie die Personaldaten der Lehrkräfte.")
 
@@ -20,9 +20,9 @@ Felder, die nicht als *statistikrelevant* markiert sind, dienen informativen Zwe
 
 Bei dem Abschnitt **Lehrämter** müssen für eine Lehrkraft das Lehramt beziehungsweise die Fachrichtung eingetragen werden.
 
-Wurde ein Lehramt hinzugefügt, können Sie dahinter mit dem **Plus** dieser Lehramt die zugehörigen **Lehrbefähigungen** beziehungsweise **Fachrichtungen** hinzufügen.
+Wurde ein Lehramt hinzugefügt, können Sie dahinter mit dem **Plus** diesem Lehramt die zugehörigen **Lehrbefähigungen** beziehungsweise **Fachrichtungen** hinzufügen.
 
-![Das Plus erzeugt Lehrbefähigungen](./graphics/SVWS_lehrer_personaldaten_lehrbefähigungen_plus.png "Nutzen Sie das Plus, um einen Lehrbefähigunge zu einem Lehramt zu erzeugen.")
+![Das Plus erzeugt Lehrbefähigungen](./graphics/SVWS_lehrer_personaldaten_lehrbefähigungen_plus.png "Nutzen Sie das Plus, um einen Lehrbefähigung zu einem Lehramt zu erzeugen.")
 
 ![Fügen Sie Lehrbefähigungen hinzu](./graphics/SVWS_lehrer_personaldaten_lehrbefähigungen.png "Fügen Sie einem Lehramt die Lehrbefähigungen hinzu.")
 
@@ -32,7 +32,7 @@ Beim Abschnitt **Mehr- und Minderleistung, Anrechnungsstunden** werden alle ***s
 
 ![Mehr- und Minderleistungen erfassen](./graphics/SVWS_lehrer_personaldaten_mehrminder.png "Erfassen Sie die Mehr- und Minderleistungen.")
 
-Dazu mussen zuerst ein oder mehrere Anrechnungs- Mehr- oder Minderleistungsgründe über Auswahlfelder
+Dazu müssen zuerst ein oder mehrere Anrechnungs- Mehr- oder Minderleistungsgründe über Auswahlfelder
 
 ![Auswahlfelder](./graphics/SVWS_lehrer_personaldaten_anrechnung.png "Wählen Sie die Anrechnungs-, Mehr- und Minderleistungen der Person aus.")
 

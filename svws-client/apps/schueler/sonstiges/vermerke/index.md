@@ -23,5 +23,5 @@ Unterhalb der Vermerkart ist der **Nutzer** zu sehen, durch den ein Vermerk ange
 Weiterhin können Sie das **Erstellungsdatum** einsehen.
 
 ::: caution Datenschutz
-Vermerke sind mächtig und verlockend - beachten Sie unbedingt die geltenden Rahmenbedindungen zum Datenschutz, zum Beispiel aber nicht ausschließlich die VO DV1 und VO DV2.
+Vermerke sind mächtig und verlockend - beachten Sie unbedingt die geltenden Rahmenbedingungen zum Datenschutz, zum Beispiel aber nicht ausschließlich die VO DV1 und VO DV2.
 :::

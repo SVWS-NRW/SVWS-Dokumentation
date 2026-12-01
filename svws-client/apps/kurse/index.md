@@ -1,6 +1,6 @@
 # Kurse
 
-In der **App Kurse** werden die Kurse der Schule verwaltet, die dann den Schülern in den Liestungsdaten der Lernabschnitte zugewiesen werden können.
+In der **App Kurse** werden die Kurse der Schule verwaltet, die dann den Schülern in den Leistungsdaten der Lernabschnitte zugewiesen werden können.
 
 ::: warning Blockung in der App Oberstufe
 Hierbei ist zu beachten, dass die Blockungsmechaniken in der **App Oberstufe** ebenfalls in der Lage sind, im Zuge der Blockung erzeugte Kurse anzulegen, ohne dass diese hier in der App Kurse erzeugt werden müssen.
@@ -12,7 +12,7 @@ Kurse lassen sich ebenfalls aus externen Programmen importieren.
 
 ![App Kurse mit der Auswahlliste und den Details](./graphics/svws_kurse_uebersicht.png "Wählen und konfigurieren Sie Kurse über die zugehörige App.")
 
-Oben über der Auswahlliste der Kurse stehen Optionen zum **suchen** und **filtern** zur Verfügung. Über das Suchfeld sind freie Eingaben möglich, über den die diversen Filter lässt sich auf einzelne **Schüler**, **Fächer**, **Lehrkräfte**, **Jahrgang** und die **Schulgliederung** suchen.
+Oben über der Auswahlliste der Kurse stehen Optionen zum **suchen** und **filtern** zur Verfügung. Über das Suchfeld sind freie Eingaben möglich, über die diversen Filter lässt sich auf einzelne **Schüler**, **Fächer**, **Lehrkräfte**, **Jahrgang** und die **Schulgliederung** suchen.
 
 :::tip Mehrfachauswahlen
 In den Filterbereichen sind *Mehrfachauswahlen* möglich.
@@ -44,7 +44,7 @@ Existierende Kurse können im Bereich rechts bearbeitet werden.
 
 Das Feld für **Kürzel** ist frei wählbar, hier sollten jedoch keine allzu langen Bezeichner gewählt werden, da die Spalten in Übersichtslisten nicht von langen Kürzeln ausgehen.
 
-Weiter unten rechts findet sich die **Zeugnisbezeichnung** wo eine vom Fach abweichende, freie Bezeichnung eingegeben werden kann, die dann auf dem Zeugnis ausgeben wird. Diese Bezeichnung wird im Standardfall frei gelassen.
+Weiter unten rechts findet sich die **Zeugnisbezeichnung** wo eine vom Fach abweichende, freie Bezeichnung eingegeben werden kann, die dann auf dem Zeugnis ausgegeben wird. Diese Bezeichnung wird im Standardfall frei gelassen.
 
 Bei **Lehrer** und **Fach** werden Einträge aus den jeweiligen Katalogen gewählt.
 
