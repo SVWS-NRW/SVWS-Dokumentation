@@ -1,28 +1,26 @@
 # Nachbereitung
 
+Die Nachbereitung eines Jahrgangs überschneidet sich teilweise mit der Vorbereitung des nächsten (Kapitel III).
+
 ## Statusänderungen und Wiederholer
 
-Die Nachbereitung eines Abiturjahrgangs deckt sich teils mit dem Kapitel zur Vorbereitung eines neuen Schuljahres.
+Abgänger und Abiturienten sind meist schon beim Zeugnisdruck in ihren neuen Status verschoben worden. Falls nicht, setzen Sie Abgänger jetzt auf den **Status** *Abgang* und Abiturientinnen und Abiturienten auf *Abschluss*.
 
-Abgänger und Abiturienten sind üblicherweise zu diesem Zeitpunkt schon zusammen mit dem Druck der Zeugnisse in ihren neuen Status verschoben worden. Sofern dies noch nicht geschehen ist, verschieben Sie nun Abgänger in den **Status** *Abgang* und die Abiturienten in den **Status** *Abschluss*.
-
-Versorgen Sie Ihre Wiederholer. Diese können in SchILD und im SVWS-Client erst einmal weiterlaufen. Achten Sie darauf, dass sobald diese einen neuen Lernabschnitt für die neue Q1 oder Q2 haben, die wiederholten Lernabschnitte in SchILD-NRW 3 auf *2. Durchgang oder höher* zu setzen und den Haken bei *Gewerteter Abschnitt* entfernen.
+Versorgen Sie Ihre Wiederholer. Sie laufen in SchILD-NRW 3 und im SVWS-Client zunächst einfach weiter. Sobald sie ihren neuen Lernabschnitt in der Q1 oder Q2 haben, setzen Sie die wiederholten Lernabschnitte auf *2. Durchgang oder höher* und entfernen den Haken bei *Gewerteter Abschnitt* (ausführlich in Kapitel IX unter „Wiederholer“).
 
 ![SchILD 3: wiederholter Abschnitt](./graphics/s3_abschnitt_wiederholt.png "Konfigurieren Sie einen Abschnitt als wiederholt.")
 
-## Exportieren Sie die Abiturdaten
+## Abiturdaten exportieren
 
-Unter SchILD-NRW 3 können Sie Abiturdaten exportieren. Dieser Vorgang ist nach dem Schuljahreswechsel nicht mehr möglich. Speichern Sie daher diese Datei, die eventuell ein Schulträger haben möchte, direkt zum Abschluss des Abiturprozesses an einem sinnvollen Ort ab.
+In SchILD-NRW 3 können Sie die Abiturdaten exportieren – **nach dem Schuljahreswechsel ist das nicht mehr möglich**. Speichern Sie die Datei, die zum Beispiel der Schulträger anfordern kann, daher direkt zum Abschluss des Abiturprozesses an einem sinnvollen Ort.
 
-Gehen Sie in SchILD-NRW 3 auf **Verwaltung** und wählen Sie dort **Export** und anschließend klicken Sie auf `Abiturdaten`. 
+Wählen Sie in SchILD-NRW 3 **Verwaltung ➔ Export ➔ Abiturdaten**. Wählen Sie ein Verzeichnis, etwa einen Unterordner zum aktuellen Schuljahr in Ihrem Abiturverzeichnis, und klicken Sie auf `Daten exportieren`.
 
-Wählen Sie ein Verzeichnis, zum Beispiel ein Unterordner zum aktuellen Schuljahr in Ihrem Abiturverzeichnis und klicken Sie auf `Daten exportieren`. 
-
-![Speichern Sie Abiturdaten ](./graphics/s3_abiturdaten.png "Speichern Sie Ihre Abiturdaten.")
+![Speichern Sie Abiturdaten](./graphics/s3_abiturdaten.png "Speichern Sie Ihre Abiturdaten.")
 
 ## Archivablage kontrollieren
 
-Kontrollieren Sie, dass Sie alles archiviert haben, das Sie archivieren wollen und/oder müssen.
+Kontrollieren Sie, ob alles archiviert ist, was archiviert werden soll oder muss (siehe Kapitel IX, „Archivierung“).
 
 ---
 

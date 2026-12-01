@@ -1,170 +1,146 @@
 # Zeugnisdruck
 
-Zeugnisse werden als Reports gedruckt, wie dies auch schon bei Kurslisten und Notenlisten gemacht wurde. Technisch kommen hier keine Neuerungen hinzu, lediglich muss sichergestellt werden, dass alle notwendigen Daten für den Zeugnisdruck auch erfasst sind.
+Zeugnisse werden als Reports gedruckt – genauso wie Kurs- und Notenlisten (siehe Kapitel VI). Technisch kommt nichts Neues hinzu; entscheidend ist, dass alle für den Zeugnisdruck nötigen Daten erfasst sind:
 
-Im Wesentlichen sind dies das korrekte Datum für *Konfernez*, *Zeugnis* und *Entlassung*. Kontrollieren Sie auch letztmalig die *Sprachenfolge*. Setzen Sie dann alle *Zeugnisbemerkungen*, dies sind typischerweise auch nur noch *Außerunterrichtliches Engagement*, von dem Sie entschieden haben, dass es auf dem Abschlusszeugnis aufgeführt wird.
+* das korrekte Datum für *Konferenz*, *Zeugnis* und gegebenenfalls *Entlassung*,
+* eine letztmalig kontrollierte *Sprachenfolge*,
+* alle *Zeugnisbemerkungen* – typischerweise nur noch das *außerunterrichtliche Engagement*, sofern es auf dem Zeugnis stehen soll.
 
-An dieser Stelle nehmen Sie bitte den Artikel *Häufige Fehler beim Zeugnisdruck* zur Kenntnis.
+Beachten Sie außerdem den Artikel *Häufige Fehler beim Zeugnisdruck* in der SVWS-Dokumentation.
 
 ::: tip Abitur im Anschluss
-In diesem Artikel wird der Prozess des Zeugnisdrucks allgemein beschrieben und bezieht sich auf die EF und Q-Phase. Der Druck der Abiturzeugnisse wird in Kürze noch einmal im sich anschließenden Artikel zum Abiturprozess nachgeholt.
+Dieses Kapitel beschreibt den Zeugnisdruck allgemein für die EF und die Q-Phase. Was beim Druck der Abiturzeugnisse zusätzlich zu beachten ist, folgt in Kapitel X.
 :::
 
-Bevor Sie Zeugnisse drucken, markieren Sie alle Schülerinnen und Schüler korrekt für Versetzung, Abschluss, zur Wiederholung oder für einen Abgang.
+## Versetzung, Wiederholung, Abgang und Abschluss
 
-* Eine tatsächliche *Versetzung* gibt es von der EF in die Q-Phase.
-* In der Q-Phase gehen die Schülerinnen und Schüler immer nur in das nächste Halbjahr über, ohne dass es einen eigenen Status hierfür gibt. Entscheiden Sie sich nach einem Beratungsprozess, dass wiederholt wird, würden Sie eine normale Leistungsübersicht ausstellen und dann den Schüler in **Folgeklasse** wieder in die Q1 beziehungsweise die Q2 eintragen.
-* In Kürze: Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Ein Abgangszeugnis wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt - oder die Schule verlässt, ohne einen Abschluss zu erreichen, der im *Bildungsgang* vorgesehen ist. Der "vorgesehne Abschluss" ist in der gymnasialen Oberstufe das *Abitur*. Konsultieren Sie für rechtssicheres Handeln die relevanten Rechtstexte (SchulG, APO GOSt) und gegebenenfalls Ihre Schulaufsicht.
+Bevor Sie Zeugnisse drucken, legen Sie für alle Schülerinnen und Schüler fest, ob sie versetzt werden, wiederholen, abgehen oder einen Abschluss erreichen:
+
+* Eine echte *Versetzung* gibt es nur von der EF in die Q-Phase.
+* In der Q-Phase gehen die Schülerinnen und Schüler ohne eigenen Status ins nächste Halbjahr über. Wird nach einer Beratung wiederholt, stellen Sie eine normale Leistungsübersicht aus und verbuchen die Person als Wiederholer (siehe unten).
+* Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Es wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt oder ohne den im *Bildungsgang* vorgesehenen Abschluss – in der gymnasialen Oberstufe das *Abitur* – verlässt. Für rechtssicheres Handeln konsultieren Sie die Rechtstexte (SchulG, APO GOSt) und gegebenenfalls Ihre Schulaufsicht.
 * Das *Abschlusszeugnis* ist das Abiturzeugnis.
 
-Die **Anlagen** - also die unterschiedlichen Arten von Zeugnissen und Leistungsübersichten - für Ihren Zeugnisdruck in der Sek II werden auf der [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de) im Bereich der Reports verlinkt.
+## Die Zeugnisanlagen installieren
 
-Laden Sie sich dort die Zeugnisse für die Sekundarstufe II herunter (beachten Sie, dass sich das Layout der Webseite ändern kann):
+Die **Anlagen** – die verschiedenen Zeugnisse und Leistungsübersichten für die Sek II – sind auf der [Webseite des MSB für Schulverwaltungssoftware](https://svws.nrw.de) im Bereich der Reports verlinkt. Laden Sie dort das Zeugnispaket für die Sekundarstufe II herunter (das Layout der Webseite kann sich ändern):
 
 ![Download Anlagen SII](./graphics/svws_anlagen_sII_download.png "Laden Sie das Zeugnispaket für die Sekundarstufe II als gepackte Datei herunter.")
 
-Beachten Sie, dass der Download eine gepackte Datei ist. Speichern Sie diese Datei in Ihrer Zeugnisstruktur:
-
-Legen Sie die Datei in Ihr Report-Verzeichnis im SVWS-Arbeitsverzeichnis, also zum Beispiel: 
+Der Download ist eine gepackte Datei. Legen Sie sie in Ihrer Zeugnisstruktur im SVWS-Arbeitsverzeichnis ab (siehe „Reports hinzufügen“ in Kapitel VI), zum Beispiel unter:
 
 `S:\SVWS-Arbeitsverzeichnis\SchILD-Reports\Zeugnisse\Schuljahr 2025_26_1`
 
-Es ist empfehlenswert, zuerst ein Zeugnisverzeichnis und dort für jedes Schuljahr und Halbjahr einen eigenen Ordner anzulegen - dann haben Sie für jeden Lernabschnitt immer alle damals verwendeten Zeugnisse in genau den verwendeten Einstellungen parat.
+Mit einem eigenen Ordner für jedes Schuljahr und Halbjahr haben Sie für jeden Lernabschnitt alle damals verwendeten Zeugnisse mit genau den damaligen Einstellungen parat. Im Beispiel gibt es in jedem Lernabschnitt zusätzlich einen Ordner für die SII, damit die Formulare von denen der SI getrennt bleiben.
 
 ![Struktur SVWS-Arbeitsverzeichnis](./graphics/reports_struktur.png "Die Struktur im SVWS-Arbeitsverzeichnis für die Zeugnisse.")
 
-Hier im Beispiel wird auch für die SII in jedem Lernabschnitt ein eigener Ordner erzeugt, so bleiben die Formulare von den Vorgängen der SI getrennt.
-
-Klicken Sie mit der `rechten Maustaste` auf die gepackte Datei, dann wählen Sie `Alle extrahieren...` und entpacken Sie die Anlagen direkt in den gleichen Unterordner in */SVWS-Arbeitsverzeichnis/Schild-Reports*:
+Entpacken Sie die Datei mit `rechte Maustaste ➜ Alle extrahieren...` direkt in diesen Ordner:
 
 ![Dateien entpacken](./graphics/reports_entpacken.png "Entpacken Sie die Dateien.")
 
-Hier im Beispiel oben wird noch in einen weiteren Unterordner extrahiert, der wie die gepackte Datei heißt. Das ist unübersichtlich und kann optional durch Löschen des neuen Unterordners verhindert werden:
+Windows schlägt vor, in einen weiteren Unterordner mit dem Namen der gepackten Datei zu entpacken. Das ist unübersichtlich; löschen Sie diesen Teil des Pfades:
 
 ![Entpacken ohne zip-Unterordner](./graphics/reports_entpacken_extra.png "Entpacken, ohne dass ein Unterordner der Dateiversion erzeugt wird.")
 
-Hier werden die Anlagen direkt in unseren *Lernabschnitts-Ordner für die SII* entpackt und finden sich nun im Unterordner *"GymOb"*:
+Die Anlagen liegen nun im *Lernabschnitts-Ordner für die SII* im Unterordner *"GymOb"*:
 
-![Anlagen aus der Zip](./graphics/reports_anlagen.png "Alle Anlagen aus dem Zeugnispaket stehen nun zur Verfügung-")
+![Anlagen aus der Zip](./graphics/reports_anlagen.png "Alle Anlagen aus dem Zeugnispaket stehen nun zur Verfügung.")
 
-Ein Blick von oben nach unten geht für die beiden Anlagen für die EF, 03 und 04 über die normale Laufbahnbescheinigung für die ersten drei Halbjahre der Q-Phase bis zur Anlage 05b, das Ergebnis des ersten Zentralen Abiturausschusses, der über die Zulassung zur Abiturprüfung entscheidet.
+Von oben nach unten finden Sie:
 
-Es folgen die diversen Anlagen zum Abgang in der Q-Phase - dies betrifft auch den Abgang vor der Abiturprüfung - und die unterschiedlichen Nicht-Zulassungen und auch das Abiturzeugnis selbst (Anlage 12) und schließlich die Anlagen, die bei Nicht-Bestehen der Abiturprüfung anzustellen sind; diese unterschieden sich darin, ob Wiederholungen zulässig sind oder nicht.
+* die Anlagen 03 und 04 für die EF (Zeugnis und Abgangszeugnis),
+* die Laufbahnbescheinigung für die ersten drei Halbjahre der Q-Phase (05a) und das Ergebnis der ersten Konferenz des Zentralen Abiturausschusses, die über die Zulassung zur Abiturprüfung entscheidet (05b),
+* die Anlagen zum Abgang in der Q-Phase – auch vor der Abiturprüfung – und zu den verschiedenen Nichtzulassungen,
+* das Abiturzeugnis (Anlage 12),
+* die Anlagen bei Nichtbestehen der Abiturprüfung; sie unterscheiden sich darin, ob eine Wiederholung zulässig ist.
 
-Ganz unten folgt die *Zeugniseinstellungen.ini*, in der das Aussehen der diversen Anlagen konfiguriert werden kann. In dieser Datei lassen sich die Anlagen über eine Text-Datei konfigurieren.
+Ganz unten steht die *Zeugniseinstellungen.ini*, eine Textdatei, in der Sie das Aussehen und die Datenquellen der Anlagen konfigurieren.
 
 ![Zeugniseinstellungen.ini](./graphics/reports_zeugniseinstellungen.png "Die Zeugniseinstellungen.ini zur Konfiguration der Anlagen.")
 
-Über die Schalter hinter der jeweiligen Textzeile können Sie steuern, wie die Zeugnisse generiert werden.
+Über die Schalter hinter der jeweiligen Zeile steuern Sie, wie die Zeugnisse erzeugt werden. Sollen die Unterschriftenbereiche zum Beispiel generell *ohne* Vornamen erscheinen, setzen Sie
 
-Möchten Sie zum Beispiel die Unterschriftenbereiche generell *ohne* Vornamen erzeugen, setzen Sie
+`Unterschriften mit Vornamen=N`
 
-`Unterschriften mit Vornamen=N`. 
-
-Ebenso lassen sich die Quellen für die Zeugnisdaten oder andere Daten verändern. Welche Schalter bei welchem Bereich gesetzt werden können, steht unten am Ende der Datei:
+Ebenso lassen sich die Quellen für Zeugnisdaten und andere Angaben ändern. Welche Schalter in welchem Bereich möglich sind, steht am Ende der Datei:
 
 ![Einstelloptionen am Ende der Datei](./graphics/reports_zeugniseinstellungen_schalter.png "Entnehmen Sie mögliche Einstellungen der Zusammenfassung am Ende der Datei.")
 
-Hierzu gibt es einen ausführlichen Artikel in der Dokumentation zu SchILD-NRW 3.
+Ausführlich beschreibt dies ein Artikel in der Dokumentation zu SchILD-NRW 3.
 
 ## Wiederholer
 
-Beachten Sie auch, dass Sie Wiederholer korrekt verplant haben, indem Sie im Reiter **Schüler** und dort in die Leistungsdaten den alten Jahrgang als **Folgeklasse** eintragen.
+Wiederholer werden in mehreren Schritten verbucht. Viele Fehler in der Praxis entstehen hier durch falsch gesetzte Haken.
 
-Achten Sie **nach** dem Schuljahreswechsel noch darauf, dass der alte Lernabschnitt als **2. Durchgang oder höher** und als **nicht gewerteter Abschnitt** markiert ist.
+1. **Vor dem Schuljahreswechsel:** Tragen Sie in SchILD-NRW 3 im Reiter **Schüler** in den Leistungsdaten den bisherigen Jahrgang als **Folgeklasse** ein – eine Schülerin der Q1 geht also wieder in die Q1. Setzen Sie den passenden Versetzungsvermerk (in der EF zum Beispiel "nicht versetzt"). Beim Schuljahreswechsel wird die Person dann automatisch richtig zugeordnet.
+2. **Nach dem Schuljahreswechsel:** Sobald der neue Lernabschnitt angelegt ist, markieren Sie den wiederholten (alten) Lernabschnitt als **2. Durchgang oder höher** und entfernen den Haken bei **Gewerteter Abschnitt**. Der neue Abschnitt bleibt gewertet.
 
-![alt text](./graphics/schild_wiederholer_abschnitt.png "Markieren Sie wiederholte Abschnitte als Nicht Gewertet")
+![Wiederholten Abschnitt markieren](./graphics/schild_wiederholer_abschnitt.png "Markieren Sie wiederholte Abschnitte als nicht gewertet.")
+
+Typische Fehler sind ein wiederholter Abschnitt, der zusammen mit dem neuen als *gewertet* markiert ist, oder ein neuer Abschnitt, der nicht gewertet ist.
 
 ## Abgangsdaten
 
 ![Abgangsdatum Q1-Abgang](./graphics/schild_abgang.png "Eine Schülerin der Q1 geht in den Beruf.")
 
-Im Screenshot oben verlässt eine Schülerin der Q1 die Schule und wechselt in den Beruf. Es werden **Entlassung am**, der **Entlassjahrgang** und die **Art des Abschlusses** zwingend gesetzt.
+Im Screenshot verlässt eine Schülerin der Q1 die Schule und wechselt in den Beruf. Zwingend gesetzt werden **Entlassung am**, der **Entlassjahrgang** und die **Art des Abschlusses**. Mit dem kleinen *Pfeil nach unten* ▼ wird die eigene Schule in den Bereich **Alle bisher besuchten Schulen** übernommen.
 
-Mit dem kleinen *Pfeil nach unten* ▼ wird die eigene Schule in den Bereich **Alle bisher besuchten Schulen** geschoben.
-
-::: tip Sprachenfolge beachten
-Achten Sie besonders bei mittem im Schuljahr oder am Ende "vor dem Zeugnisprozess" gehenden Abgängern darauf, dass das Ende der Sprachenfolgen auch korrekt gesetzt ist.
+::: tip Sprachenfolge und FHR prüfen
+Achten Sie besonders bei Abgängen mitten im Schuljahr oder vor dem Zeugnisprozess darauf, dass das Ende der Sprachenfolgen korrekt gesetzt ist. Prüfen Sie bei Abgängen aus der Q-Phase außerdem, ob die FHR erreicht wurde (siehe Kapitel VIII).
 :::
 
-::: tip FHR prüfen
-Prüfen Sie auch, ob ein FHR erreicht wurde!
-:::
+Für die Schülerin im Beispiel ist die *Anlage 06 - Abgangszeugnis Q11-Q22* das richtige Zeugnis: Sie hat zwar die FHR erreicht, aber nicht das Ziel des Bildungsganges, das Abitur.
 
-Drucken Sie nun das korrekte Zeugnis, hier wäre das die *Anlange 06 - Abgangszeugnis Q11-Q22.rtm*, da zwar ein FHR erreicht wurde - haben Sie darauf geprüft? - aber nicht das Ziel des Bildungsganges erreicht wurde (Abitur).
-
-## Druck der Anlagen & Ausschulen von Abgängern
+## Zeugnisse drucken und Abgänger ausschulen
 
 ### Zeugnisdruck
 
-Wählen Sie die gwünschte Schülermenge aus und drucken Sie die korrekten Anlagen.
+Wählen Sie die Schülerinnen und Schüler aus, die dieselbe Anlage erhalten. Beim Übergang von der EF in die Q1 empfiehlt es sich, zuerst die Abgänger zu verarbeiten und auszuschulen und anschließend die Zeugnisse aller Versetzten zu drucken; diese werden mit dem Schuljahreswechsel versetzt.
 
-Beim Wechseln der EF zur Q1 könnte es sich empfehlen, zuerst die Abgänger zu verarbeiten und auszuschulen, um dann im Anschluss alle Versetzten zu drucken. Diese werden dann mit dem Schuljahreswechsel versetzt. 
-
-Hier im Beipiel wird die Abgängerin der Q-Phase im Schülercontainer angewählt. Haben Sie weitere Abgänger, wählen Sie alle per Haken an.
-
-Nun wird die **Reportverwaltung** geöffnet und die *Anlage 04 - Abgangszeugnis EF* gedruckt. Diese wurde zuvor über die Zeugniseinstellungen.ini wie gewünscht konfiguriert.
+Öffnen Sie die **Reportverwaltung** und wählen Sie die passende Anlage, die Sie zuvor über die Zeugniseinstellungen.ini konfiguriert haben. Im Screenshot ist exemplarisch die *Anlage 04 - Abgangszeugnis EF* markiert; für die Q1-Abgängerin aus dem Beispiel oben wählen Sie die *Anlage 06*.
 
 ![Reportdruck](./graphics/schild_report_zeugnisdruck.png "Wählen Sie die passenden Schüler aus und drucken Sie dann die passende Anlage.")
 
-Starten Sie den Druck mit einem `Doppelklick`. 
+Starten Sie den Druck mit einem `Doppelklick` und wählen Sie im Druckdialog wie gewohnt (siehe Kapitel VI) *Vorschau* oder *Drucker* sowie die aktive Person, die angehakten Personen oder die ganze Gruppe.
 
 ![Druckart wählen](./graphics/reports_druckart.png "Wählen Sie, wer wohin gedruckt werden soll.")
 
-Entscheiden Sie, ob Sie die Zeugnisse auf den *Drucker* schicken wollen oder erst einmal nachschauen, wie die Zeugnisse aussehen werden (*erst Vorschau*).
-
-Wählen Sie auch, ob Sie nur die aktive Person, mehrere Angehakte oder die ganze Gruppe verarbeiten wollen.
-
-Im Anschluss werden Ihre Zeugnisse generiert, die nun zu unterschreiben und zu siegeln sind.
+Die erzeugten Zeugnisse sind anschließend zu unterschreiben und zu siegeln.
 
 ### Ausschulung
 
-Schulen Sie die Schüler aus. Hierbei sind die Daten für den Schulbesuch schon zuvor gesetzt worden. Sie müssen nun den **Status** der Schüler auf *Abschluss* oder *Abgang* setzen.
-
-Dies können Sie direkt in den *Individualdaten* vornehmen.
+Sind die Daten zum Schulbesuch gesetzt, schulen Sie die Schülerinnen und Schüler aus, indem Sie ihren **Status** auf *Abschluss* oder *Abgang* setzen. Das geht direkt in den *Individualdaten*.
 
 ![Status ändern](./graphics/schild_status.png "Ändern Sie den passenden Status.")
 
-Nachdem der Status verändert wurde, sind die Schüler und Schülerinnne nicht mehr *Aktiv* in Ihren Jahrgängen vorhanden.
-
-Je nach Einstellung in SchILD müssen sowohl der Quell- als auch der Zielstatus im Schülercontainer angewählt sein.
+Danach sind die Schülerinnen und Schüler nicht mehr als *aktiv* in Ihren Jahrgängen vorhanden. Je nach Einstellung in SchILD müssen Quell- und Zielstatus im Schülercontainer ausgewählt sein; im Beispiel können Schüler von *"Aktiv"* auf *"Abschluss"* gestellt werden.
 
 ![Schülercontainer Quell- und Zielstatus](./graphics/schild_status_schülercontainer.png "Aktivieren Sie Quell- und Zielstatus im Schülercontainer.")
 
-Hier im Beispiel können nun Schüler von *"Aktiv"* auf *"Abschluss"* gestellt werden.
-
 #### Ausschulung per Gruppenprozess
 
-Die Punkte oben werden für größere Schülergruppen per Gruppenprozess ausgeführt:
+Für größere Gruppen erledigen Sie diese Schritte per Gruppenprozess:
 
-* Unter **Gruppenprozesse ➔ Noten/Zeugnisvorbereitung** wird das `Konferenz-/Zeugnisdatum` gesetzt.
-* Über **Gruppenprozesse ➔ Allgemein** können Sie die `Eigene Schule in Abgangsliste setzen`.
-* Mit **Gruppenprozesse ➔ Noten/Zeugnisvorbereitung** `Zeugnisse drucken und Schüler ausschulen` können Sie eine Schülergruppe, die eine Anlage gemeinsam haben (also zum Beispiel alle Abgänger eines Jahrgangs oder alle mit Abitur) im Block drucken und ausschulen.
+* Unter **Gruppenprozesse ➔ Noten/Zeugnisvorbereitung** setzen Sie das `Konferenz-/Zeugnisdatum`.
+* Unter **Gruppenprozesse ➔ Allgemein** setzen Sie die `Eigene Schule in Abgangsliste`.
+* Mit **Gruppenprozesse ➔ Noten/Zeugnisvorbereitung ➔ Zeugnisse drucken und Schüler ausschulen** drucken und schulen Sie eine Gruppe, die dieselbe Anlage erhält (etwa alle Abgänger eines Jahrgangs oder alle mit Abitur), in einem Durchgang aus.
 
 ![Ausschulen per Gruppenprozess](./graphics/reports_gruppenprozess_ausschulen.png "Schulen Sie Schüler per Gruppe aus.")
 
-Setzen Sie den neuen *Status*, ein *Entlassdatum*, *Entlassgrund* und *Art des Abschlusses* für eine ganze Gruppe im Schülercontainer.
-
-Im Anschluss klicken Sie auf `Zeugnisse drucken`, gehen in die **Reportverwaltung** und drucken Ihre Anlange wie oben beschrieben.
-
-Im Anschluss sind die Schüler gedruckt & wie eingestellt ausgeschult.
-
-::: tip
-Denken Sie daran, dass Sie die Schüler dann nicht mehr in der Auswahl *Status: Aktiv* haben. Wollen Sie anschließend noch digitale Kopien der Zeugnisse ins Zeugnisarchiv oder die Dokumentenverwaltung legen, müssen Sie diese über den **Schülerfilter** im Reiter **Auswahl** wiederholen.
-
-Filtern Sie dazu auf *Status: Abschluss* oder *Status: Abgang* im aktuellen Lernabschnitt und Jahrgang. 
-:::
+Setzen Sie für die Gruppe den neuen *Status*, *Entlassdatum*, *Entlassgrund* und die *Art des Abschlusses*. Klicken Sie dann auf `Zeugnisse drucken`, gehen Sie in die **Reportverwaltung** und drucken Sie die Anlage wie oben beschrieben. Anschließend sind die Zeugnisse gedruckt und die Schülerinnen und Schüler wie eingestellt ausgeschult.
 
 ## Archivierung
 
-Denken Sie daran, dass gedruckte Zeugnisse, besonders *Abschlusszeugnisse* und *Abgangszeugnisse* zu archivieren sind. Die Fristen sind der jeweils geltenden Datenschutzverordnung zu entnehmen, zum Verfassungszeitpunkt dieses Artikels (2026) sind das 50 Jahre.
+Gedruckte Zeugnisse, besonders *Abschluss-* und *Abgangszeugnisse*, sind zu archivieren. Die Fristen sind der jeweils geltenden Verordnung zu entnehmen; zum Zeitpunkt der Erstellung (2026) sind das 50 Jahre.
 
-Hier sind Dopplungen zu drucken und im Ordner im Schularchiv abzulegen.
+* **Papier:** Drucken Sie Zweitschriften und legen Sie sie im Schularchiv ab. Papierkopien empfehlen sich, weil sie auch nach Jahrzehnten noch ohne Probleme gelesen und kopiert werden können.
+* **Digital:** Zusätzlich können Sie PDF-Kopien erzeugen – auch für alle anderen Zeugnisse. Sind die **Dokumentenverwaltung** und das **Zeugnisarchiv** in den Report-Einstellungen von SchILD-NRW 3 aktiviert, stehen sie im Druckdialog als Ziel zur Verfügung: *nur Archivierung (in Dokumentenverwaltung)* bzw. *Archivierung in Zeugnisarchiv*.
 
-Sie können auch zusätzlich eine Dopplung als PDF erzeugen und digital ablegen. Dies können Sie auch für alle gedruckten Zeugnisse vornehmen.
+::: warning Die digitale Ablage ersetzt das Papierarchiv nicht
+Die automatische Datenlöschung von SchILD-NRW 3 löscht die Dokumentenverwaltung einer Schülerin oder eines Schülers nach 10 Jahren (Stand 2026). Für die 50-jährige Aufbewahrung von Zeugnissen reicht die digitale Ablage in SchILD daher nicht aus. Beachten Sie die jeweils geltenden Aufbewahrungs- und Löschfristen für analoges und digitales Archivgut.
+:::
 
-Haben Sie die **Dokumentenverwaltung** und das **Zeugnisarchiv** in den Report-Einstellungen von SchILD-NRW 3 aktiviert, stehen diese Optionen hier im Druckdialog mit zur Verfügung.
-
-::: tip Löschfristen beachten
-Beachten Sie hier die jeweils geltenden Löschfristen für analoges und digitales Archivgut.
+::: tip Digitale Kopien nach dem Ausschulen
+Nach dem Ausschulen sind die Schülerinnen und Schüler nicht mehr in der Auswahl *Status: Aktiv*. Wollen Sie anschließend noch digitale Kopien erzeugen, wählen Sie sie über **Auswahl ➔ Schülerfilter** erneut aus: Filtern Sie auf *Status: Abschluss* oder *Status: Abgang* im aktuellen Lernabschnitt und Jahrgang und wiederholen Sie den Druck mit dem Archivierungsziel.
 :::

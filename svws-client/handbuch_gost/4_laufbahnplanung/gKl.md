@@ -1,58 +1,57 @@
-# Gleichwertige komplexe Leistungsnachweise
+# Gleichwertige komplexe Leistungsnachweise (gKL)
 
-Die gleichwertigen komplexen Leistungsnachweise der APO GOSt 2027 sind den schriftlichen Leistungsnachweisen zugeordnet. In Leistungskursen werden keine gKL abgelegt.
+Die gleichwertigen komplexen Leistungsnachweise (gKL) der APO GOSt (2027) sind den schriftlichen Leistungsnachweisen zugeordnet. In Leistungskursen werden keine gKL abgelegt.
 
-Damit diese in der Laufbahnplanung angewählt werden können, muss das Fach im betreffenden Lernabschnitt durch einen Schüler oder Schülerin *schriftlich belegt* werden.
+Damit ein gKL in der Laufbahnplanung gewählt werden kann, müssen drei Voraussetzungen erfüllt sein:
 
-Die Ausgestaltung der gKL in jedem Fach wird über die Fachschaften festgelegt.
+1. In der **Klausurplanung** ist für das Fach und Quartal eine Klausur angelegt, die für gKL geöffnet ist.
+2. Die Schülerin oder der Schüler belegt das Fach im betreffenden Lernabschnitt *schriftlich*.
+3. Dann kann der gKL im Wahlbogen der Laufbahnplanung gesetzt werden.
+
+Die Ausgestaltung der gKL in jedem Fach legen die Fachschaften fest.
 
 ## Aufgabenfelder und Zahl der gKL
 
-In jedem Aufgabenfeld sind sowohl in der EF als auch in der Q-Phase je ein gKL abzulegen. Hier ist zu beachten, dass in jedem Fach mit gKL im jeweiligen Halbjahr auch mindestens eine Klausur zu schreiben ist. In der EF erfordert das gegebenenfalls eine zweite schriftliche Prüfung und in Fremdsprachen in der Q schließt diese Vorgabe *gKL und mündliche Kommunikationsprüfung in einem Halbjahr* aus.
+In jedem Aufgabenfeld ist sowohl in der EF als auch in der Q-Phase je ein gKL abzulegen. Zu beachten ist, dass in jedem Fach mit gKL im jeweiligen Halbjahr auch mindestens eine Klausur zu schreiben ist. In der EF erfordert das gegebenenfalls eine zweite schriftliche Prüfung, und in Fremdsprachen in der Q-Phase schließt diese Vorgabe *gKL und mündliche Kommunikationsprüfung im selben Halbjahr* aus.
 
-Religion kann das Aufgabenfeld II ersetzen. 
+Religion kann das Aufgabenfeld II ersetzen.
 
-In Sport kann ein gKL unabhängig von der Vorgabe der Aufgabenfelder eine Klausur je Halbjahr ersetzen.
+In Sport kann ein gKL unabhängig von den Aufgabenfeldern eine Klausur je Halbjahr ersetzen.
 
 ## Klausurplanung
 
-Weiterhin muss in der App Oberstufe im Tab *Klausurplanung* für den Lernabschnitt und das Fach eine Klausur erzeugt werden, in dem ein gKL möglich ist. Es muss noch kein konkreter Klausurtermin geplant sein.
+In der **App Oberstufe** muss im Tab **Klausurplanung** für den Lernabschnitt und das Fach eine Klausur angelegt werden, in der ein gKL möglich ist. Ein konkreter Klausurtermin muss noch nicht geplant sein.
 
-Klausuren werden immer für ein bestimmtes Quartal geplant, Sie müssen also in einem Halbjahr für jedes Quartal eigene Klausurphasen anlegen.
+Klausuren werden immer für ein bestimmtes Quartal geplant. Sie müssen also in einem Halbjahr für jedes Quartal eigene Klausuren anlegen.
 
-Sie können eine Klausur für schriftliche Arbeiten verwenden und diese für gKL öffnen oder eine eigene Klausur anlegen, die nur für die gKL gilt. Somit können Sie schon zum Ende der 10 alle gKL bis zum Ende der Q2 in den Laufbahnwahlen beraten und planen. Bei der Laufbahnwahl am Ende der 10 sind mindestens die gKL der EF mit zu wählen.
-
-Gehen Sie in die **App Oberstufe** und dort in den Tab **Klausurplanung**.
+Sie können eine Klausur für schriftliche Arbeiten für gKL öffnen oder eine eigene Klausur anlegen, die nur für gKL gilt. So können Sie schon am Ende der 10 alle gKL bis zum Ende der Q2 beraten und planen. Bei der Laufbahnwahl am Ende der 10 sind mindestens die gKL der EF mitzuwählen.
 
 ![Klausurplanung und gKL-Planung](./graphics/client_klausurplanung_gkl_übersicht.png "Prüfen Sie, welche Klausurblöcke für gKL geöffnet sind.")
 
-Ist eine Klausur für einen gKL geöffnet, finden Sie diese Information rechts in der Spalte *"G"* als Symbol *Person vor einer Tafel*.
+Ist eine Klausur für gKL geöffnet, sehen Sie das rechts in der Spalte *"G"* am Symbol *Person vor einer Tafel*. Im Beispiel ist die Deutschklausur im 1. Quartal für gKL geöffnet, im 2. Quartal hingegen nicht.
 
-Um den gKL zu setzen, wählen Sie ganz links in der Auswahlliste erst den Abiturjahrgang und dort das Halbjahr.
+Um einen gKL zu ermöglichen, wählen Sie ganz links in der Auswahlliste zuerst den Abiturjahrgang und dort das Halbjahr.
 
 ![Wahl von Abiturjahrgang/Halbjahr](./graphics/client_klausurplanung_gkl_abschnitt.png "Wählen Sie Abiturjahrgang und Halbjahr")
 
-Anschließend klicken Sie den gewünschten Klausurblock für ein Fach:
+Anschließend klicken Sie auf die gewünschte Klausur eines Fachs:
 
-![alt text](./graphics/client_klausurplanung_gkl_fachwahl.png "Wählen Sie eine Klausur aus.")
+![Klausur auswählen](./graphics/client_klausurplanung_gkl_fachwahl.png "Wählen Sie eine Klausur aus.")
 
-Ist das gewünschte Fach in diesem Halbjahr/Quartal noch nicht vorhanden, legen Sie eine neue Klausur hierfür an. Klicken Sie dazu auf das `Plus +` unten rechts unterhalb der Liste:
+Gibt es für das Fach in diesem Halbjahr bzw. Quartal noch keine Klausur, legen Sie eine neue an. Klicken Sie dazu auf das `Plus +` unten rechts unterhalb der Liste:
 
 ![Legen Sie eine neue Klausur an](./graphics/client_klausurplanung_gkl_neuanlegen.png "Legen Sie eine neue Klausur an.")
 
-Nachdem Sie ein *Fach* gewählt haben und den Haken bei *GK* gesetzt haben, können Sie diese Klausur für *Gleichwertiger komplexer Leistungsnachweis* öffnen, indem Sie die Wahl auf *möglich* stellen.
+Haben Sie ein *Fach* gewählt und den Haken bei *GK* gesetzt, öffnen Sie die Klausur für gKL, indem Sie *Gleichwertiger komplexer Leistungsnachweis* auf *möglich* stellen.
 
-An dieser Stelle müssen keinen weiteren Angaben gemacht werden, also eine eventuelle *Dauer* und so weiter setzen, um die gKL in den Laufbahnwahlbögen der Schülerinnen und Schüler anzuwählen.
+Weitere Angaben wie die *Dauer* sind an dieser Stelle nicht nötig, damit der gKL in den Laufbahnwahlbögen wählbar wird.
 
 ![Wählen Sie die Rahmenbedingungen für eine Klausur](./graphics/client_klausurplanung_gkl_einstellen.png "Konfigurieren Sie Klausurblöcke, dies beinhaltet die gKL.")
 
 ## Laufbahnwahlen
 
-![Laufbahnübersicht mit gewählten gKL](./graphics/client_laufbahnplanung_gkl.png "Geplante gKL werden die ein S+ kenntlich gemacht.")
+Wurden in einem Quartal Klausuren für gKL geöffnet, können die gKL in den Laufbahnwahlbögen gesetzt werden.
 
-Wurden in einem Quartal Klausurblöcke für einen gKL geöffnet, können diese in den Laufbahnwahlbögen gesetzt werden.
+![Laufbahnübersicht mit gewählten gKL](./graphics/client_laufbahnplanung_gkl.png "Geplante gKL werden durch ein S+ kenntlich gemacht.")
 
-Ein gewählter gKL wird im zugehörigen Halbjahr durch einen Eintrag von 
-*S+* kenntlich gemacht. Hier im Beispiel ist das bei *Biologie* in EF.2 und Q1.1 zu sehen.
-
-Hier im Beispiel ist das 1. Quartal der Deutschklausur für gKL geöffnet, das 2. Quartal hingegen nicht.
+Ein gewählter gKL wird im zugehörigen Halbjahr durch den Eintrag *S+* gekennzeichnet. Im Beispiel ist das bei *Biologie* in EF.2 und Q1.1 zu sehen. Rechts listet die Übersicht *Gleichwertige komplexe Leistungsnachweise* die gewählten gKL nach Aufgabenfeldern auf.

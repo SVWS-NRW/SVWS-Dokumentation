@@ -1,13 +1,13 @@
 # Abitur
 
-Der Abiturprozess folgt diesem Ablauf
-:
-1. Die Zulassung zur Abiturprüfung basiert auf den Leistungen der Q-Phase. Über die Zulassungen entscheidet der 1. Zentrale Abiturausschuss (ZAA) anhand der in der APO GOSt festgelegten Kriterien.
-2. Wird die Zulassung erreicht, werden die Abiturprüfungen geplant. Hierbei treten die Fachprüfungsausschüsse der Prüfungskomissionen zusammen.
-3. Im Anschluss werden bei Bedarf Bestehensprüfungen und bei Wunsch Freiwillige Mündliche Prüfungen angesetzt. Die Ergebnisse werden vom 2. ZAA ausgewertet und den Schülerinnen und Schülern bekanntgegeben.
-4. Im Anschluss an alle Prüfungen werden die Ergebnisse im 3. ZAA zusammengeführt und die Endauswertung findest statt. Bei Bestehen des Abiturs wird die Allgemeine Hochschulreife anerkannt.
-5. Drucken Sie die Abschluss- und Abgangszeugnisse und geben Sie diese aus.
-6. Führen Sie die notwendigen Schritte über der Schülermenge in der Datenbank aus: die meisten gehen in den Abschluss, einige werden Abgänger, andere wiederholen.
+Der Abiturprozess folgt diesem Ablauf:
+
+1. Die Zulassung zur Abiturprüfung beruht auf den Leistungen der Q-Phase. Darüber entscheidet der Zentrale Abiturausschuss (ZAA) in seiner ersten Sitzung anhand der Kriterien der APO GOSt.
+2. Nach der Zulassung werden die Abiturprüfungen geplant. Dafür treten die Fachprüfungsausschüsse zusammen.
+3. Anschließend werden bei Bedarf Bestehensprüfungen und auf Wunsch freiwillige mündliche Prüfungen angesetzt. Die Ergebnisse wertet der ZAA in seiner zweiten Sitzung aus; sie werden den Schülerinnen und Schülern bekanntgegeben.
+4. Nach allen Prüfungen werden die Ergebnisse in der dritten Sitzung des ZAA zusammengeführt, und die Endauswertung findet statt. Bei Bestehen wird die Allgemeine Hochschulreife zuerkannt.
+5. Die Abschluss- und Abgangszeugnisse werden gedruckt und ausgegeben.
+6. In der Datenbank werden die notwendigen Schritte für die Schülermenge ausgeführt: Die meisten gehen in den Abschluss, einige werden Abgänger, andere wiederholen.
 
 ```` mermaid
 flowchart LR
@@ -23,264 +23,199 @@ flowchart LR
      G ==Erfolg==> H
 ````
 
-## Der Rechtsrahmen
-
-Als Oberstufenkoordination oder deren Vertretung ist es empfehlenswert, an dieser Stelle die relevanten Rechtstexte zu lesen. Wenn es um Beschlussfähigkeiten, Berechtigungen, Rücktritte, Wiederholungen, Zulassungen, Zeugnisformulare und so weiter kommt es genau auf die rechtlichen Details an, die sich in dieser technischen Anleitung nicht rechtsverbindlich darstellen lassen.
-
-```` mermaid
-     flowchart LR
-          A(Dieses Handbuch<br>lesen) --> B(APO GOSt<br>SchuLG<br>usw.) --> C(Weiter mit diesem Handbuch)
-````
-
-## Abitur mit SchILD NRW 3
-
-Die Verwaltung des Abiturs wird mit SchILD-NRW 3 durchgeführt. Im SVWS-Client wird derzeit gerade ebenfalls der Abiturprozess entwickelt und wird zukünftig als Alternative oder Ersatz zu SchILD-NRW 3 bereitstehen.
-
-::: tip APO GOSt
-Alle Screenshots werden mit einem Jahrgang der "alten" APO GOSt erzeugt. Sobald diese Jahrgänge auslaufen, werden die Screenshots auf die APO GOSt (2027) umgestellt.
+::: warning Rechtstexte lesen
+Beim Abitur kommt es bei Beschlussfähigkeit, Berechtigungen, Rücktritten, Wiederholungen, Zulassungen und Zeugnisformularen genau auf die rechtlichen Details an. Lesen Sie als Oberstufenkoordination oder deren Vertretung spätestens jetzt die relevanten Rechtstexte (siehe „Der Rechtsrahmen“ in der Einführung).
 :::
 
-Wählen Sie zuerst im Schülercontainer exklusiv Ihre Q2 an, damit der Reiter **Abitur** zur Verfügung steht.
+## Abitur mit SchILD-NRW 3
 
-Die Vorbereitungen für das Abitur sind bei der Verarbeitung der Leistungsdaten behandelt worden. Zum Abitur gibt es hier keinen Unterschied.
+Das Abitur wird mit SchILD-NRW 3 verwaltet. Im SVWS-Client wird der Abiturprozess derzeit ebenfalls entwickelt und künftig als Alternative oder Ersatz bereitstehen.
 
-Kontrollieren Sie, 
-* die korrekten Konferenz- und Zeugnisdaten gesetzt sind, 
-* dass alle Leistungsdaten vorhanden sind und
-* dass die Sprachenfolge letztmalig aktualisiert wurde.
-* Denken Sie daran, an die **Projektkurstehmen** in die *fachbezogenen Bemerkungen* einzutragen.
-* Sammeln Sie rechtzeitig eventuelles *Außerunterrichtliche Engagement* und Mitarbeit in der *Schülervertreitung* oder vergleichbar zusammen.
-* Berechnen und prüfen Sie für die ganze Q2 das Erreichen des **FHR**.
+Wählen Sie im Schülercontainer ausschließlich Ihre Q2 aus, damit der Reiter **Abitur** zur Verfügung steht.
 
-::: tip Fragen Sie Abiturientendaten ab
-In der Praxis kann zur Vorbereitung des Abiturprozesses auch eine *Abfrage der Abiturientendaten* stattfinden. Sind die Namen - die können sich durchaus ändern - aktuell und genauso wie auf der *Geburtsurkunde* oder anderen Beurkundungen einer Namensänderung? Ist das *Geburtsdatum* garantiert korrekt und wie auf der Geburtsurkunde? Soll die *Konfession* mit auf das Zeugnis gedruckt werden oder nicht (dies wird über einen Haken in den *Individualdaten* gesteuert).
+Die Vorbereitungen unterscheiden sich nicht von denen für andere Zeugnisse (siehe Kapitel VIII). Kontrollieren Sie:
+
+* Sind die korrekten Konferenz- und Zeugnisdaten gesetzt?
+* Sind alle Leistungsdaten vorhanden?
+* Ist die Sprachenfolge letztmalig aktualisiert?
+* Sind die **Projektkursthemen** in den *fachbezogenen Bemerkungen* eingetragen?
+* Sind *außerunterrichtliches Engagement* und Mitarbeit in der *Schülervertretung* rechtzeitig eingesammelt?
+* Ist die **FHR** für die ganze Q2 berechnet und geprüft?
+
+::: tip Fragen Sie die Abiturientendaten ab
+Zur Vorbereitung kann eine *Abfrage der Abiturientendaten* sinnvoll sein. Sind die Namen – die sich durchaus ändern können – aktuell und genau wie auf der *Geburtsurkunde* oder einer Urkunde über eine Namensänderung? Ist das *Geburtsdatum* garantiert korrekt? Soll die *Konfession* auf dem Zeugnis stehen oder nicht? (Das wird über einen Haken in den *Individualdaten* gesteuert.)
 :::
 
 ![Reiter Abitur vor der Zulassung](./graphics/s3_reiter_abitur_zulassung.png "Der Reiter Abitur zur Zulassung.")
 
-Das Abitur wird zum größten Teil über diesen Reiter verwaltet, der auch über *Gruppenprozesse* befüllt werden kann.
+Das Abitur wird größtenteils über diesen Reiter verwaltet. Er lässt sich auch über *Gruppenprozesse* befüllen (siehe unten). Im Regelfall laufen die Schritte per Gruppenprozess für den ganzen Jahrgang; die Bearbeitung im Reiter selbst ist vor allem für Kontrolle und Einzelfälle gedacht.
 
 ### Der Bereich Abiturfächer
 
-Im Reiter Abitur sind die *Unterreiter* unter **Abiturfächer** zu beachten. Von links nach rechts bilden diese den Weg zum Abitur ab. 
-* Zuerst werden die Leistungsdaten aus den Lernabschnitten geholt,
-* dann werden die einzubringenden Kurse markiert. Mit einem `Doppelklick` können Sie Markierungen an- und abwählen. Der Algorithmus ist grundsätzlich sehr fähig, die für die Schülerinnen und Schüler beste Kombination zu finden, dennoch müssen Sie alle Wahlen persönlich kontrolliert sein.
-* Anschließend wird die Zulassung berechnet. Das Kürzel der Spalte **Zul.** ist die gewichtete Punktsumme, hier im Beispiel GKs einfach und LKs doppelt und die Spalte **DS** ist der Durchschnitt in *Punkten*.
-* die Prüfungsergebnisse eingetragen, diese finden sich in der Spalte **Prf. Pkt**, wieder in Punkten. UNter **Zw. St.** finden Sie die *Zwischenstand* in gewichtiten Abiturpunkten.
-* Es schließen sich die *mündlichen Prüfungen* an, die als *Bestehensprüfungen* (**MBP**) oder freiwillig **MFP** angesetzt werden. Die Schülerinnen und Schüler, die in diese Prüfungen gehen, sollten über mögliche Ergebnisse - jeweils die Verbesserungen oder auch möglichlichen Verschlechterungen durch Prüfungsergenisse - beraten werden. Sie legen nun eine möglichst sinnvolle Reihenfolge für die mündlichen Prüfungen fest (**MP RF**), die den größten Erfolg mit den wenigsten Prüfungen verspricht. In der Spalte **MP Pkt.** werden dann die Ergebnisse eingetragen.
-* Am Ende findet sich unter **Ges. Erg.** das *Gesamtergebnis*.
+Im Reiter Abitur sind die Spalten unter **Abiturfächer** wichtig. Von links nach rechts bilden sie den Weg zum Abitur ab:
 
-::: tip Achten Sie auf Aktualität der Leistungsdaten
-Beachten Sie, dass der Reiter Abitur nur aktualisiert wird, wenn Sie die **Leistungsdaten holen**. Werden also in der Zwischenzeit noch einmal Ergebnisse in den Leistungsdaten verändert, wird der Reiter *nicht* automatisch aktualisiert. 
+* Zuerst werden die Leistungsdaten aus den Lernabschnitten geholt.
+* Dann werden die einzubringenden Kurse markiert. Mit einem `Doppelklick` wählen Sie Markierungen an oder ab. Der Algorithmus findet in der Regel zuverlässig die beste Kombination; trotzdem müssen Sie alle Markierungen persönlich kontrollieren.
+* Anschließend wird die Zulassung berechnet. Die Spalte **Zul.** zeigt die gewichtete Punktsumme (im Beispiel GK einfach, LK doppelt), die Spalte **DS** den Durchschnitt in *Punkten*.
+* Dann werden die Prüfungsergebnisse eingetragen, ebenfalls in Punkten, in der Spalte **Prf. Pkt**. Unter **Zw. St.** steht der *Zwischenstand* in gewichteten Abiturpunkten.
+* Es folgen die *mündlichen Prüfungen* als *Bestehensprüfungen* (**MBP**) oder freiwillige Prüfungen (**MFP**). Beraten Sie die betroffenen Schülerinnen und Schüler über mögliche Verbesserungen und Verschlechterungen durch die Prüfungsergebnisse. Legen Sie eine sinnvolle Reihenfolge der mündlichen Prüfungen fest (**MP RF**), die mit möglichst wenigen Prüfungen den größten Erfolg verspricht. In der Spalte **MP Pkt.** werden die Ergebnisse eingetragen.
+* Am Ende steht unter **Ges. Erg.** das *Gesamtergebnis*.
+
+::: warning Leistungsdaten holen und Zulassung berechnen löschen Prüfungsergebnisse
+Der Reiter Abitur wird nur aktualisiert, wenn Sie **Leistungsdaten holen** – Änderungen in den Leistungsdaten werden nicht automatisch übernommen.
+
+Gleichzeitig gilt:
+
+* **Leistungsdaten holen** überschreibt *alle* Änderungen und Eintragungen im Reiter Abitur, auch schon eingetragene Prüfungsergebnisse. Das gilt auch, wenn Sie die Daten per *Gruppenprozess* holen. Immerhin erscheint vorher eine Warnung, die mit *"OK"* zu bestätigen ist.
+* **Zulassung berechnen** löscht eingetragene Prüfungsergebnisse *ohne Warnung*.
+
+Sorgen Sie also dafür, dass *zuerst* alle Leistungsdaten aller Schülerinnen und Schüler aktuell sind, bevor Sie sie holen und die Zulassung berechnen. Sprechen Sie sich im Oberstufen-Team ab, dass danach *niemand* mehr Leistungsdaten holt oder die Zulassung neu berechnet.
 :::
-
-:: tip Das Holen von Leistungsdaten überschreibt alle Änderungen
-Wenn Sie auf **Leistungsdaten holen** klicken, werden *alle* Änderungen und Eintragungen im Reiter Abitur überschrieben. Damit wären schon eingetragene Prüfungsergebnisse gelöscht. Diese Löschung wird auch vorgenommen, wenn Sie die Daten per *Gruppenprozess* aktualisiert werden. Achten Sie also unbedingt darauf, dass *erst* alle Leistungsdaten von allen Schülern aktuell sind - und dass dann *niemand im Oberstufen-Team* mehr die Leistungsdaten in den Reiter Abitur holen möchte.
-
-Immerhin wird noch eine Warnung generiert, die mit *"OK"* zu bestätigen ist. Klicken Sie auf `Zulassung berechnen`, nachdem Prüfungsergebnisse eingetragen sind, werden diese *ohne Warnung* gelöscht!
-
-Passiert das doch jemandem, ist die Strafe mindstens eine Tüte Gummibärchen!
-::: 
 
 ### Der linke Bereich
 
-Auf der linken Seite werden unter **Option** zwei Möglichkeiten angeboten, die automatische Prüfungen zu ignorieren.
+Links bietet der Bereich **Option** zwei Möglichkeiten, automatische Prüfungen zu übergehen:
 
-Unter **Belegungs- und Zulassungsfehler ignorieren** können Sie eine Zulassung manuell erzeugen, so dass auch für jemand mit Fehlern bei die Berechnung von Prüfungsergebnissen und die Gesamtprüfung durchgeführt werden kann.
+* Mit **Belegungs- und Zulassungsfehler ignorieren** erzeugen Sie eine Zulassung manuell, sodass auch bei Fehlern Prüfungsergebnisse und Gesamtergebnis berechnet werden können. Anwendungsfälle sind ein mit der Schulaufsicht abgesprochener Einzelfall – SchILD-NRW 3 stellt sich einer Entscheidung der Dezernentin oder des Dezernenten nicht entgegen – oder ein technischer Fehler in den Algorithmen, der die Bearbeitung des Abiturs sonst verhindern oder verzögern würde.
+* Mit **2. Fremdsprache in Sek. I manuell geprüft** ignorieren Sie einen Fehler bei der 2. Fremdsprache. Das kam früher bei falsch konfigurierten Fächern vor und sollte mit dem SVWS-Server nicht mehr auftreten; für Einzelfälle lässt sich damit aber eine Blockade umgehen.
 
-Ein Anwendungsfall könnte ein mit der Schulaufsicht abgesprochener Einzelfall sein. In diesem Falle wird SchILD-NRW 3 sich einer Dezernenten-Entscheidung nicht entgegen stellen.
+Der Schalter **Zulassungsberechnung automatisch** führt bei jedem Holen der Leistungsdaten direkt die *automatische Markierung der Kurse* und die *Zulassungsberechnung* aus. Ob das sinnvoll ist, ist Ansichtssache.
 
-Ein andere Fall könnte sein, dass ein technischer Fehler in den Algorithmen nicht die Bearbeitungs des Abiturs mit SchILD-NRW 3 verhindert oder zumindest verzögert.
-
-Mit dem Haken bei **2. Fremdsprache in Sek. I manuell geprüft** können Sie einen Fehler mit der 2. Fremdsprache ignorieren. Dies konnte "früher" vorkommen, wenn ein Fach falsch konfiguriert war. Mit dem SVWS-Server sollte sich dieser Fall aber nicht mehr stellen. Für Einzelfälle, in denen es doch aus welchen Gründen auch immer zu Problemen kommt, lässt sich mit diesem Schalter jedoch ein Blockade durch SchILD umgehen.
-
-Der Schalter **Zulassungsberechnung automatisch** führt bei jedem Holen der Leistungsdaten direkt eine *automatische algorithmische Markierung der Kurse* und die *Zulassungsberechnung* aus. Ob die Funktion sinnvoll ist oder nicht, ist debattierbar. Die hier besprochenen Prozesse werden im Regelfall per Gruppenprozess über den ganzen Jahrgang durchgeführt (siehe weiter unten) und daher ist die Verarbeitung individuell im Reiter nur für Einzelfälle relevant.
-
-Diese Aussage gilt auch für den Bereich **Projektkurs**, die Schaltfläche `Thema ermitteln` holt sich das Projektkursthema aus den *Fachbezogenen Bemerkungen* in den *Leistungsdaten des Faches* der Projektkurs-Halbjahre und wird im Standardfall für alle Schülerinnen und Schüler per *Gruppenprozess* angestoßen.
+Im Bereich **Projektkurs** holt `Thema ermitteln` das Projektkursthema aus den *fachbezogenen Bemerkungen* der Projektkurs-Halbjahre (siehe Kapitel VIII). Im Regelfall geschieht das für alle per Gruppenprozess.
 
 ![Besondere Lernleistung](./graphics/s3_besondere_lernleistung.png "Erkennen Sie eine besondere Lernleistung an.")
 
-Wird eine *Besondere Lernleistung* anerkannt, wird dies ebenfalls hier links vorgenommen. Tragen Sie einen Wert für die **Punkte**  und das *Thema* ein und wählen Sie aus dem Dropdownmenü eine Besondere Lernleistung. Per Standard steht der Wert hier auf *keine* und Eingabefelder sind ausgeblendet. Es stehen (aktuell) folgende Arten zur Wahl:
-* externe bes. Lernleisung
+Auch eine anerkannte *besondere Lernleistung* wird hier links eingetragen. Standardmäßig steht die Auswahl auf *keine*, und die Eingabefelder sind ausgeblendet. Wählen Sie aus der Liste die Art der besonderen Lernleistung und tragen Sie **Punkte** und *Thema* ein. Derzeit stehen zur Wahl:
+
+* externe bes. Lernleistung
 * Projektkurs ist bes. Lernleistung
 
 Wählen Sie, was nach der APO GOSt zulässig ist.
 
-Unter **Weitere Angaben** ist das **Abiturjahr** und der betreffende Lernabschnitt zu setzen. Das ist ein Feld, das automatisch gesetzt ist und zur Sicherheit einmal per Gruppenprozess zu generieren ist.
+Unter **Weitere Angaben** stehen das **Abiturjahr** und der betreffende Lernabschnitt. Das Feld wird automatisch gesetzt; setzen Sie es zur Sicherheit einmal per Gruppenprozess.
 
 ### Die Auswertung
 
-In der Fußzeile finden Sie die **Auswertung**, die Stück für Stück von *Block I* über *Block II* hin zum *Abitur* befüllt. Diese Zusammenfassungen sind es, die in den Zentralen Abiturausschüssen zu behandeln sind.
+Im Fuß des Reiters wird die **Auswertung** Schritt für Schritt von *Block I* über *Block II* bis zum *Abitur* befüllt. Diese Zusammenfassungen werden in den Sitzungen des Zentralen Abiturausschusses behandelt.
 
-![Auswertung](./graphics/s3_reiter_abitur_auswertung.png "Sie finden die Auswertung der jeweiligen Abschnitt auf dem Weg zum Abitur in der Fußzeile.")
+![Auswertung](./graphics/s3_reiter_abitur_auswertung.png "Sie finden die Auswertung der jeweiligen Abschnitte auf dem Weg zum Abitur in der Fußzeile.")
 
-Der *Block I* setzt sich aus den Leistungsdaten der Halbjahre aus der Q-Phase zusammen und führt die *eingebrachten Kurse* in ihrer vorgesehenen Gewichtung auf. Sie sehen unten links die bislang erreichte Abitur-Punktsumme und schließlich das Ergebnis **Zulassung** unter *Block II*. Hier kann auch manuell eine Einstellung vorgenommen werden.
+*Block I* fasst die *eingebrachten Kurse* der Q-Phase in ihrer Gewichtung zusammen. Unten links stehen die bislang erreichte Punktsumme und das Ergebnis der **Zulassung**, die hier auch manuell gesetzt werden kann. Tritt ein Prüfling **freiwillig von der Abiturprüfung zurück**, klicken Sie auf die gleichnamige Schaltfläche (siehe unten).
 
-Kommt es zu einem **Freiwilligen Rücktritt** von der Abiturprüfung, klicken Sie auf die entsprechend benannte Schaltfläche.
+Die übrigen Felder bleiben zunächst leer. Erst mit den **Prüfungsergebnissen** werden **Defizite** und die weitere **Punktsumme** in *Block II* befüllt.
 
-Zu diesen Zeitpunkt sind die folgenden Felder noch leer.
+Mit `Gesamtergebnis berechnen` wird **Abitur bestanden** gesetzt. Ist das Abitur noch nicht bestanden, folgen die **Bestehensprüfungen**; nach jeder klicken Sie erneut auf `Gesamtergebnis berechnen` und sehen den aktuellen Stand.
 
-Erst, wenn Sie die **Prüfungsergebnisse** eingetragen haben, werden diese mit den **Defiziten** und der weiteren **Abitur-Punktsumme** befüllt.
-
-Wurde das Abitur nun schon bestanden, wird das Feld **Abitur Bestanden** mit der Berechnung des Gesamtergebnisses auf *Ja* gesetzt. Ist das Abitur noch nicht bestanden, sind die **Bestehensprüfungen** durchzuführen, dann klicken Sie jeweils auf `Gesamtergebnis berechnen` und erhalten den aktuellen Stand, ob bestanden wurde oder (noch?) nicht und wo die Punktsumme steht.
-
-Zum Abschluss wird die Abiturnote unter **Note** hinterlegt und für weitere Beratungen, etwa, ob freiwillige Prüfungen empfehlenswert sind, wird angezeigt, ab welcher Abitur-Punktzahl ein Notensprung anstehen würde (**Notensprung ab Punkte**).
-
-::: tip **Zulassung berechnen** löscht alle Prüfungsergebnisse
-Wie schon oben geschrieben: das Holen von Leistungsdaten löscht an dieser Stelle die Prüfungsergebnisse mit Warnung, das erneute Berechnen der Zulassung tut dies ohne Warnung.
-:::
+Zum Schluss steht die Abiturnote unter **Note**. Für die Beratung, etwa ob sich freiwillige Prüfungen lohnen, zeigt **Notensprung ab Punkte**, ab welcher Punktzahl sich die Note verbessern würde.
 
 ## Reports
 
-Rund um das Abitur werden unterschiedliche über SchILD-NRW 3 zu generierende Reports genutzt.
+Rund um das Abitur werden verschiedene Reports aus SchILD-NRW 3 genutzt (zum Druck siehe Kapitel VI).
 
-Sie finden in der **Basisreportsammmlung** Reports zur *Sek II* für das Abitur. Nutzen Sie einen Report, der kursweise einen *Mantelbogen in A3* generiert, der bei der *verbindlichen Festlegung der Abiturfächer* verwendet werden kann oder in denen die Ergebnisse des *Blocks I* und des *Blocks I und II* für den ersten (Zulassung) beziehungsweise zweiten ZAA (Prüfungsergebnisse) zusammengefasst werden. Ebenso finden Sie dort eine Schülerliste mit den *Abiturergebnissen*.
+In der **Basisreportsammlung** finden Sie unter *Sek II* Reports zum Abitur: zum Beispiel einen kursweisen *Mantelbogen in A3* für die *verbindliche Festlegung der Abiturfächer*, Zusammenfassungen von *Block I* bzw. *Block I und II* für die erste (Zulassung) und zweite Sitzung des ZAA (Prüfungsergebnisse) sowie eine Schülerliste mit den *Abiturergebnissen*.
 
 ![Beispielreports aus der Basissammlung](./graphics/s3_basissammlung_sii.png "Sie finden in der Basisreportsammlung auch Reports um das Abitur.")
 
-Weiterhin finden sich die *offiziellen Reports* für unterschiedeliche Phasen des Abiturs bei den **Abiturzeugnissen**. Hierbei handelt es sich um die für den jeweils zutreffenden Fall zu verwendenden **Anlagen**.
+Die *offiziellen Reports* für die verschiedenen Phasen des Abiturs sind die **Anlagen** im Zeugnispaket für die Sekundarstufe II (siehe Kapitel IX). Sie reichen vom EF-Zeugnis über die Benachrichtigungen zur Nichtzulassung bis zum Abiturzeugnis.
 
 ![Anlagen zu Abitur](./graphics/s3_anlagen_abitur.png "Die Anlagen zum Abitur sind im Zeugnispaket SII enthalten.")
 
-Nachdem Sie das Zeugnispaket zur Sekundarstufe entpackt haben, finden Sie dort alle zu verwendenden Anlagen. Diese reichen vom EF-Zeugnis über die Benachrichtungen zur Nichtzulassung bis zum Abitur.
+Über die *Zeugniseinstellungen.ini* konfigurieren Sie bei Bedarf das Erscheinungsbild und die Datenquellen der Anlagen, zum Beispiel für Datumsangaben. Viele Einstellungen können im Standard bleiben.
 
-Nutzen Sie die *Zeugniseinstellungen.ini*, um das Erscheinungsbild und die Datenquellen für zum Beispiel Datumsangaben der Anlagen bei Wunsch zu konfigurieren.
+## Download schriftliches Abitur und Fachprüfungsausschüsse
 
-Viele der Einstellungen können im Standard übernommen werden.
+Laden Sie die Aufgaben für die schriftlichen Abiturprüfungen gemäß den Vorgaben in den Anschreiben und E-Mails herunter.
 
-Mitunter erhalten Sie über andere Schulen oder das Forum weitere Reports, die Sie verwenden möchten.
-
-## Download schriftliches Abitur und FPA mündliches Abitur
-
-Laden Sie die Abiturprüfungen nach den Vorgaben in den Anschreiben und Emails formal wie vorgesehen herunter.
-
-Organisieren Sie die Fachprüfungsausschüsse, um das mündliche Abitur zu planen. Beachten Sie hier die Vorgaben für die Prüfenden und Fristen.
+Organisieren Sie die Fachprüfungsausschüsse für das mündliche Abitur. Beachten Sie die Vorgaben für die Prüfenden und die Fristen.
 
 ## Prüfungen
 
-Die Ergebnisse der Abiturprüfungen werden laufend in SchILD-NRW 3 erfasst. Dies geschieht analog zur Zulassungsberechnung im Bereich **Schüler** und dort im Reiter **Abitur**.
+Die Ergebnisse der Abiturprüfungen werden laufend in SchILD-NRW 3 im Reiter **Schüler ➔ Abitur** erfasst.
 
 ![Abiturprüfungsergebnisse](./graphics/s3_abiturprüfungen.png "In die Spalten für die Abiturprüfungen wurden Ergebnisse eingetragen.")
 
-Nachdem die Prüfungsergebnisse eingetragen wurden, wird über *Gesamtergebnis berechnen* die Punktsumme für das Abitur gebildet, auch die Auswertung der Defizite wird vorgenommen.
+Nach dem Eintragen bildet `Gesamtergebnis berechnen` die Punktsumme und wertet die Defizite aus. Im Fuß werden alle Prüfungen zusammengefasst – im ersten Beispiel ist das Abitur bestanden:
 
 ![Zusammenfassung im Fuß](./graphics/s3_abiturergebnis_bestanden.png "Im Fuß des Reiters findet sich die Zusammenfassung über alle Prüfungen.")
 
-Im Fuß werden alle Prüfungen ausgewertet. In diesem Fall wurde das Abitur bestanden.
+Im zweiten Beispiel reichen Punkte bzw. Defizite nicht für ein Bestehen:
 
 ![Ergebnisse im Fuß: Nicht bestanden](./graphics/s3_abiturergebnis_nicht.png "Hier reichen die Prüfungsergebnisse nicht aus.")
 
-Im Beispiel oben reichen die Ergebnisse von den Punkte beziehungsweise den Defiziten nicht für ein Bestehen aus. Auch diese Zusammenfassung wird angezeigt.
-
 ### Weitere mündliche Prüfungen
 
-![alt text](./graphics/s3_abitur_bestehensprüfungen.png "Gesetzte Bestehensprüfungen und deren Reihenfolge.")
+![Mündliche Bestehensprüfungen](./graphics/s3_abitur_bestehensprüfungen.png "Gesetzte Bestehensprüfungen und deren Reihenfolge.")
 
-Bei Nichtbestehen des Abiturs werden *Mündliche Bestehensprüfungen (MBP)* per Haken angesetzt.
+Ist das Abitur noch nicht bestanden, werden *mündliche Bestehensprüfungen (MBP)* per Haken angesetzt. Im Beispiel ist für die erste Prüfung schon das Ergebnis (*MP Pkt.*) eingetragen.
 
-Im Beispiel wurde für die erste Prüfung schon die erreichte *Prüfungsnote (MP Pkt.)* eingetragen.
+Legen Sie von Hand die *Reihenfolge (RF)* fest: Zuerst kommen die Prüfungen, in denen die Chancen am besten sind, die notwendigen Punkte zu erreichen oder Defizite auszugleichen. Hier kommt es immer auf den Einzelfall an. Ist das Abitur nach der ersten oder zweiten Bestehensprüfung bestanden, können weitere Prüfungen abgesagt und die MBP-Haken entfernt werden. In der letzten Spalte *(Ges. Erg.)* sehen Sie die jeweils erreichten Wertungspunkte.
 
-Zuerst sind händisch die *Reihenfolge (RF)* zu definieren. Hier werden die Prüfungen zuerst angesetzt, bei denen die Chance am besten erscheint, die notwendigen Punkte zu erreichen beziehungsweise Defizite aufzuwerten.
+Soll eine *freiwillige mündliche Prüfung* abgelegt werden, setzen Sie den Haken ebenfalls von Hand und geben bei Bedarf eine Reihenfolge ein.
 
-Hierbei kommt es immer auf den Einzelfall an.
-
-::: tip Vorsicht für Verschlechterungen
-Bedenken Sie aber bitte, dass Prüfungsergebnisse, die schlechter als die Ausgangsnote ausfallen, auch zu einer Verringerung der Abitur-Punktsumme führen können.
-
-Beraten Sie taktisch sinnvoll.
+::: warning Vorsicht vor Verschlechterungen
+Prüfungsergebnisse, die schlechter als die Ausgangsnote ausfallen, können die Abitur-Punktsumme auch verringern. Beraten Sie – gerade bei freiwilligen Prüfungen – taktisch sinnvoll.
 :::
-
-Wurde das Abitur schon nach der 1. oder 2. Bestehensprüfung bestanden, können weitere Prüfungen abgesagt und die MBP-Haken entfernt werden.
-
-Sie sehen in der letzten Spalte *(Ges Erg.)* die jeweils erreichten Wertungspunkte.
-
-Soll eine oder weitere *Freiwillige Mündliche Prüfung* angetreten werden, sind hier die Haken von Hand zu setzen und auch hier werden bei Bedarf Reihenfolgen eingegeben.
-
-Beachten Sie gerade bei den freiwilligen Prüfungen den Hinweis oben zu möglichen Verschlechterungen des Abiturergebnisses.
 
 ## Nichtzulassung, Nichtbestehen und Rücktritt
 
-Die Abiturlaufbahn kann im Prüfungsprozess an zwei Stellen beendet sein: 
-* die Zulassung kann nicht erreicht werden
-* die Abiturprüfung kann nicht mehr bestanden werden
+Die Abiturlaufbahn kann im Prüfungsprozess an zwei Stellen enden:
 
-Beim zweiten Punkt kann es vorkommen, dass zwar eine rechnerische Möglichkeit besteht, das Abitur doch noch über eine mündliche Prüfung zu bestehen, aufgrund der unrealistischen Perspektive entscheidet sich ein Prüfling nach einer Beratung jedoch, freiwillig von der Abiturprüfung zurückzutreten.
+* Die Zulassung wird nicht erreicht.
+* Die Abiturprüfung kann nicht mehr bestanden werden.
+
+Im zweiten Fall kann es vorkommen, dass rechnerisch noch eine Chance über eine mündliche Prüfung besteht, sich ein Prüfling nach einer Beratung wegen der unrealistischen Aussicht aber entscheidet, freiwillig von der Abiturprüfung zurückzutreten.
 
 ![Rücktritt von der Abiturprüfung](./graphics/s3_abitur_rücktritt.png "Bei einem freiwilligen Rücktritt vom Abitur nutzen Sie die entsprechende Schaltfläche.")
 
-* Bei einer Nichtzulassung steht unter *"Zulassung"* am Ende des Blocks I ein **Nein**.
-* Wird die Prüfung angetreten und schlussendlich nicht bestanden, steht am Ende von Block I unter Zulassung ein Ja und am Ende von Block II unter *"Abitur bestanden"* ein **Nein**.
-* Tritt ein Prüfung von der Abiturprüfung zurück, klicken Sie auf die Schaltfläche `Freiw. Rücktritt` in der Abiturzusammenfassung im Fuß des Reiters Abitur. Damit bleibt *"Abitur bestanden"* auf **Nein** und unter **Zulassung** ändert sich der Inhalt auf **Rücktritt**.
+* Bei einer **Nichtzulassung** steht am Ende von Block I unter *"Zulassung"* ein **Nein**.
+* Wird die Prüfung angetreten, aber **nicht bestanden**, steht unter Zulassung ein **Ja** und am Ende von Block II unter *"Abitur bestanden"* ein **Nein**.
+* Tritt ein Prüfling **zurück**, klicken Sie im Fuß des Reiters Abitur auf `Freiw. Rücktritt`. *"Abitur bestanden"* bleibt auf **Nein**, und unter **Zulassung** steht nun **Rücktritt**.
 
-Nun ist zu entscheiden, ob der Prüfling die Q2 wiederholen kann und möchte oder ob die Schullaufbahn an Ihrer Schule mit einem Abgang beendet ist.
+Nun ist zu entscheiden, ob der Prüfling die Q2 wiederholen kann und möchte oder ob die Schullaufbahn an Ihrer Schule mit einem Abgang endet. Für alle Fälle – keine Zulassung, Abitur nicht bestanden, Abgang, Abitur bestanden usw. – sind die passenden **Anlagen** aus dem Zeugnispaket zu konfigurieren und zu drucken.
 
-Für alle möglichen Fälle - keine Zulassung, Abitur nicht bestanden, Abgang, Abitur bestanden und so weiter - sind die passenden **Anlagen** aus dem Zeugnispaket über die *Zeugniseinstellungen.ini* zu konfigurieren und zu drucken.
-
-Tragen Sie bei Abgängern unter **Schüler ➔ Schulbesuch** bei **Entlassung von eigener Schule** den bislang höchsten erreichten Abschluss im Feld **Art des Abschlusses** ein. Typischerweise wird dies ein *FHR* oder der *MSA-Q* sein. Beachten Sie hier die tatsächlich bislang erreichten Abschlüsse nach den durchlaufenen Prüfungsordnungen. 
+Tragen Sie bei Abgängern unter **Schüler ➔ Schulbesuch** bei **Entlassung von eigener Schule** im Feld **Art des Abschlusses** den höchsten bislang erreichten Abschluss ein, typischerweise die *FHR* oder den *MSA-Q*. Beachten Sie dabei die nach den durchlaufenen Prüfungsordnungen tatsächlich erreichten Abschlüsse.
 
 ## Gruppenprozesse
 
-Haben Sie Schüler und Schülerinnen exklusiv aus der Q2 als Schülermenge ausgewählt, steht Ihnen ein neuer Bereich **Abitur** in den Gruppenprozessen zur Verfügung.
+Ist ausschließlich die Q2 als Schülermenge ausgewählt, steht in den Gruppenprozessen der Bereich **Abitur** zur Verfügung. Damit lassen sich die oben beschriebenen Schritte für den ganzen Jahrgang ausführen:
 
 ![Gruppenprozesse zum Abitur](./graphics/s3_abitur_gruppenprozesse.png "Die Gruppenprozesse führen durch das Abitur.")
 
-Die Schritte des Abiturprozesses, der in diesem Kapitel oben individuell behandelt wurde, lassen sich an vielen Stellen für den ganzen Jahrgang durchführen.
-
-* Schreiben Sie im Anschluss an den Noteneintrag durch die Lehrkräfte die *Leistungsdaten* in den Reiter Abitur.
-* Prüfen Sie, dass alle *Projektkursthemen* individuell erfasst sind und holen Sie diese dann in den Reiter Abitur.
-* Die Kurse sollten automatisch algorithmisch markiert sein, um sicher zu gehen, dass dies über den ganzen Jahrgang der Fall ist, können Sie den Gruppenprozess hier anstoßen.
-* Nach der individuellen Kontrolle der Markierungen lassen Sie die *Zulassung berechnen*. Denken Sie hier daran, dass das Berechnen der Zulassung schon erzeugte Eintragungen im Reiter Abitur löscht! Sprechen Sie sich im Team ab, damit es nicht zu Missverständnissen kommt!
-* Es schließen sich die drei Gruppenprozesse an, mit denen Sie nach und nach die *Prüfungsergebnisse eingeben* können.
+1. Übernehmen Sie nach dem Noteneintrag die *Leistungsdaten* in den Reiter Abitur.
+2. Prüfen Sie, ob alle *Projektkursthemen* individuell erfasst sind, und übernehmen Sie sie in den Reiter Abitur.
+3. Die Kurse sollten automatisch markiert sein. Um sicherzugehen, starten Sie die Markierung für den ganzen Jahrgang.
+4. Kontrollieren Sie die Markierungen individuell und lassen Sie dann die *Zulassung berechnen*. Denken Sie an die Warnung oben: Das löscht vorhandene Prüfungsergebnisse.
+5. Mit drei weiteren Gruppenprozessen *geben Sie die Prüfungsergebnisse ein*, nach und nach, sobald sie vorliegen.
 
 ![Prüfungsergebnisse per GP eintragen](./graphics/s3_abitur_gp_prüfungsergebnisse.png "Tragen Sie die Prüfungsergebnisse ein.")
 
-Beim Eintrag der Prüfungsergebnisse sind die Haken zum Anzeigen der LKs und Abiturfächer wichtig. So kann man wählen, welche Prüfungsergebnisse gerade vorliegen und nur diese für den Eintrag anzeigen.
+Beim Eintragen der Prüfungsergebnisse helfen die Haken zum Anzeigen der LK und Abiturfächer: So zeigen Sie nur die Prüfungen an, deren Ergebnisse gerade vorliegen. Liegen später Ergebnisse eines anderen Kurses vor, setzen Sie die passenden Haken und filtern auf diesen Kurs. Felder ohne Eingabe bleiben unverändert; eine neue Note überschreibt die bisherige. Gespeichert wird mit `In Datenbank übernehmen`.
 
-Liegen später weitere Ergebnisse von einem anderen Kurs vor, wählen Sie passenden Haken und filtern Sie auf den betreffenden Kurs, um dann diese Daten einzugeben.
+6. Legen Sie nach den obligatorischen Abiturprüfungen die *mündlichen Bestehensprüfungen* fest.
 
-Gegen Sie nichts ein, wird keine Note gelöscht. Geben Sie eine neue Note ein, wird die bisherige überschrieben.
+![Mündliche Bestehensprüfungen per Gruppenprozess festlegen](./graphics/s3_abitur_gp_mdl_prüfungen.png "Berechnen Sie das Ansetzen von Bestehensprüfungen.")
 
-Die Eintragungen werden mit einem Klick auf `In Datenbank übernehmen` gespeichert.
+Hier ist nichts einzustellen; am Ende wird für jede Schülerin und jeden Schüler eine Zusammenfassung angezeigt. Kontrollieren Sie die Bestehensprüfungen individuell und legen Sie im Reiter Abitur die Reihenfolge fest. *Freiwillige mündliche Prüfungen* legen Sie immer individuell im Reiter Abitur an.
 
-* Legen Sie im Anschluss an die obligatorischen Abiturprüfungen die *mündlichen Bestehensprüfungen* fest.
-
-![Mündliche Bestehensbrüfungen per Abiturprozess festlegen](./graphics/s3_abitur_gp_mdl_prüfungen.png "Berechnen Sie die das Ansetzen von Bestehensprüfungen.")
-
-In diesem Prozess ist keine Einstellung vorzunehmen, am Ende wird einer Zusammenfassung für jeden Schüler oder Schülerin angezeigt. Kontrollieren Sie nun die Bestehensprüfungen individuell und legen Sie im Reiter Abitur eine Prüfungsreihenfolge fest.
-
-*Freiwillige Mündliche Prüfungen* legen Sie immer individuell im Reiter Abitur an.
-
-* Berechnen Sie zum Ende des Abiturprozess das Gesamtergebnis für alle.
-* Zusatzdaten wie ein erreichtes Latinum oder ähnlich können Sie zu einem beliebigen Zeitpunkt nach dem Ende der Noteneintragung setzen.
-* Setzen Sie auch für alle Abiturienten das Statistikdatum des Abiturs. Dieser Schritt ist leicht zu vergessen und kann auch zu einem frühen Zeitpunkt erfolgen.  
+7. Berechnen Sie zum Ende des Abiturprozesses das Gesamtergebnis für alle.
+8. Zusatzdaten wie ein erreichtes Latinum können Sie zu einem beliebigen Zeitpunkt nach dem Ende der Noteneintragung setzen.
+9. Setzen Sie für alle Abiturientinnen und Abiturienten das Statistikdatum des Abiturs. Dieser Schritt wird leicht vergessen und kann auch schon früh erfolgen.
 
 ## Zeugnisdruck Abitur
 
-Konfigurieren Sie die Zeugniseinstellungen.ini für alle Anlagen. Es ist in vielen Fällen empfehlenswert, die Daten so zu wählen, dass möglichst viel aus der Datenbank geholt wird (Abschlussdatum, Zeugnisdatum und so weiter).
+Drucken Sie die Zeugnisse wie in Kapitel IX beschrieben. Konfigurieren Sie vorher die Zeugniseinstellungen.ini für alle Anlagen. Meist ist es sinnvoll, möglichst viele Angaben (Abschlussdatum, Zeugnisdatum usw.) aus der Datenbank holen zu lassen.
 
-Drucken Sie die Zeugnisse so, wie es im Kapitel Zeugnisdruck beschrieben wurde.
+1. Drucken Sie zuerst die Zeugnisse der Abiturientinnen und Abiturienten. Mit dem Gruppenprozess *Zeugnisse drucken und Schüler ausschulen* werden Entlassdatum und Status **Abschluss** automatisch gesetzt. Drucken Sie ohne diesen Gruppenprozess, setzen Sie vorher per Gruppenprozess das Entlassdatum und nach dem Druck den **Status** auf **Abschluss**.
+2. Gehen Sie mit den Abgängern genauso vor. Wählen Sie je nach Zeitpunkt (Nichtzulassung oder Nichtbestehen der Abiturprüfung) die richtige Anlage und setzen Sie den Status anschließend auf **Abgang**.
 
-Drucken Sie zuerst die Personen mit "Abitur", diese haben den Abschluss. Sofern Sie nicht über den Gruppenprozess *Zeugnisse drucken und Schüler ausschulen* drucken, müssen Sie erst über einen Gruppenprozess das Entlassdatum setzen und nach dem Zeugnisdruck den **Status** der Schüler und Schülerinnen auf **Abschluss**. Der Gruppenprozess erzeugt diese Eintragungen automatisch.
+Archivieren Sie die Zweitschriften der Abschluss- und Abgangszeugnisse, wie in Kapitel IX unter „Archivierung“ beschrieben.
 
-Gehen Sie analog mit den Abgängern vor, wählen Sie hier je nach Abgangszeitpunkt (Zulassung oder Nichtbestehen der Abiturprüfung) die korrekte Anlage. Den Status setzen Sie im Anschluss auf **Abgang**.
+### Digitale Kopien nach dem Ausschulen
 
+Wollen Sie anschließend digitale Kopien in die Dokumentenablage oder ein in SchILD-NRW 3 eingerichtetes Zeugnisarchiv legen, wiederholen Sie den Druck über die Reportverwaltung. Dazu wählen Sie die ausgeschulten Personen über **Auswahl ➔ Schülerfilter** erneut aus: Stellen Sie in den **Individualdaten I** den aktuellen Lernabschnitt ein und wählen Sie den Jahrgang Q2. So erhalten Sie Abiturientinnen, Abiturienten und Abgänger wieder im Schülercontainer. Müssen Sie nach der Abschlussart unterscheiden, filtern Sie zusätzlich über den Reiter **Lernabschnitt/Leistungsdaten**.
 
-::: Zweitschriften archivieren
-Denken Sie daran, die Zweitschriften von Abschluss- und Abgangszeugnissen zu archivieren. Papierkopien empfehlen sich, da diese auch in Jahrzehnten noch ohne unerwartete Probleme gelesen und kopiert werden können.
-:::
-
-Wollen Sie noch digitale Kopien als PDF-Datei in die Dokumentenablage oder ein über die Einstellungen von SchILD-NRW 3 gesetztes Zeugnisarchiv erzeugen, müssen Sie den Zeugnisdruck über die Reportverwaltung noch einmal wiederholen. Hierzu müssen Sie über **Auswahl** und dann im **Schülerfilter** erst in den **Individualdaten I** den aktuellen Lernabschnitt einstellen und den Jahrgang Q2 wählen. So bekommen Sie Ihre wieder in den Schülercontainer Abschluss-Abiturienten und die Abgänger.
-
-Müssen Sie in einem Fall noch nach der Abschlussart differenzieren, können Sie das zusätzlich über Reiter **Lernabschnitt/Leistungsdaten** definieren. 
-
-Im Anschluss können Sie über die Reportverwaltung die Anlagen noch einmal "drucken".
+Starten Sie dann den Druck der Anlagen erneut.
 
 ![Wählen Sie die Art des Drucks](./graphics/s3_abitur_digitalesdrucken.png "Wählen Sie die Art des Drucks.")
 
-Je nach Filterung und wie Sie die Schüler oder Schülerinnen ausgewählt haben, können Sie wie immer nur die *ausgewählte Person*, eine *angehakte Gruppe* oder *die ganze Gruppe* verarbeiten lassen.
-
-Sofern Sie nur in die Dokumentenablage drucken möchten, wählen Sie *nur Archivierung (in Dokumentenverwaltung)*. Soll in das Zeugnisarchiv gedruckt werden, wählen Sie *Archivierung in Zeugnisarchiv*.
-
-::: tip Automatische Löschung des Dokumentenverzeichnisses
-Beachten Sie hier, dass die automatische Datenlöschung von SchILD-NRW 3 die Dokumentenverwaltung eines Schülers nach einer Frist von 10 Jahren löscht (Stand 2026).
-:::
+Wählen Sie wie gewohnt die *ausgewählte Person*, die *angehakte Gruppe* oder *die ganze Gruppe* und als Ziel *nur Archivierung (in Dokumentenverwaltung)* oder *Archivierung in Zeugnisarchiv*. Beachten Sie die Löschfrist der Dokumentenverwaltung (Kapitel IX).

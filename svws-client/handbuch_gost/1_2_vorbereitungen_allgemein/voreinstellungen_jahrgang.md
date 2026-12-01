@@ -1,89 +1,73 @@
 # Konfigurieren von Abiturjahrgängen
 
-Um Schüler und Schülerinnen in ihre Laufbahnen wählen zu lassen, müssen die Rahmenbedingungen ihres Abiturjahrgangs konfiguriert werden.
+Damit Schülerinnen und Schüler ihre Laufbahnen wählen können, müssen die Rahmenbedingungen ihres Abiturjahrgangs konfiguriert werden. Die Reihenfolge ist dabei wichtig:
 
-In diesem Kapitel finden die hierzu notwendigen Informationen als Übersicht: zuerst sind die **Fächer** für ihren Jahrgang zu konfigurieren, dann kann für die **Beratung** der Beratungsbogen vorausgefüllt werden.
+1. In der **Allgemeinen Vorlage** stellen Sie die **Fächer** ein, die grundsätzlich angeboten werden.
+2. Ebenfalls in der **Allgemeinen Vorlage** füllen Sie den Beratungsbogen im **Tab Beratung** vor.
+3. Erst dann erzeugen Sie den konkreten **Abiturjahrgang** und passen ihn an.
 
-Über das Inhaltsverzeichnis werden daran anschließend die Artikel der **App Oberstufe** eingebunden, in der die **Fächer** und die **Beratung** dargestellt werden. Wurden diese Punkte bearbeitet, ist ein Abiturjahrgang bereit, dass Kurse gewählt werden.
+Die Allgemeine Vorlage für die Beratung wird nämlich nur in Abiturjahrgänge übernommen, die *nach* dem Ausfüllen der Vorlage erzeugt werden. Ebenso werden spätere Änderungen an der Allgemeinen Vorlage nicht automatisch in schon erstellte Jahrgänge übernommen.
 
-## Allgemeine Vorlagen
+Weiterführende Einstellungen beschreiben die Artikel zur **App Oberstufe** (Tabs Fächer und Beratung) in der Dokumentation zum SVWS-Client.
 
-Klicken Sie erst auf die **App Oberstufe**, es öffnet sich direkt der **Tab Fächer**.
+## Allgemeine Vorlage: Fächer
+
+Öffnen Sie die **App Oberstufe**. Es öffnet sich direkt der **Tab Fächer**.
 
 ![App Obererstufe mit Jahrgangsauswahl](./graphics/client_appoberstufe.png "Die App Oberstufe mit der Jahrgangsauswahl links.")
 
-Sie sehen in der Auswahlliste links die **Allgemeine Vorlage**, die übernommen wird, wenn Sie mit dem `Plus +` einen neuen Abiturjahrgang generieren. Darunter sind die schon erzeugten **Abiturjahrgänge**.
+In der Auswahlliste links sehen Sie die **Allgemeine Vorlage**, die übernommen wird, wenn Sie mit dem `Plus +` einen neuen Abiturjahrgang erzeugen. Darunter stehen die schon erzeugten **Abiturjahrgänge**.
 
-Beachten Sie hier, dass Sie direkt oben links den *aktuellen Lernabschnitt* wählen können und somit verändert sich die jeweilige Einordnung eines existierenden Abiturjahrgangs als Stufe *10, EF, Q1 oder Q2*. Interessant ist diese Möglichkeit zum Beispiel, um für den *zukünftigen Lernabschnitt* die korrekten Stufenbezeichnungen zugeordnet zu bekommen.
+Oben links können Sie den *aktuellen Lernabschnitt* wählen. Dadurch ändert sich die Einordnung der vorhandenen Abiturjahrgänge als Stufe *10, EF, Q1 oder Q2*. Das ist zum Beispiel nützlich, um für den *zukünftigen Lernabschnitt* die richtigen Stufenbezeichnungen zu sehen.
 
-Die Ansicht zeigt direkt die **Fächer**. Zuerst soll hier die **Allgemeine Vorlage** erzeugt werden.
+Wählen Sie die **Allgemeine Vorlage** aus.
 
 ![Allgemeine Vorlage für die Fächer](./graphics/client_appoberstufe_faecher1.png "Die Allgemeine Vorlage für die Fächer.")
 
-Hier im Screenshot ist nun zu sehen, dass es für Deutsch und Englisch LKs geben soll, während die ab der 7 einsetzenden Sprachen nur bis zur EF gewählt werden können. Musik wird auch als LK angeboten, Kunst hingegen ist nur als GK anwählbar. Der instrumentalpraktische Grundkurs soll nach der allgemeinen Vorlage erst einmal gar nicht zur Wahl stehen.
-
-Ebenso ist zu sehen, dass Spanisch S0 neueinsetzend ist.
+Im Screenshot ist zu sehen, dass es für Deutsch und Englisch LKs geben soll, während die ab Jahrgang 7 einsetzenden Sprachen nur bis zur EF gewählt werden können. Musik wird auch als LK angeboten, Kunst hingegen nur als GK. Der instrumentalpraktische Grundkurs steht nach der Allgemeinen Vorlage erst einmal gar nicht zur Wahl. Spanisch S0 ist als neu einsetzende Fremdsprache markiert.
 
 ![Projektkurse](./graphics/client_appoberstufe_faecher_projektkurse.png "Einstellungen für Projektkurse werden in der Allgemeinen Vorlage vorgenommen.")
 
-Im konkreten Abiturjahrgang sind nahezu alle Einstellungen noch anpassbar. Für Projektkurse gilt jedoch, dass die *Stundenzahl* und die *ein bis zwei Leitfächer* nur in der **Allgemeinen Vorlage** global für alle Jahrgänge definiert werden. Denken Sie auch daran, Projektkurse etwa in der Q2 zu blockieren, wenn diese dort nicht stattfinden.
+Im konkreten Abiturjahrgang sind fast alle Einstellungen noch anpassbar. Für Projektkurse gilt jedoch: Die *Stundenzahl* und die *ein bis zwei Leitfächer* werden nur in der **Allgemeinen Vorlage** global für alle Jahrgänge definiert. Denken Sie auch daran, Projektkurse in Halbjahren zu sperren, in denen sie nicht stattfinden.
 
-Im Bereich **Unzulässige Kombinationen** und **Geforderte Kombinationen** legen Sie diese fest.
+In den Bereichen **Unzulässige Kombinationen** und **Geforderte Kombinationen** können Fächer mit einer Kursart gegenüber anderen Fächern mit einer Kursart gefordert oder ausgeschlossen werden.
 
 ![Unzulässige/geforderte Kombinationen](./graphics/client_appoberstufe_faecher_kombinationen.png "Legen Sie geforderte und unzulässige Kurs-Kombinationen fest.")
 
-Es können Fächer mit einer Kursart gegenüber anderen Fächern mit einer Kursart gefordert und verboten werden.
-
-Hier im Beispiel schließen sich KR, ER und Philo gegenseitig aus. Hierbei ist zu beachten: schließt KR das Fach ER aus, gilt das auch andersherum. Sie müssen die andere Kombination also nicht noch extra anlegen.
-
-Ebenso können Sie Fächer- und Kurskombinationen fordern. Hier im Beispiel wird ein Physik-LK an einen Mathe-LK gekoppelt.
+Im Beispiel schließen sich KR, ER und Philosophie gegenseitig aus. Schließt KR das Fach ER aus, gilt das auch umgekehrt – Sie müssen die andere Richtung nicht extra anlegen. Als geforderte Kombination wird im Beispiel ein Physik-LK an einen Mathematik-LK gekoppelt.
 
 ![Welche ZK werden angeboten?](./graphics/client_appoberstufe_faecher_zks.png "Stellen Sie die angebotenen Zusatzkurse ein.")
 
-Aktivieren und deaktivieren Sie die angebotenen Zusatzkurse.
+Aktivieren oder deaktivieren Sie die angebotenen Zusatzkurse. Auch Zusatzkurse lassen sich als *geforderte* und/oder *unzulässige Kombinationen* einstellen.
 
-Zusatzkurse sind ebenfalls als *geforderte* und/oder *unzulässige Kombinationen* einstellbar.
+## Allgemeine Vorlage: Beratung
 
-## Vorlage für einen Jahrgang
-
-Nachdem die *Allgemeine Vorlage* erzeugt wurde, kann mit dem `Plus +` ein tatsächlicher Abiturjahrgang erzeugt werden.
-
-:::tip Halt!
-Bevor Sie das nun tun: Lesen Sie bitte erst noch den **Tab Beratung** weiter unten! Die Allgemeine Vorlage für die Beratung wird nicht in den Abiturjahrgang übernommen, wenn Sie erst später ausgefüllt wird. 
-:::
-
-Es werden alle Einstellungen aus einer existierenden *Allgemeinen Vorlage* übernommen und können nun für den jeweiligen Jahrgang angepasst werden.
-
-Typischerweise kann hier verändert werden, ob ein Fach nun als LK zusätzlich oder nicht mehr als LK wählbar ist. Ebenso wird hier eingestellt, welcher Projektkurs in diesem Jahrgang tatsächlich angeboten werden soll. Wählen Sie also alle anderen Projektkurse ab.
-
-Hier können Sie für diesen Jahrgang spezifische geforderte und unzulässige Kombinationen anpassen.
-
-:::tip Änderungen der Allgemeinen Vorlage
-Ändern Sie im Nachhinein die Allgemeine Vorlage, werden diese Änderungen nicht automatisch in schon erstelle Jahränge übernommen.
-:::
-
-## Tab Beratung
-
-Um den Beratungsprozess zu entlasten können Sie den Wahlbogen auch schon vorausfüllen lassen. Auch hier wird erst eine **allgemeine Vorlage** erstellt, die dann für jeden Abiturjahrgang gesondert angepasst werden kann.
+Um den Beratungsprozess zu entlasten, können Sie den Wahlbogen vorausfüllen. Auch hier wird zuerst die **Allgemeine Vorlage** erstellt, die anschließend für jeden Abiturjahrgang angepasst werden kann.
 
 ![Beratung allgemeine Vorlage](./graphics/client_beratung_allgemeinevorlage.png "Füllen Sie die Allgemeine Vorlage im Tab Beratung aus.")
 
-Zum Beispiel könnten Sie bei allen Schülerinnen und Schülern schon *"Sport" als "mündlichen" GK* voreintragen oder allen schon *"Englisch Schriftlich"* geben. Ebenso haben alle schon Mathe angewählt. Sofern bei diesen Voreinstellungen Änderungen gewünscht sind, können diese dann in den individuellen Wahlbögen vorgenommen werden.
+Zum Beispiel können Sie allen Schülerinnen und Schülern schon *Sport als mündlichen GK* oder *Englisch schriftlich* eintragen; im Beispiel ist auch Mathematik schon gewählt. Abweichungen werden später in den individuellen Wahlbögen vorgenommen.
 
-Klicken Sie in in jeder Fach-Zeile in die Spalte für den Lernabschnitt, um ein M oder S einzustellen. In der Qualifikationsphase werden die Einstellungen bei einem Klick auf Q1.1 automatisch für die übrigen Halbjahre hochgeschrieben.
+Klicken Sie in jeder Fachzeile in die Spalte des Lernabschnitts, um ein M oder S einzustellen. In der Qualifikationsphase werden die Einstellungen bei einem Klick auf Q1.1 automatisch in die übrigen Halbjahre übernommen.
 
-Das Fenster zur Kurswahl wird im Detail in den Artikel zur Kurswahl noch beschrieben. Hier in Kürze: rechts werden Fehler dargestellt, unten Stundensummen. Da es sich um eine nicht vollständig ausgefüllte Vorlage handelt, werden hier naturgemäß noch viele Fehler stehenbleiben.
+Das Fenster entspricht dem Wahlbogen der Laufbahnplanung, die in Kapitel IV ausführlich beschrieben wird: Rechts werden Fehler angezeigt, unten die Stundensummen. Da die Vorlage nicht vollständig ausgefüllt ist, bleiben hier naturgemäß viele Fehler stehen.
+
+## Abiturjahrgang erzeugen und anpassen
+
+Sind Fächer und Beratung in der Allgemeinen Vorlage eingestellt, erzeugen Sie mit dem `Plus +` den Abiturjahrgang. Alle Einstellungen der Allgemeinen Vorlage werden übernommen und können nun für diesen Jahrgang angepasst werden:
+
+* Typischerweise wird verändert, ob ein Fach zusätzlich oder nicht mehr als LK wählbar ist.
+* Wählen Sie die Projektkurse ab, die in diesem Jahrgang nicht angeboten werden.
+* Passen Sie bei Bedarf die geforderten und unzulässigen Kombinationen für diesen Jahrgang an.
+
+In der Beratungsvorlage des Jahrgangs setzen Sie außerdem die **Beratungslehrkräfte** für diesen Jahrgang ein.
 
 ![Beratungslehrkräfte eines Jahrgangs setzen](./graphics/client_beratung_jahrgang_bl.png "Definieren Sie auch die Beratungslehrer.")
 
-In einer Beratungsvorlage für einen konkreten Jahrgang können Sie die **Beratungslehrkräfte** für diesen speziellen Jahrgang einsetzen.
-
-Legen Sie bei Wunsch noch einen **Mailtext** fest, falls Beratungsbögen per Email versandt werden sollen.
+Legen Sie bei Wunsch noch einen **Mailtext** fest, falls Beratungsbögen per E-Mail versandt werden sollen.
 
 :::tip Nun kann gewählt werden
 Nachdem ein Abiturjahrgang eingestellt wurde, können die Schülerinnen und Schüler ihre Kurswahlen vornehmen.
 :::
 
-Nehmen Sie bei Wunsch die über diese Einführung hinausgehenden Artikel in der **App Oberstufe** zu den Einstellungen bezüglich der **Tabs Fächer und Beratung** Kenntnis.
-
-Das Handbuch selbst geht in **Kapitel III - Vorbereiten eines Jahrgangs** weiter, in dem noch einmal sichergestellt wird, dass die Schülermenge des betreffenden Oberstufenjahrgangs aktuell ist. 
+Das Handbuch geht in **Kapitel III – Vorbereiten eines Jahrgangs** weiter. Dort wird sichergestellt, dass die Schülermenge des Jahrgangs aktuell ist und die Sprachenfolgen stimmen.

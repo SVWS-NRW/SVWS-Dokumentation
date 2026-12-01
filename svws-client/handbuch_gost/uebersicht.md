@@ -1,86 +1,57 @@
 # Inhaltsübersicht
 
-Grundsätzlich werden alle Bereiche des SVWS-Clients oder von SchILD-NRW 3 in deren Dokumentationen beschrieben. Hier werden die Informationen bei Bedarf knapp doppelt aufgenommen, so dass die Oberstufenkoordination in diesem Handbuch nahtlos abgedeckt wird.
+Grundsätzlich werden alle Bereiche des SVWS-Clients und von SchILD-NRW 3 in deren Dokumentationen beschrieben. Dieses Handbuch greift die Informationen auf, die für die Oberstufenkoordination nötig sind, und führt sie in der Reihenfolge eines Schuljahres zusammen.
 
-Weitere Details sind den speziellen Artikeln zu entnehmen, die über das Inhaltsverzeichnis erreicht werden können.
-
-Manche Artikel, die zur Dokumentation des SVWS-Clients gehören, sind über das Inhaltsverzeichnis auch hier in diesem Handbuch eingebunden. Der Bereich der "Blockung" zum Beispiel ist so groß, dass eine verknappte Übersicht für das Handbuch nicht sinnvoll erscheint. Diese Artikel werden im Inhaltsverzeichnis mit einem Pfeil ➜ kenntlich gemacht. 
+Für einige umfangreiche Themen – etwa die Blockung oder die Klausurplanung – ist eine verknappte Darstellung nicht sinnvoll. Hier verweist das Handbuch auf die ausführlichen Artikel der Dokumentation zum SVWS-Client. In der Webversion sind diese Artikel im Inhaltsverzeichnis mit einem Pfeil ➜ gekennzeichnet.
 
 ## I. Grundlegende Vorbereitungen der Datenbank
 
-In diesem Kapitel wird erkläutert, wie Sie die grundlegenden Einstellungen und Anpassungen Ihrer Daten vornehmen, die nur einmal sauber vorgenommen werden müssen.
+Dieses Kapitel erläutert grundlegende Einstellungen, die nur einmal sauber vorgenommen werden müssen: Benutzerrechte, Jahrgänge, Klassen mit ihren Restabschnitten und die Fächer.
 
-Ebenso kann hier eine Bearbeitung notwendig werden, wenn sich die rechtlichen oder pädagogischen Rahmenbedingungen ändern, wenn also neue Fächer vorgesehen sind oder sich deren Statistikbezeichnungen ändern oder an Ihrer Schule ein neues Fach angeboten wird.
-
-Hier stellen Sie auch die vorhandenen Jahrgänge und Klassen mit den Restabschnitten ein.
-
-Hat man eine bestehende und über Jahre gewachsene Datenbank übernommen, lohnt es sich oft, die Daten einmal vollständig zu prüfen und auf einen sauberen Stand zu bringen. 
-
+Eine Überarbeitung wird erst wieder nötig, wenn sich rechtliche oder pädagogische Rahmenbedingungen ändern, etwa wenn neue Fächer vorgesehen sind, sich Statistikbezeichnungen ändern oder Ihre Schule ein neues Fach anbietet. Haben Sie eine über Jahre gewachsene Datenbank übernommen, lohnt es sich oft, die Daten einmal vollständig zu prüfen und auf einen sauberen Stand zu bringen.
 
 ## II. Vorlagen im Allgemeinen und für bestimmte Jahrgänge
 
-In diesem Kapitel wird beschrieben, wie die Rahmenbedingungen an der Schule allgemein und für konkrete Abiturjahrgänge sind.
+Dieses Kapitel beschreibt, wie Sie die Rahmenbedingungen festlegen – zunächst allgemein für die Schule, dann für jeden konkreten Abiturjahrgang. Dazu gehört, welche Fächer als Grundkurs (GK) oder Leistungskurs (LK) wählbar sind, welche Fremdsprachen belegt werden können und welche Projektkurse es gibt.
 
-Das bedeutet, es werden die Projektkurse eingestellt oder es wird definiert, welche Fremdsprachen belegt werden können oder welche Fächer grundsätzlich als Grundkurs (GK) oder Leistungskurs (LK) zur Verfügung stehen können.
+Vielleicht gab es in einem Abiturjahrgang den Projektkurs "Tolles Bio-Projekt!" (PJBio), im nächsten wird dieser aber nicht angeboten, dafür eventuell ein "Großartiges Erziehungswissenschaft-Physik-Projekt" (PJEP). Auch Profile mit verpflichtend gemeinsam belegten Fächern oder mit Fächern, die sich gegenseitig ausschließen, werden hier eingestellt.
 
-Im Anschluss an diese allgemeine Einstellung wird für jeden Abiturjahrgang festgelegt, welche Rahmenbedingungen dort im Allgemeinen gelten: Vielleicht gab es in einem Abiturjahrgang den Projektkurs "Tolles Bio-Projekt!" (PJBio), aber im nächsten Abiturjahrgang wird dieser nicht angeboten, dafür aber eventuell ein "Großartiges Erziehungswissenschaft-Physik-Projekt" (PJEP).
+## III. Vorbereiten eines Jahrgangs
 
-Auch Profile von verpflichtend zusammen belegten Fächern oder von Fächern, die sich gegenseitig ausschließen werden hier besprochen.
+Dieses Kapitel behandelt die Aufnahme von Schülerinnen und Schülern, das Bereinigen des Jahrgangs und die Kontrolle der Sprachenfolgen – die Voraussetzung für korrekte Laufbahnprüfungen.
 
-## III. Vorbereiten eines Jahrgangs und Laufbahnwahlen
+## IV. Individuelle Laufbahnplanung
 
-Dieses Kapitel ist umfangreich und es behandelt die Aufnahmen von Schülerinnen, die Kontrolle der Sprachenfolgen, die konkreten Laufbahnwahlen und den Beratungsprozess.
-
-## IV. Individuelle Laufbahnplanung 
-
-In diesem Kapitel ist dargelegt, wie Sie mit der Laufbahnwahl im SVWS-Client oder mit WebLuPO alle Schüler und Schülerinnen individuell so verplant haben, dass diese mindestens eine gültige Laufbahn bis zu ihrem Abitur haben. 
+Dieses Kapitel zeigt, wie Sie mit der Laufbahnplanung im SVWS-Client oder mit WebLuPO alle Schülerinnen und Schüler so beraten und verplanen, dass jede und jeder mindestens eine gültige Laufbahn bis zum Abitur hat.
 
 ## V. Blocken
 
-Nachdem die individuellen Laufbahnen gewählt wurden müssen diese nun so geplant werden, dass ein Unterricht an der Schule für alle möglich ist.
+Nach den individuellen Wahlen wird geplant, welche Kurse konkret angeboten werden und welche davon parallel liegen. Bieten Sie drei Chemie-GKs an? Muss einer davon parallel zu "Spanisch (neu einsetzend)" liegen, damit alle Wahlen möglich sind? Auch Plätze für externe Schülerinnen und Schüler aus Kooperationsschulen lassen sich hier einstellen.
 
-Das heißt, es muss geplant werden, welche Kurse konkret angeboten werden und welche von idesen Kursen parallel liegen. Bieten Sie drei Chemie-GKs an? Muss einer davon parallel zu "Spanisch (Neueinsetzend)" liegen, um alle Schülerwahlen auch ermöglichen können?
-
-Ebenso lassen sich in den Kursen Plätze für Externe Schülerinnen einstellen, um Kooperationen mit anderen Schulen abbilden zu können.
-
-An dieser Stelle ist eventuell eine Rückkopplung mit dem vorherigen Kapitel notwendig, beziehungsweise muss im vorherigen Kapitel schon an die Blockung gedacht werden und Schüler müssen so beraten werden, dass sich eine Blockung erstellen lässt, in der alle Laufbahnwahlen wie beraten abgebildet sind.
-
-Hier werden auch Umwahlen abgedeckt sowie das Festlegen von mündlichen und schriftlichen Grundkursen (GKM und GKS) wie den Leistungskursen und den Abiturfächern.
+Unter Umständen ist eine Rückkopplung mit Kapitel IV nötig: Schülerinnen und Schüler sollten schon bei der Wahl so beraten werden, dass sich eine Blockung mit allen Wahlen erstellen lässt. Auch Umwahlen sowie das Festlegen von mündlichen und schriftlichen Grundkursen (GKM und GKS), Leistungskursen und Abiturfächern gehören in diese Phase.
 
 ## VI. Listendruck und der Reportexplorer
 
-Die Kurse sind geplant und sind allen Schülerinnen und Schülern zugeordnet worden.
-
-Nun müssen Kurslisten gedruckt werden. In diesem Kapitel wird auch erstmals das Reporting beschrieben, mit dem später Leistungsübersichten, weitere Formulare etwa zum Zentralen Abiturausschuss (ZAA) oder die Zeugnisse und weiteres erzeugt werden.
+Sind die Kurse geplant und zugeordnet, werden Kurslisten gedruckt. In diesem Kapitel wird auch das Reporting von SchILD-NRW 3 eingeführt, mit dem später Leistungsübersichten, Formulare für den Zentralen Abiturausschuss (ZAA) und die Zeugnisse erzeugt werden.
 
 ## VII. Klausurplanung
 
-Nachdem Kurse belegt werden müssen auch schriftliche Leistungen erbracht werden. Im SVWS-Client ist eine praktische Funktion zur Planung von Klausuren basierend auf den belegten Kursen enhalten, um möglichst effizient alle Klausuren zu verplanen.
-
-Während der Klausurplanung werden die Schreibenden auf Räume mit gegebenen Raumgrößen verteilt.
+Der SVWS-Client enthält eine Klausurplanung, die auf den belegten Kursen aufbaut und Klausuren möglichst effizient auf Termine und Räume verteilt.
 
 ## VIII. Der SVWS-WebNotenManager und Leistungsdaten
 
-Noten lassen sich über den SVWS-Client direkt in die Leistungsdaten übernehmen oder über das Internet mit dem SVWS-WebNotenManager einholen.
-
-Dieses Kapitel erläutert diese Möglichkeiten und erläutert ebenfalls den Druck von Konferenzlisten und Leistungsübersichten.
+Noten lassen sich direkt im SVWS-Client, in SchILD-NRW 3 oder über das Internet mit dem SVWS-WebNotenManager erfassen. Dieses Kapitel erläutert diese Wege, die Vorbereitung der Zeugnisse (Bemerkungen, Projektkurse, Fachhochschulreife) und den Druck von Konferenzlisten und Leistungsübersichten.
 
 ## IX. Zeugnisdruck und Versetzung
 
-Nachdem alle Noten eingeholt sind, muss gesichtet werden, ob eine Versetzung in die EF erreicht wurde, ob gegebenenfalls über ein Fortführen der Q-Phase nachzudenken ist, ob der schulische Teil der Fachhochschulreife (FHR) erreicht wurde oder ob die Abiturzulassung erreicht wurde.
+Nachdem alle Noten vorliegen, wird geprüft, ob die Versetzung in die Q1 erreicht wurde, ob über ein Fortführen der Q-Phase nachzudenken ist und ob der schulische Teil der Fachhochschulreife (FHR) erreicht wurde.
 
-Es gibt unterschiedliche Zeugnisse wie am Ende der EF, Abgangszeugnisse oder Abschlusszeugnisse und die Leistungsübersichten der Q-Phase.
-
-Dieses Kapitel deckt diese Punkte ab und bespricht das Drucken der jeweiligen Formulare. Ebenso wird die Installation der aktuellen Zeugnisanlagen behandelt.
-
-Zum Abschluss werden die Schülerinnen und Schüler für die Versetzung, den Abschluss, zur Wiederholung oder den Abgang markiert.
+Dieses Kapitel behandelt die verschiedenen Zeugnisse – EF-Zeugnis, Leistungsübersichten der Q-Phase, Abgangs- und Abschlusszeugnisse –, die Installation der aktuellen Zeugnisanlagen, die Behandlung von Wiederholern und Abgängern sowie die Archivierung.
 
 ## X. Abitur
 
-Das Abitur besteht über das vorherige Kapitel hinaus aus der Abiturzulassung und den Abiturprüfungen, an die sich gegebenenfalls noch freiwillige Nachprüfungen und Bestehensprüfungen anschließen.
-
-Während des Prozesses finden weiterhin die Sitzungen des Zentralen Abiturausschusses statt, für die ebenfalls einige Drucke auszuführen sind.
+Das Abitur umfasst die Abiturzulassung und die Abiturprüfungen, an die sich gegebenenfalls Bestehensprüfungen und freiwillige mündliche Prüfungen anschließen. Für die Sitzungen des Zentralen Abiturausschusses sind ebenfalls einige Drucke vorzubereiten.
 
 ## XI. Nachbereitung
 
-Zum Ende des Schuljahres und nach dem Schuljahr ist vor dem Schuljahr. Es müssen Wiederholer in ihren neuen Jahrgang eingepflegt werden, Abschlüsse wurden erreicht, eventuell sind Neuzugänge zu verplanen.
+Nach dem Schuljahr ist vor dem Schuljahr: Abgänger und Abiturienten werden abschließend verbucht, Wiederholer in ihren neuen Jahrgang eingepflegt und die Abiturdaten exportiert.

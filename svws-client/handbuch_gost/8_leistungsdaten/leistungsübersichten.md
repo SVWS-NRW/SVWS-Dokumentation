@@ -1,64 +1,45 @@
 # Erzeugen von Leistungsübersichten und Konferenzvorlagen
 
-## Listen und pdf-Dateien
+## Listen und PDF-Dateien
 
-Ausgangspunkt für Leistungsübersichten und Konferenzvorlagen ist die **Reportverwaltung in SchILD-NRW 3**.
-
-Bei der Installation von SchILD-NRW 3 wird die *Basisreportsammlung* direkt mit installiert.
-
-Wählen Sie in SchILD-NRW 3 erst die Schülergruppe aus, für die Sie eine Leistungsübersicht erzeugen möchten.
+Leistungsübersichten und Konferenzvorlagen erzeugen Sie in der **Reportverwaltung von SchILD-NRW 3**, wie in Kapitel VI beschrieben. Die *Basisreportsammlung* wird bei der Installation von SchILD-NRW 3 direkt mitinstalliert.
 
 ::: tip Kontrollieren Sie, ob alle Daten vorliegen und berechnet wurden
-Vor der Konferenz sollte noch einmal geprüft werden, ob alle Daten wie Konferenzdatum und Zeugnisdatum für alle Schülerinnen eingetragen wurden. Ebenso müssen Noten oder Fehlstunden vollständig eingetragen sein. Automatische Berechnungen, etwa das Aussummieren fachbezogen eingetragener Fehlstunden muss angestoßen worden sein oder die Prüfungen auf das Erreichen des FHR sind zuvor auszuführen.
+Prüfen Sie vor der Konferenz, ob für alle Schülerinnen und Schüler Konferenz- und Zeugnisdatum gesetzt und Noten und Fehlstunden vollständig eingetragen sind. Automatische Berechnungen müssen angestoßen sein – etwa das Summieren fachbezogen erfasster Fehlstunden oder die Prüfung der FHR.
 :::
 
-Öffnen Sie dann die Reportverwaltung:
+Wählen Sie die Schülergruppe aus, öffnen Sie die Reportverwaltung und wählen Sie das Verzeichnis Ihrer *Basisreportsammlung*.
 
 ![Reportverwaltung SchILD-NRW 3](./graphics/schild3_reports_übersicht.png "Öffnen Sie die Leistungsübersichten in der Reportverwaltung.")
 
-Wählen Sie das Verzeichnis Ihrer *Basisreportsammlung* an.
-
 ::: tip Aktualisierte Basisreportsammlung
-Die Basisreportsammlung wird weiterhin aktualisiert. Es kann sich lohnen, über die Seite des MSB für Schulverwaltungssoftware eine aktuelle Version herunterzuladen. Bei einem späteren Update von SchILD-NRW 3 wird eine existierende Basisreportsammlung nicht automatisch überschrieben.
-
-Nutzen Sie die Anleitung in der SchILD-NRW-3-Dokumentation zur Installation der Basisreportsammlung.
+Die Basisreportsammlung wird weiterhin aktualisiert. Es kann sich lohnen, über die Seite des MSB für Schulverwaltungssoftware eine aktuelle Version herunterzuladen. Ein späteres Update von SchILD-NRW 3 überschreibt eine vorhandene Basisreportsammlung nicht automatisch. Die Installation beschreibt die Dokumentation zu SchILD-NRW 3.
 :::
 
-Hier im Beispiel wurde die *Q1* ausgewählt. Im Screenshots sind drei Leistungsübersichten für die Q-Phase zu sehen:
-* die erste ist für die Beamerprojektion optimiert.
-* die zweite ist für einen Listendruck oder die Verteilung als pdf vorgesehen.
-* in der dritten Leistungsübersicht sind ebenfalls *Teilleistungen* enthalten.
+Im Beispiel wurde die *Q1* ausgewählt. Im Screenshot sind drei Leistungsübersichten für die Q-Phase zu sehen:
 
-Doppelklicken Sie auf den gewünschten Report. Stellen Sie sicher, dass im Auswahlmenü `die ganze Gruppe` oder die ausgewählten Schüler angewählt sind, wenn die Liste für mehr als die eine aktiv angewählte Person erzeugt werden soll.
+* die erste ist für die Beamerprojektion optimiert,
+* die zweite ist für den Listendruck oder die Verteilung als PDF gedacht,
+* die dritte enthält zusätzlich die *Teilleistungen*.
+
+Doppelklicken Sie auf den gewünschten Report und wählen Sie im Druckdialog *Vorschau* oder *sofort zum Drucker senden* sowie `die ganze Gruppe` bzw. die angehakten Personen.
 
 ![Druckdialog SchILD](./graphics/schild3_reports_druckdialog.png "Drucken Sie im Druckdialog Ihre ganze Gruppe.")
 
-Entscheiden Sie, ob Ihre Liste erst einmal als *Vorschau* erzeugt werden soll oder ob Sie diese *sofort zum Drucker senden* möchten. 
-
-::: tip PDF erzeugen
-In MS Windows steht ein Standarddrucker zur Verfügung, mit dem Sie einen Report als "PDF drucken" können, um ein digitales Dokument zu erzeugen.
-::: 
-
-Im folgenden Screenshot wurde der Report *Klassenliste - Leistungsübersicht Jg. Q1 bis Q2 Beamerprojektion @KL.rtm* erzeugt. Hierbei wird jeweils eine Person auf einer A4-Seite quer mit Farbe und großer Schrift dargestellt. 
+Im folgenden Screenshot wurde der Report *Klassenliste - Leistungsübersicht Jg. Q1 bis Q2 Beamerprojektion @KL.rtm* erzeugt. Er stellt jeweils eine Person auf einer A4-Seite im Querformat mit Farbe und großer Schrift dar.
 
 ![Vorschau: Beamervorlage aus den Standardreports](./graphics/schild3_reports_vorschau_konferenzübersicht.png "Die Vorschau der Q-Phasen-Beamervorlage aus den Standardreports.")
 
-Für Notenlisten oder um mehr als nur einer Person gleichzeitig auf einer Konferenz darzustellen, wählen Sie zum Beispiel den Report *Klassenliste - Leistungsübersicht Halbjahr Konferenzprotokoll ZN QN @KL.rtm*. 
+Für Notenlisten oder um mehrere Personen gleichzeitig zu zeigen, wählen Sie zum Beispiel den Report *Klassenliste - Leistungsübersicht Halbjahr Konferenzprotokoll ZN QN @KL.rtm*. Gezeigt wird hier die Version ohne Teilleistungen.
 
 ![Vorschau: Notenliste aus den Standardreports](./graphics/schild3_reports_vorschau_noteliste.png "Die Vorschau der Notenliste für die Q-Phase.")
 
-Hier wird die Version ohne Teilleistungen gezeigt.
-
-::: tip Emailversand aus der Reportverwaltung
-Bei den Standardreports bedeutet der Teil des Namens mit "@KL", dass diese Reports aus dem Reporting an die für den Jahrgang definierten "Klassenlehrkräfte", also die Jahrgangslehrkräfte, versandt werden können, sofern Ihr SchILD-NRW 3 für den Emailversand eingestellt ist.
+::: tip E-Mail-Versand aus der Reportverwaltung
+Das "@KL" im Namen der Standardreports bedeutet, dass diese Reports aus der Reportverwaltung an die für den Jahrgang eingetragenen "Klassenlehrkräfte", also die Jahrgangsleitungen, versandt werden können – sofern SchILD-NRW 3 für den E-Mail-Versand eingerichtet ist.
 :::
 
-Nutzen Sie in vergleichbarer Weise eigene Reports oder Reports, die Sie über andere Quellen erhalten haben. Es kann sich lohnen, im Forum nach weiteren Reports zu fragen und in der Regel tauschen Oberstufenkoordinationen auch Reports untereinander.
-
-Zum Beispiel könnten Sie einen Report verwenden, auf dem alle eine Klasse/einen Jahrgang unterrichteten Fachlehrkräfte aufgeführt sind, um eine Anwesenheitsliste auszulegen.
+Eigene Reports oder Reports aus anderen Quellen nutzen Sie auf dieselbe Weise. Ein Beispiel ist ein Report mit allen Fachlehrkräften, die einen Jahrgang unterrichten, als Anwesenheitsliste für die Konferenz.
 
 ## SVWS-Konferenzmodul
 
-Das SVWS-Konferenzmodul eignet sich bei der Verwendung der **Schülerlupe** für die Detailansicht auch für eine Konferenz der Sekundarstufe II, jedoch ist hier zu beachten dass die sek-II-spezifischen Daten wie die Summe der Kurse, Defizite und so weiter nicht angezeigt werden.
-
-An dieser Stelle sind die speziell entwickelten PDF-Übersichten daher eher zu empfehlen. 
+Das SVWS-Konferenzmodul eignet sich mit der **Schülerlupe** für die Detailansicht grundsätzlich auch für Konferenzen der Sekundarstufe II. Allerdings werden die Sek-II-spezifischen Daten wie Kurssummen und Defizite nicht angezeigt. Daher sind die speziell entwickelten PDF-Übersichten hier eher zu empfehlen.
