@@ -10,8 +10,6 @@ Ob sich jemand erstmals einarbeitet, sich im neuen SVWS-Client orientiert oder e
 Dieses Handbuch wurde mit dem Stand des Releases Juli/Oktober 2026 vom SVWS-Client (1.5.1) und SchILD-NRW 3 erstellt.
 
 Screenshots wurden mit einem Jahrgang der bisherigen APO GOSt erzeugt. Wo dies relevant wurde, sind die Screenshots und Ausführungen auf die APO GOSt (2027) erweitert worden.
-
-Erstellung Version 1.0 durch Felix Frodermann, Dezember 2026 (CC0)
 :::
 
 ## Verwendete Programme
