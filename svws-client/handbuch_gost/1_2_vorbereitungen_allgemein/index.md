@@ -24,9 +24,9 @@ In **SchILD-NRW 3** kennzeichnet ein \* die **statistikrelevanten Felder**. Unte
 
 ## Benutzer mit ausreichenden Rechten einrichten
 
-Sie benötigen einen Datenbankbenutzer mit ausreichenden Rechten. Mit diesem Benutzer melden Sie sich sowohl bei SchILD-NRW 3 als auch beim SVWS-Client an. Sprechen Sie hierzu bei Bedarf Ihre SVWS-Administration an (typischerweise ist das am Gymnasium oder an der Gesamtschule "die Person, die SchILD macht" oder ein Schulleitungsmitglied).
+Also Koordinator der Oberstufe benötigen einen Datenbankbenutzer mit ausreichenden Rechten. Mit diesem Benutzer melden Sie sich sowohl bei SchILD-NRW 3 als auch beim SVWS-Client an. Sprechen Sie hierzu bei Bedarf Ihre SVWS-Administration an (typischerweise ist das am Gymnasium oder an der Gesamtschule "die Person, die SchILD macht" oder ein Schulleitungsmitglied).
 
-Ihr Benutzer sollte Folgendes auf jeden Fall können:
+Ihr Benutzer sollte Folgendes können:
 
 + Alle Daten (Schule, Schüler, Lehrer, Kataloge, ...) ansehen.
 + Leistungsdaten von Schülern ändern (allgemein oder funktionsbezogen).
@@ -38,7 +38,9 @@ Ihr Benutzer sollte Folgendes auf jeden Fall können:
 + Das Notenmodul im SVWS-Client verwenden.
 + Alles bezogen auf die Oberstufe.
 
-Hat Ihre Schule die SchILD- und SVWS-Administration nicht vergeben, kann darüber nachgedacht werden, jemanden damit zu beauftragen. Jede Schule organisiert Zusammenarbeit und Aufgabenverteilung individuell.
+Die Beratungslehrkräfte werden nicht alle die vollen Rechte wie oben benötigen. Überlegen Sie, welche Rechte für eine Beratungslehrkraft grundsätzlich notwendig sind und welche Sie eventuell einzelnen Personen darüberhinausgehend zuweisen möchten. Jede Schule organisiert Zusammenarbeit und Aufgabenverteilung individuell und dies hat auf die unterschiedlichen Nutzerrechte Auswirkungen.
+
+Hat Ihre Schule die SchILD- und SVWS-Administration nicht vergeben, kann darüber nachgedacht werden, jemanden damit zu beauftragen. 
 
 :::tip Nehmen Sie die Möglichkeit wahr, zu delegieren
 An vielen Schulen gibt es Beauftragte für Schulverwaltungsaufgaben, SchILD-Administration oder Statistik. Eventuell müssen Sie zum Beispiel die Versetzungstabelle gar nicht selbst konfigurieren.
