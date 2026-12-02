@@ -5,7 +5,7 @@ In der Laufbahnplanung werden die Schülerinnen und Schüler von den Jahrgangsko
 Gleichzeitig prüfen die Jahrgangskoordinationen und die verantwortliche **Oberstufenkoordination** die Laufbahnen auf Gültigkeit. Ziel ist, dass alle Schülerinnen und Schüler mindestens eine garantiert zulässige Laufbahn von der EF bis zum Abitur haben und diese – vorbehaltlich späterer Umwahlen – auch vollständig gewählt ist.
 
 :::tip Rechtsgrundlagen
-Sind Sie neu in der Oberstufenberatung, lesen Sie an dieser Stelle die Paragraphen der für den Jahrgang gültigen APO GOSt zu den Belegpflichten und den vorgesehenen Kursen und Kursarten (siehe auch „Der Rechtsrahmen“ in der Einführung).
+Sind Sie neu in der Oberstufenberatung, lesen Sie an dieser Stelle die Paragraphen der für den Jahrgang gültigen APO-GOSt zu den Belegpflichten und den vorgesehenen Kursen und Kursarten (siehe auch „Der Rechtsrahmen“ in der Einführung).
 :::
 
 ## Schulische Rahmenbedingungen
@@ -21,7 +21,7 @@ Je nach Situation sollten Sie sich schon vor der Laufbahnwahl einer neuen EF Ged
 
 Lassen Sie zu viele freie Wahlen oder Konstellationen zu, die nicht zustande kommen, folgen aufwendige Beratungen zu Umwahlen. Planen Sie im Vorfeld und räumen Sie ausreichend Vorlauf ein.
 
-:::warning Klausurplanung schon jetzt anlegen (APO GOSt 2027)
+:::warning Klausurplanung schon jetzt anlegen (APO-GOSt 2027)
 Gleichwertige komplexe Leistungsnachweise (gKL) lassen sich in der Laufbahnplanung nur wählen, wenn in der **Klausurplanung** für das Fach und Quartal bereits eine Klausur angelegt und für gKL geöffnet ist. Sollen gKL schon bei der Wahl am Ende der 10 bis zur Q2 geplant werden, muss die Klausurplanung also vor der Laufbahnwahl vorbereitet sein – auch wenn die Klausurplanung selbst erst in Kapitel VII beschrieben wird. Das Vorgehen erläutert der Abschnitt zu den gKL in diesem Kapitel.
 :::
 
@@ -72,8 +72,8 @@ Die Einfärbung bedeutet:
 * **Hellgrün:** passende Belegung bis leichte Überbelegung, die nicht zu einer erheblichen Arbeitsbelastung führt.
 * **Dunkelgrün:** Belegung mit Abwahlmöglichkeiten. Die Kurse und Stunden können viel Arbeit bedeuten; oft sind hier aber noch Alternativen gewählt, die beim Übergang in die Q1 oder im Laufe der Q-Phase abgewählt werden.
 
-:::tip APO GOSt 2027
-Nach der APO GOSt (2027) sind genau 40 Kurse zu belegen. Stundensummen und Kursbelegungen schwanken damit weniger als bei früheren Prüfungsordnungen, und die Einfärbungen spielen in der Beratung eine geringere Rolle.
+:::tip APO-GOSt 2027
+Nach der APO-GOSt (2027) sind genau 40 Kurse zu belegen. Stundensummen und Kursbelegungen schwanken damit weniger als bei früheren Prüfungsordnungen, und die Einfärbungen spielen in der Beratung eine geringere Rolle.
 :::
 
 ## Schalter und Funktionen
@@ -112,11 +112,11 @@ Weisen Sie die Schülerinnen und Schüler darauf hin, ihre Wahlen – auch die M
 
 ## Projektkurse
 
-Projektkurse nach der APO GOSt (2027) sind in der Q2 verankert. Ihr Referenzfach muss schon in der EF und in der Q1 schriftlich belegt worden sein. Sie werden dreistündig unterrichtet.
+Projektkurse nach der APO-GOSt (2027) sind in der Q2 verankert. Ihr Referenzfach muss schon in der EF und in der Q1 schriftlich belegt worden sein. Sie werden dreistündig unterrichtet.
 
 Ist ein Projektkurs an zwei Referenzfächer gekoppelt, müssen die Lehrkräfte beide Fakultäten abdecken – eine Lehrkraft mit beiden Fakultäten oder zwei Lehrkräfte mit je einer. Nach der Dienstbesprechung der Oberstufenkoordinierenden vom November 2026 ist im Regelfall eine Lehrkraft mit beiden Fakultäten vorgesehen.
 
-In der Regel werden Grundkurse als Referenzfach belegt. Soll ein Leistungskurs Referenzfach sein, finden sich die Rahmenbedingungen in der APO GOSt und den zugehörigen Verwaltungsvorschriften.
+In der Regel werden Grundkurse als Referenzfach belegt. Soll ein Leistungskurs Referenzfach sein, finden sich die Rahmenbedingungen in der APO-GOSt und den zugehörigen Verwaltungsvorschriften.
 
 Ein Projektkurs deckt keine fachlichen Pflichtbelegungen eines Grund- oder Leistungskurses ab.
 

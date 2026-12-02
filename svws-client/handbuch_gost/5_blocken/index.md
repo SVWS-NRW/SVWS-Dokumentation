@@ -11,8 +11,8 @@ Das Berechnen einer Blockung ist ein komplexes Thema. Eine auf Kernaspekte reduz
 3. Die fertige Blockung wird in die Leistungsdaten übertragen. Dabei werden alle geplanten Kurse automatisch angelegt und die Abiturfächer aus der Laufbahnplanung gesetzt.
 4. Anschließend kann die Blockung für externe Programme, etwa zur Stundenplanung, exportiert werden.
 
-## APO GOSt (2027)
+## APO-GOSt (2027)
 
-Für Jahrgänge nach der APO GOSt (2027) – erstmals mit dem Abitur 2030 – ist die komplette Laufbahn von der EF bis zur Q-Phase besonders im Blick zu behalten. Die *gleichwertigen komplexen Leistungsnachweise (gKL)* erfordern mitunter schon zu Beginn der EF vorausschauendes Planen und Beraten.
+Für Jahrgänge nach der APO-GOSt (2027) – erstmals mit dem Abitur 2030 – ist die komplette Laufbahn von der EF bis zur Q-Phase besonders im Blick zu behalten. Die *gleichwertigen komplexen Leistungsnachweise (gKL)* erfordern mitunter schon zu Beginn der EF vorausschauendes Planen und Beraten.
 
 gKL werden über die *Klausurplanung* in den Laufbahnen wählbar. Die Klausurplanung ist deshalb frühzeitig anzulegen: Sollen gKL zum Beispiel in der Q2 möglich sein, muss schon vor Beginn der neuen EF eine Klausurplanung für diesen Lernabschnitt hinterlegt sein (siehe Kapitel IV, gKL).

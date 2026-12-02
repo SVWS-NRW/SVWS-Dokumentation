@@ -5,7 +5,7 @@ Der SVWS-Client kann einen Klausurplan berechnen. Sind die Kurswahlen mit ihren 
 Dieser Artikel gibt einen Überblick. Die ausführliche Anleitung finden Sie in den Artikeln zur Klausurplanung (App Oberstufe, Tab Klausurplanung) in der Dokumentation zum SVWS-Client.
 
 :::tip Klausurplanung und gKL
-Für Jahrgänge nach der APO GOSt (2027) müssen Klausuren, in denen gleichwertige komplexe Leistungsnachweise möglich sein sollen, schon **vor** der Laufbahnwahl angelegt werden. Das Vorgehen beschreibt Kapitel IV im Artikel zu den gKL.
+Für Jahrgänge nach der APO-GOSt (2027) müssen Klausuren, in denen gleichwertige komplexe Leistungsnachweise möglich sein sollen, schon **vor** der Laufbahnwahl angelegt werden. Das Vorgehen beschreibt Kapitel IV im Artikel zu den gKL.
 :::
 
 ## Vorbereitungen

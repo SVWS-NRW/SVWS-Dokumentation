@@ -52,7 +52,7 @@ Ist ein Recht *"funktionsbezogen"*, besitzen es eingetragene Klassenlehrkräfte 
 
 ## Jahrgangstabelle, Klassen- und Versetzungstabelle
 
-Damit die Regeln der APO GOSt für Versetzungen und andere Prüfungen greifen, müssen die Schülerinnen und Schüler korrekt definierten Jahrgängen und Klassen zugeordnet sein.
+Damit die Regeln der APO-GOSt für Versetzungen und andere Prüfungen greifen, müssen die Schülerinnen und Schüler korrekt definierten Jahrgängen und Klassen zugeordnet sein.
 
 ### Jahrgänge
 
@@ -89,11 +89,11 @@ Gehen Sie als Nächstes in **SchILD-NRW 3** in die **Kataloge ➜ Klassen-/Verse
 
 ![SchILD-NRW 3 Klassen/Versetzungstabelle](./graphics/s3_klassen.png "Rufen Sie über Kataloge die Klassen- und Versetzungstabelle auf.")
 
-Wählen Sie die passende Schulgliederung und Prüfungsordnung aus. Die **Prüfungsordnung** ist die für den jeweiligen Jahrgang gültige APO GOSt. Als **Klassenleitung** können Sie Ihre Jahrgangsberatungslehrkräfte hinterlegen.
+Wählen Sie die passende Schulgliederung und Prüfungsordnung aus. Die **Prüfungsordnung** ist die für den jeweiligen Jahrgang gültige APO-GOSt. Als **Klassenleitung** können Sie Ihre Jahrgangsberatungslehrkräfte hinterlegen.
 
 ![Details zu Klassen, hier die EF](./graphics/s3_klassen_detail.png "Details zu EF.")
 
-Die übrigen Details sind meist unkompliziert: Die Gliederung ist vorgegeben, Ganztagsunterricht gibt es nicht, alles ist eine Regelklasse, und die APO GOSt ist normalerweise nicht differenziert. Im Beispiel wurde der EF die Vorgängerklasse EF gegeben, da eine individuelle Zuordnung zur 10.1, 10/B oder ähnlich ohnehin nicht in der Klassentabelle abzubilden ist.
+Die übrigen Details sind meist unkompliziert: Die Gliederung ist vorgegeben, Ganztagsunterricht gibt es nicht, alles ist eine Regelklasse, und die APO-GOSt ist normalerweise nicht differenziert. Im Beispiel wurde der EF die Vorgängerklasse EF gegeben, da eine individuelle Zuordnung zur 10.1, 10/B oder ähnlich ohnehin nicht in der Klassentabelle abzubilden ist.
 
 Beachten Sie, dass sich hier die **Noteneingabe sperren** lässt. Dann kann außerhalb der Notenzeiträume niemand ohne das Recht, Klassen zu bearbeiten, Noten ändern – auch wenn der verwendete Benutzer dies eigentlich dürfte.
 

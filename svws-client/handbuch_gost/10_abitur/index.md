@@ -2,7 +2,7 @@
 
 Der Abiturprozess folgt diesem Ablauf:
 
-1. Die Zulassung zur Abiturprüfung beruht auf den Leistungen der Q-Phase. Darüber entscheidet der Zentrale Abiturausschuss (ZAA) in seiner ersten Sitzung anhand der Kriterien der APO GOSt.
+1. Die Zulassung zur Abiturprüfung beruht auf den Leistungen der Q-Phase. Darüber entscheidet der Zentrale Abiturausschuss (ZAA) in seiner ersten Sitzung anhand der Kriterien der APO-GOSt.
 2. Nach der Zulassung werden die Abiturprüfungen geplant. Dafür treten die Fachprüfungsausschüsse zusammen.
 3. Anschließend werden bei Bedarf Bestehensprüfungen und auf Wunsch freiwillige mündliche Prüfungen angesetzt. Die Ergebnisse wertet der ZAA in seiner zweiten Sitzung aus; sie werden den Schülerinnen und Schülern bekanntgegeben.
 4. Nach allen Prüfungen werden die Ergebnisse in der dritten Sitzung des ZAA zusammengeführt, und die Endauswertung findet statt. Bei Bestehen wird die Allgemeine Hochschulreife zuerkannt.
@@ -90,7 +90,7 @@ Auch eine anerkannte *besondere Lernleistung* wird hier links eingetragen. Stand
 * externe bes. Lernleistung
 * Projektkurs ist bes. Lernleistung
 
-Wählen Sie, was nach der APO GOSt zulässig ist.
+Wählen Sie, was nach der APO-GOSt zulässig ist.
 
 Unter **Weitere Angaben** stehen das **Abiturjahr** und der betreffende Lernabschnitt. Das Feld wird automatisch gesetzt; setzen Sie es zur Sicherheit einmal per Gruppenprozess.
 

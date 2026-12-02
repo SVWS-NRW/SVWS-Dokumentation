@@ -18,7 +18,7 @@ Bevor Sie Zeugnisse drucken, legen Sie für alle Schülerinnen und Schüler fest
 
 * Eine echte *Versetzung* gibt es nur von der EF in die Q-Phase.
 * In der Q-Phase gehen die Schülerinnen und Schüler ohne eigenen Status ins nächste Halbjahr über. Wird nach einer Beratung wiederholt, stellen Sie eine normale Leistungsübersicht aus und verbuchen die Person als Wiederholer (siehe unten).
-* Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Es wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt oder ohne den im *Bildungsgang* vorgesehenen Abschluss – in der gymnasialen Oberstufe das *Abitur* – verlässt. Für rechtssicheres Handeln konsultieren Sie die Rechtstexte (SchulG, APO GOSt) und gegebenenfalls Ihre Schulaufsicht.
+* Geht jemand ab, stellen Sie ein **Abgangszeugnis** aus. Es wird immer dann ausgestellt, wenn jemand die Schule im laufenden Halbjahr verlässt oder ohne den im *Bildungsgang* vorgesehenen Abschluss – in der gymnasialen Oberstufe das *Abitur* – verlässt. Für rechtssicheres Handeln konsultieren Sie die Rechtstexte (SchulG, APO-GOSt) und gegebenenfalls Ihre Schulaufsicht.
 * Das *Abschlusszeugnis* ist das Abiturzeugnis.
 
 ## Die Zeugnisanlagen installieren

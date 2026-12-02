@@ -1,6 +1,6 @@
 # Gleichwertige komplexe Leistungsnachweise (gKL)
 
-Die gleichwertigen komplexen Leistungsnachweise (gKL) der APO GOSt (2027) sind den schriftlichen Leistungsnachweisen zugeordnet. In Leistungskursen werden keine gKL abgelegt.
+Die gleichwertigen komplexen Leistungsnachweise (gKL) der APO-GOSt (2027) sind den schriftlichen Leistungsnachweisen zugeordnet. In Leistungskursen werden keine gKL abgelegt.
 
 Damit ein gKL in der Laufbahnplanung gewählt werden kann, müssen drei Voraussetzungen erfüllt sein:
 

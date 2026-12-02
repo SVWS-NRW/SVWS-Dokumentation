@@ -9,7 +9,7 @@ Ob sich jemand erstmals einarbeitet, sich im neuen SVWS-Client orientiert oder e
 
 Dieses Handbuch wurde mit dem Stand des Releases Juli/Oktober 2026 vom SVWS-Client (1.5.1) und SchILD-NRW 3 erstellt.
 
-Screenshots wurden mit einem Jahrgang der bisherigen APO GOSt erzeugt. Wo dies relevant wurde, sind die Screenshots und Ausführungen auf die APO GOSt (2027) erweitert worden.
+Screenshots wurden mit einem Jahrgang der bisherigen APO-GOSt erzeugt. Wo dies relevant wurde, sind die Screenshots und Ausführungen auf die APO-GOSt (2027) erweitert worden.
 :::
 
 ## Verwendete Programme
@@ -79,4 +79,4 @@ Stellen Sie für sich und andere Rollen- und Aufgabenklarheit her, mit dem Ziel,
 
 ## Der Rechtsrahmen
 
-Bei dieser Anleitung handelt es sich um eine technische Hilfe und orientiert exemplarisch. An vielen Stellen kommt es auf die Details der relevanten Rechtstexte wie das SchulG, die geltende APO GOSt, Verwaltungsverfügungen und Kommentare zu den Rechtstexten, Absprachen mit der zuständigen Schulaufsicht oder Inhalte von Implementationsveranstaltungen (etc.) an. Dieser Rahmen ist von diesem Handbuch nicht rechtsverbindlich und erschöpfend abzudecken.
+Bei dieser Anleitung handelt es sich um eine technische Hilfe und orientiert exemplarisch. An vielen Stellen kommt es auf die Details der relevanten Rechtstexte wie das SchulG, die geltende APO-GOSt, Verwaltungsverfügungen und Kommentare zu den Rechtstexten, Absprachen mit der zuständigen Schulaufsicht oder Inhalte von Implementationsveranstaltungen (etc.) an. Dieser Rahmen ist von diesem Handbuch nicht rechtsverbindlich und erschöpfend abzudecken.
