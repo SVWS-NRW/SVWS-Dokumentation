@@ -14,7 +14,7 @@ Im Beispiel oben sind die Fächer *ER* und *KR* im *Abiturjahrgang 2025*, der im
 
 Im zweiten Beispiel oben sind die *Vertiefungskurse* und *Projektkurse* zu sehen. Die Vertiefungskurse werden nur in der EF und der Q1 angeboten, wobei der *Vertiefungskurs Deutsch* nur in der EF belegt werden kann.
 
-Die *Projektkurse* sind im Beispiel in der Q1 belegt. Nach der APO GOSt 2027 liegen sie in den beiden Halbjahren der Q2. 
+Die *Projektkurse* sind im Beispiel in der Q1 belegt. Nach der APO-GOSt 2027 liegen sie in den beiden Halbjahren der Q2. 
 
 Hier im Beispiel wurde die Wahloption, sie von 2-stündig auf 3-stündig umzustellen von der Schule gewählt. Die Referenzfächer werden für alle Abiturjahrgänge einmalig in der *Allgemeinen Vorlage* konfiguriert.
 
@@ -70,7 +70,7 @@ Wird die *Kursart* frei gelassen, ist die Kursart beliebig.
 
 Legen Sie nur so wenige Kombinationen fest, die gefordert beziehungsweise unzulässig sind, wie nötig.
 
-Alle von der APO GOSt festgelegten Rahmenbedingungen sind nicht hier einzustellen, sondern sollten im System hinterlegt sein.
+Alle von der APO-GOSt festgelegten Rahmenbedingungen sind nicht hier einzustellen, sondern sollten im System hinterlegt sein.
 
 ## Beispiele
 
