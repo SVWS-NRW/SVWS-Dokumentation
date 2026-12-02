@@ -86,17 +86,29 @@ Die Änderung des `DocumentRoot` kann unter den hosterspezifischen Installatione
 
 ### Ordner-, Unterordner- und Dateiberechtigungen
 
-1. Setzen Sie die korrekten Ordner-Berechtigungen (und Unterordner und Dateien) für `public` und `app`zum Lesen und Schreiben:
+1. Public und App: Setzen Sie die korrekten *Ordner*-Berechtigungen (und Unterordner) für `public` und `app`
     + **Besitzer**: `Lesen, Schreiben, Ausführen`
-    + **Gruppe**:  `Lesen, x, Ausführen`
-    + **Öffentlich**: *NICHTS erlaubt*
-    + Numerisch: `750`
+    + **Gruppe**:  `Lesen, _ , Ausführen`
+    + **Öffentlich**: `Lesen, _ , Ausführen`
+    + Numerisch: `755`
 
-2. Setzen Sie die Ordner-Berechtigungen für den Ordner `db` (und Unterordner und Dateien) auf
+2. Public und App: Für *Dateien* innerhalb von `public` und `app` setzen Sie
+    + **Besitzer**: `Lesen, Schreiben, _`
+    + **Gruppe**:  `Lesen, _ , _`
+    + **Öffentlich**: `Lesen, _ , _`
+    + Numerisch: `644` für `(rw-r--r--)`
+
+3. DB: Setzen Sie die *Ordner*-Berechtigungen für den Ordner `db` (und Unterordner) auf
     + **Besitzer**: `Lesen, Schreiben, Ausführen`
-    + **Gruppe**: `Lesen, Schreiben, Ausführen`
+    + **Gruppe**: *NICHTS erlaubt*
     + **Öffentlich**: *NICHTS erlaubt*
-    + Numerisch: `770`
+    + Numerisch: `700`
+
+4. DB: Für *Dateien* innerhalb von `db`
+    + **Besitzer**: `Lesen, Schreiben, _`
+    + **Gruppe**:  *NICHTS erlaubt*
+    + **Öffentlich**: *NICHTS erlaubt*
+    + Numerisch: `600` für `(rw-------)`
 
 ::: warning Kontrollieren Sie die Ordnerberechtigungen
 Kontrollieren Sie bitte diese Berechtigungen gewissenhaft!
