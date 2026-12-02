@@ -67,6 +67,8 @@ Im Screenshot wurde nach *Jahrgang* gruppiert. Dadurch werden alle Klassen der S
 
 Die genaue Bedienung beschreiben die Artikel zur **App Noten** und zum **SVWS-WebNotenManager** in der Dokumentation zum SVWS-Client.
 
+Teilleistungen werden in einem Artikel dieses Kapitels ausgeführt.
+
 ## Erfassen der Noten über den SVWS-WebNotenManager
 
 Installation und Grundkonfiguration des WeNoM gehören nicht zu Ihren Aufgaben, sondern zu denen der Schulträger-IT und der schulischen Schulverwaltungs-Administration. Müssen Sie den WeNoM selbst installieren und verwalten, nutzen Sie die Supportangebote im Forum oder Ihre Fachberatung.
