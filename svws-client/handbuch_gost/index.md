@@ -12,6 +12,8 @@ Dieses Handbuch wurde mit dem Stand des Releases Juli/Oktober 2026 vom SVWS-Clie
 Screenshots wurden mit einem Jahrgang der bisherigen APO-GOSt erzeugt. Wo dies relevant wurde, sind die Screenshots und Ausführungen auf die APO-GOSt (2027) erweitert worden.
 :::
 
+Möchten Sie einzelne Kapitel ausdrucken, nutzen Sie `Strg + P`, um den Druckdialog Ihres Browsers aufzurufen.
+
 ## Verwendete Programme
 
 Die Daten werden mit dem **SVWS-Client** und **SchILD-NRW 3** verwaltet. Nutzen Sie SchILDzentral, sind die Prozesse analog.
