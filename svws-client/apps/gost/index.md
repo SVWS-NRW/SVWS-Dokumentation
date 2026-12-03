@@ -1,5 +1,16 @@
 # Gymnasiale Oberstufe
 
+:::tip Das Große Handbuch Oberstufenkoordination NRW
+Um eine umfassende Darstellung der schulverwalterischen Aufgaben in der gymnasialen Oberstufe zu lesen, schauen Sie in **Das Große Handbuch Oberstufenkoordination NRW**, das im unteren Bereich im Inhaltsverzeichnis verlinkt ist. Das Handbuch richtet sich an Oberstufenkoordinationen, Beratungslehrkräfte und Schulverwaltungsbeauftragte mit Aufgabenbereich in der Sek II.
+:::
+
+````mermaid
+flowchart LR
+C@{ shape: docs, label: "Das Große Handbuch Oberstufenkoordination NRW"}
+```` 
+
+## App Oberstufe
+
 In diesem Bereich wird erläutert, wie mittels der  **App Oberstufe** Abiturjahrgänge einzustellen sind und führt von den *Kurswahlen vor dem Beginn der Einführungsphase* mit SVWS-WebLuPO über das *Erstellen der Blockung* bis zum *Abitur*.
 
 Das Ziel ist, dass aus den Fachwahlen der Schülerinnen und Schüler tatsächliche Kurse erzeugt werden, so dass die konkrete Kursverteilung, die "Blockung", für einen Abiturjahrgang berechnet werden kann.
