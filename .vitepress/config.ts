@@ -31,19 +31,19 @@ export default defineConfig(({ mode }) => {
 				{
 					text: 'Benutzerhandbücher',
 					items: [
-						{ text: 'SVWS-Client', link: '/svws-client' },
-						{ text: 'SVWS-AdminClient', link: '/adminclient' },
+						{ text: 'SVWS-Client', link: '/svws-client/' },
+						{ text: 'SVWS-AdminClient', link: '/adminclient/' },
 						{ text: '', items: [
-							{ text: 'SVWS-WebNotenManager', link: '/svws-wenom' },
-							{ text: 'SVWS-GradeHub', link: '/svws-module/svws-gradehub' },
-							{ text: 'SVWS-Konferenz', link: '/svws-module/svws-konferenzuebersicht' },
-							{ text: 'SVWS-Prognos', link: '/svws-module/svws-prognos' },
-							{ text: 'SVWS-WebLuPO', link: '/svws-weblupo' },
+							{ text: 'SVWS-WebNotenManager', link: '/svws-wenom/' },
+							{ text: 'SVWS-GradeHub', link: '/svws-module/svws-gradehub/' },
+							{ text: 'SVWS-Konferenz', link: '/svws-module/svws-konferenzuebersicht/' },
+							{ text: 'SVWS-Prognos', link: '/svws-module/svws-prognos/' },
+							{ text: 'SVWS-WebLuPO', link: '/svws-weblupo/' },
 						] },
 					] },
 				{ text: 'Administration',
 					items: [
-						{ text: 'Installation', link: '/deployment' },
+						{ text: 'Installation', link: '/deployment/' },
 						{ text: 'FAQ', link: '/deployment/FAQ.md' },
 						{ text: 'Roadmap', link: '/deployment/roadmap.md' },
 					] },
@@ -56,10 +56,10 @@ export default defineConfig(({ mode }) => {
 						{ text: 'FAQs Development', link: '/development/FAQ/' },
 						{ text: 'SVWS-Server bei GitHub', link: 'https://github.com/SVWS-NRW/SVWS-Server/' },
 						{ text: ' ', items: [
-							{ text: 'Projekte', link: '/projekte' },
+							{ text: 'Projekte', link: '/projekte/' },
 						] },
-						{ text: 'Mitarbeit', link: '/teamarbeit' },
-						{ text: 'Schulungen', link: '/schulungen' },
+						{ text: 'Mitarbeit', link: '/teamarbeit/' },
+						{ text: 'Schulungen', link: '/schulungen/' },
 					] },
 						],
             socialLinks: [
@@ -68,12 +68,12 @@ export default defineConfig(({ mode }) => {
             sidebar: {
 				'/adminclient': [
 					{ text: '', items: [
-						{ text: 'SVWS-AdminClient', link: '/adminclient' },
+						{ text: 'SVWS-AdminClient', link: '/adminclient/' },
 						{ text: 'Bedienungkonzept', link: '/adminclient/bedienkonzept/', collapsed: true},
 						{ text: 'Apps', link: '/adminclient/apps/', collapsed: false, items: [
 							{ text: 'Schemata & Migration', link: '/adminclient/apps/schemata/' },
 							{ text: 'Schema-Neuanlage', link: '/adminclient/apps/schemata/schema_neu.md' },
-							{ text: 'Konfiguration', link: '/adminclient/apps/konfiguration' },
+							{ text: 'Konfiguration', link: '/adminclient/apps/konfiguration/' },
 						] },
 						{ text: 'Anleitungen', link: '/adminclient/anleitungen/', collapsed: false, items: [
 							{ text: 'Kurzanleitung Migration', link: '/adminclient/anleitungen/kurzanleitung_migration.md' },
@@ -108,10 +108,10 @@ export default defineConfig(({ mode }) => {
 							{ text: 'svws-db', link: '/development/SVWS-Server/svws-db/' },
 							{ text: 'svws-db-utils', link: '/development/SVWS-Server/svws-db-utils/' },
 							{ text: 'svws-module-dav-api', link: '/development/SVWS-Server/svws-module-dav-api/', collapsed: true, items: [
-								{ text: 'Beschreibung CalDav', link: 'development/SVWS-Server/svws-module-dav-api/CalDav-Anwender-Doku' },
-								{ text: 'CalDav Limitierungen', link: '/development/SVWS-Server/svws-module-dav-api/caldav-limitierungen' },
-								{ text: 'Beschreibung CardDav', link: '/development/SVWS-Server/svws-module-dav-api/carddav-beschreibung der implementierung' },
-								{ text: 'CardDav Limitierungen', link: '/development/SVWS-Server/svws-module-dav-api/carddav-limitierungen' },
+								{ text: 'Beschreibung CalDav', link: 'development/SVWS-Server/svws-module-dav-api/CalDav-Anwender-Doku/' },
+								{ text: 'CalDav Limitierungen', link: '/development/SVWS-Server/svws-module-dav-api/caldav-limitierungen/' },
+								{ text: 'Beschreibung CardDav', link: '/development/SVWS-Server/svws-module-dav-api/carddav-beschreibung der implementierung/' },
+								{ text: 'CardDav Limitierungen', link: '/development/SVWS-Server/svws-module-dav-api/carddav-limitierungen/' },
 							] },
 							{ text: 'svws-openapi', link: '/development/SVWS-Server/svws-openapi/' },
 							{ text: 'svws-server-app', link: '/development/SVWS-Server/svws-server-app/' },
