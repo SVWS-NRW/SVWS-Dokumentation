@@ -22,7 +22,7 @@ Je nach Situation sollten Sie sich schon vor der Laufbahnwahl einer neuen EF Ged
 Lassen Sie zu viele freie Wahlen oder Konstellationen zu, die nicht zustande kommen, folgen aufwendige Beratungen zu Umwahlen. Planen Sie im Vorfeld und räumen Sie ausreichend Vorlauf ein.
 
 :::warning Klausurplanung schon jetzt anlegen (APO-GOSt 2027)
-Gleichwertige komplexe Leistungsnachweise (gKL) lassen sich in der Laufbahnplanung nur wählen, wenn in der **Klausurplanung** für das Fach und Quartal bereits eine Klausur angelegt und für gKL geöffnet ist. Sollen gKL schon bei der Wahl am Ende der 10 bis zur Q2 geplant werden, muss die Klausurplanung also vor der Laufbahnwahl vorbereitet sein – auch wenn die Klausurplanung selbst erst in Kapitel VII beschrieben wird. Das Vorgehen erläutert der Abschnitt zu den gKL in diesem Kapitel.
+Gleichwertige komplexe Leistungsnachweise (gkL)  lassen sich in der Laufbahnplanung nur wählen, wenn in der **Klausurplanung** für das Fach und Quartal bereits eine Klausur angelegt und für gkL geöffnet ist. Sollen gkL schon bei der Wahl am Ende der 10 bis zur Q2 geplant werden, muss die Klausurplanung also vor der Laufbahnwahl vorbereitet sein – auch wenn die Klausurplanung selbst erst in Kapitel VII beschrieben wird. Das Vorgehen erläutert der Abschnitt zu den gkL in diesem Kapitel.
 :::
 
 ## Im SVWS-Client
@@ -122,4 +122,4 @@ Ein Projektkurs deckt keine fachlichen Pflichtbelegungen eines Grund- oder Leist
 
 ---
 
-Im Anschluss folgen die Artikel zu den **gleichwertigen komplexen Leistungsnachweisen (gKL)** und zur **Laufbahnplanung mit WebLuPO**.
+Im Anschluss folgen die Artikel zu den **gleichwertigen komplexen Leistungsnachweisen (gkL) ** und zur **Laufbahnplanung mit WebLuPO**.

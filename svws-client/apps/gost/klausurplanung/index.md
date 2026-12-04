@@ -32,9 +32,9 @@ Es gibt weitere optionale Felder
 * bei einem GK kann angewählt werden, ob ein *gleichwertiger komplexer Leistungsnachweis* in diesem Quartal möglich ist
 
 :::tip Beachten Sie für die gleichwertigen komplexen Leistungsnachweise:
-Für gKL ist im gleichen Halbjahr mindestens eine Klausur zu schreiben und ein gKL findet nicht im gleichen Halbjahr wie eine mündliche Kommunikationsprüfung statt.
+Für gkL ist im gleichen Halbjahr mindestens eine Klausur zu schreiben und ein gkL findet nicht im gleichen Halbjahr wie eine mündliche Kommunikationsprüfung statt.
 
-Weiterhin kann für Fächer, in denen nur eine Klausur pro Halbjahr geschrieben wird, zur Planung der gKL im gKL-Quartal eine "leere" Klausur angelegt werden. 
+Weiterhin kann für Fächer, in denen nur eine Klausur pro Halbjahr geschrieben wird, zur Planung der gkL im gKL-Quartal eine "leere" Klausur angelegt werden. 
 :::
 
 Mit ```Standard-Vorlage anlegen``` unterhalb der Auswahlliste der Klausuren wird die Vorlage gespeichert.

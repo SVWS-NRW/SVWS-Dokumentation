@@ -13,6 +13,6 @@ Das Berechnen einer Blockung ist ein komplexes Thema. Eine auf Kernaspekte reduz
 
 ## APO-GOSt (2027)
 
-Für Jahrgänge nach der APO-GOSt (2027) – erstmals mit dem Abitur 2030 – ist die komplette Laufbahn von der EF bis zur Q-Phase besonders im Blick zu behalten. Die *gleichwertigen komplexen Leistungsnachweise (gKL)* erfordern mitunter schon zu Beginn der EF vorausschauendes Planen und Beraten.
+Für Jahrgänge nach der APO-GOSt (2027) – erstmals mit dem Abitur 2030 – ist die komplette Laufbahn von der EF bis zur Q-Phase besonders im Blick zu behalten. Die *gleichwertigen komplexen Leistungsnachweise (gkL) * erfordern mitunter schon zu Beginn der EF vorausschauendes Planen und Beraten.
 
-gKL werden über die *Klausurplanung* in den Laufbahnen wählbar. Die Klausurplanung ist deshalb frühzeitig anzulegen: Sollen gKL zum Beispiel in der Q2 möglich sein, muss schon vor Beginn der neuen EF eine Klausurplanung für diesen Lernabschnitt hinterlegt sein (siehe Kapitel IV, gKL).
+gKL werden über die *Klausurplanung* in den Laufbahnen wählbar. Die Klausurplanung ist deshalb frühzeitig anzulegen: Sollen gkL zum Beispiel in der Q2 möglich sein, muss schon vor Beginn der neuen EF eine Klausurplanung für diesen Lernabschnitt hinterlegt sein (siehe Kapitel IV, gKL).
