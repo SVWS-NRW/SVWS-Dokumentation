@@ -14,9 +14,9 @@ const datum = (t: number) => {
 </script>
 # SVWS-Dokumentation
 
-[![Users](./graphics/LandingUser.png "Icon für Benutzer.")](./svws-client/)
-[![Admins](./graphics/LandingAdmin.png "Icon für Admins.")](./deployment/)
-[![Devs](./graphics/LandingDev.png "Icon für Developer.")](./development/)
+[![Benutzerhandbücher (Handbücher, Anleitungen, Tipps)](./graphics/LandingUser.png "Icon für Benutzer.")](./svws-client/)
+[![Administration und Installation](./graphics/LandingAdmin.png "Icon für Admins.")](./deployment/)
+[![Unterstützung bei der Entwicklung](./graphics/LandingDev.png "Icon für Developer.")](./development/)
 
 ## SVWS-Server, SVWS-Client und weitere Projekte
 
