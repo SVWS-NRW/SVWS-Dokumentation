@@ -61,7 +61,8 @@ export default defineConfig(({ mode }) => {
 						{ text: 'Mitarbeit', link: '/teamarbeit/' },
 						{ text: 'Schulungen', link: '/schulungen/' },
 					] },
-						],
+				{text: 'Impressum', link: 'index.md'}
+				],
             socialLinks: [
                 { icon: 'github', link: 'https://github.com/SVWS-NRW/SVWS-Dokumentation' },
             ],
