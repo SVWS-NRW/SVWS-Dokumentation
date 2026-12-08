@@ -12,9 +12,12 @@ Oben rechts in der Kopfzeile können Sie **filtern**. Wählen Sie den Status aus
 
 Sie ehalten eine Übersicht über jede Person:
 
-In der Spalte **Abschluss** steht ein berechneter Abschluss und in der Spalte **ist Prognose** ist aufgeschlüsselt, ob noch **X keine Berechnung** vorliegt/möglich war, ob der Abschluss eine **P Prognose** ist oder ob es sich schon um den endgültigen **A Abschulss** handelt.
+In der Spalte **Abschluss** steht ein berechneter Abschluss und in der Spalte **ist Prognose** ist aufgeschlüsselt, 
+* ob noch **X keine Berechnung** vorliegt/möglich war,
+* ob der Abschluss eine **P Prognose** ist oder
+* ob es sich schon um den endgültigen **A Abschluss** handelt.
 
-Prognosen werden an Gesamtschulen zum Beispiel im Jahrgang 9 oder mit Quartalsnoten erstellt.
+Prognosen werden an Gesamtschulen zum Beispiel im Jahrgang 8 und 9 oder mit Quartalsnoten erstellt.
 
 ## Die Detailansicht
 
@@ -62,12 +65,12 @@ Die Prognose für Jahrgang 9 ist ebenfalls eine Hochrechnung.
 + EESA wird geprüft (kann am Ende von Jahrgang 9 erteilt werden)
 + MSA und MSA-Q werden geprüft
 
-Die Ergebnisse eignen sich gut für Beratungsgespräche zur Schullaufbahnplanung.
+Die Ergebnisse eignen sich für Beratungsgespräche zur Schullaufbahnplanung.
 
 ### Jahrgang 10
 
 + ESA wird automatisch gewährt (gemäß APO-SI20 §40 Abs. 3 — unabhängig von den Noten)
-+ MSA und MSA-Q werden geprüft
++ EESA, MSA und MSA-Q werden geprüft
 
 ## Das Berechnungsfenster
 

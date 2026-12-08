@@ -15,7 +15,7 @@ Stellen Sie für eine korrekte Prognose zuerst sicher, dass in der Kopfzeile **J
 Zulässige Werte für das Feld **Jahrgang** sind: 
 * *Jahrgang 8* — Frühprognose; EESA und MSA/MSA-Q werden geprüft
 * *Jahrgang 9* — Prüfung auf EESA und MSA/MSA-Q
-* *Jahrgang 10* — ESA wird automatisch gewährt; MSA/MSA-Q werden geprüft
+* *Jahrgang 10* — ESA wird automatisch gewährt; EESA/MSA/MSA-Q werden geprüft
 * *Kein Jahrgang* — Nur Prüfung auf MSA/MSA-Q ohne Jahrgangsbeschränkung
 
 Wählen Sie das *Halbjahr*.
@@ -31,11 +31,11 @@ Auf der rechten Seite finden Sie die Zusammenfassung der Prognoseberechnung und 
 
 Bei den **Fächern** können Sie die Kürzel umbenennen und über `+ Fach hinzufügen` eine weitere Fach-Zeile erzeugen.
 
-* *Kürzel* das Fachkürzel laut der ASD-Bezeichnungen, verwenden Sie hier unbedingt *Großbuchstaben*, also zum Beispiel Werte wie	D, M, E, BI, WP1 (weiter unten ist eine vvollständige Liste)
+* *Kürzel* das Fachkürzel laut der ASD-Bezeichnungen, verwenden Sie hier unbedingt *Großbuchstaben*, also zum Beispiel Werte wie	D, M, E, BI, WP1 (weiter unten ist eine vollständige Liste)
 * Die *Bezeichnung* ist ein optionaler Klartextname wie *Deutsch*, *Mathematik*
 * Bei der *Note* sind die Schulnoten 1 bis 6 einzutragen
-* *Kursart*	Kurstyp des Faches	E-Kurs, G-Kurs oder Sonstige
-* *FS*	Fremdsprache (Häkchen)	Für Zusatzfremdsprachen wie Französisch, Spanisch
+* *Kursart*	Kurstyp des Faches, E-Kurs, G-Kurs oder Sonstige
+* *FS*	Fremdsprache (Häkchen), Für Zusatzfremdsprachen wie Französisch, Spanisch
 
 Beim **Fachkürzel** erkennt SVWS-Prognos erkennt die Standard-ASD-Fachkürzel aus dem SVWS-System:
 
