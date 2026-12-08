@@ -384,46 +384,45 @@ export default defineConfig(({ mode }) => {
 									{ text: 'Schulbescheinigung drucken', link: '/svws-client/anleitungen/anleitungen_allgemein/drucken_schulbescheinigung/' },
 									{ text: 'Mögliche Fehler im Datenbestand', link: '/svws-client/anleitungen/anleitungen_allgemein/fehlertypen.md' },
 								] },
-								{ text: 'Schulformspezifisch', link: '/svws-client/anleitungen/anleitungen_schulform/', collapsed: true, items: [
-									{ text: 'Oberstufe', link: '/svws-client/anleitungen/anleitungen_schulform/anleitungen_gost/', collapsed: true, items: [
-										{ text: 'WebLuPO (Schulintern)', link: '/svws-client/anleitungen/anleitungen_schulform/anleitungen_gost/weblupo/' },
+								{ text: 'Oberstufe', link: '/svws-client/anleitungen/anleitungen_schulform/anleitungen_gost/', collapsed: true, items: [
+									{ text: 'Handbuch GOSt', link: '/svws-client/handbuch_gost/', collapsed: true, items: [
+										{ text: 'Inhaltsübersicht', link: '/svws-client/handbuch_gost/uebersicht.md' },
+										{ text: 'Allgemeine Vorbereitungen', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/', collapsed: true, items: [
+											{ text: 'Konfiguration der Fächer', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/voreinstellungen_faecher.md' },
+											{ text: 'Konfiguration der Jahrgänge', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/voreinstellungen_jahrgang.md' },
+										] },
+										{ text: 'Einen Abiturjahrgang planen', link: '/svws-client/handbuch_gost/3_vorbereitungen_jahrgang/' },
+										{ text: 'Laufbahnplanung', link: '/svws-client/handbuch_gost/4_laufbahnplanung/', collapsed: true, items: [
+											{ text: 'gKL planen', link: '/svws-client/handbuch_gost/4_laufbahnplanung/gKL.md' },
+											{ text: 'Mit WebLuPO beraten', link: '/svws-client/handbuch_gost/4_laufbahnplanung/laufbahnplanung_mit_weblupo.md' },
+										] },
+										{ text: 'Blocken', link: '/svws-client/handbuch_gost/5_blocken/', collapsed: true, items: [
+											{ text: '➜ Blockungsartikel SVWS-Client', link: '/svws-client/apps/gost/kursplanung/' },
+											{ text: '➜ Beispiele zum Blocken', link: '/svws-client/apps/gost/kursplanung/beispiele_weiteres.md' },
+										] },
+										{ text: 'Listendruck für Noten/Konferenzen', link: '/svws-client/handbuch_gost/6_listendruck_reporting/', collapsed: true, items: [
+											{ text: 'Listendruck über SchILD-NRW 3', link: '/svws-client/handbuch_gost/6_listendruck_reporting/s3_reporting.md' },
+										] },
+										{ text: 'Klausurplanung', link: '/svws-client/handbuch_gost/7_klausurplanung/', collapsed: true, items: [
+											{ text: '➜ Klausurplanung SVWS-Client', link: '/svws-client/apps/gost/klausurplanung/' },
+											{ text: '➜ Klausurplanung SVWS-Client GkL', link: '/svws-client/apps/gost/klausurplanung/gkL/' },
+										] },
+										{ text: 'Leistungsdaten verwalten', link: '/svws-client/handbuch_gost/8_leistungsdaten/', collapsed: true, items: [
+											{ text: 'Leistungsdaten mit SchILD-NRW 3', link: '/svws-client/handbuch_gost/8_leistungsdaten/schild3.md' },
+											{ text: 'Weitere Zeugnisdaten', link: '/svws-client/handbuch_gost/8_leistungsdaten/bemerkungen_projektkurs.md' },
+											{ text: 'Teilleistungen', link: '/svws-client/handbuch_gost/8_leistungsdaten/teilleistungen.md' },
+											{ text: 'FHR prüfen und berechnen', link: '/svws-client/handbuch_gost/8_leistungsdaten/fhr_q-phase.md' },
+											{ text: 'Übersichten drucken', link: '/svws-client/handbuch_gost/8_leistungsdaten/leistungsübersichten.md' },
+										] },
+										{ text: 'Zeugnisdruck', link: '/svws-client/handbuch_gost/9_zeugnisdruck/'},
+										{ text: 'Das Abitur', link: '/svws-client/handbuch_gost/10_abitur/' },
+										{ text: 'Nachbereitung', link: '/svws-client/handbuch_gost/11_nachbereitung/' },
 									] },
+										{ text: 'WebLuPO (Schulintern)', link: '/svws-client/anleitungen/anleitungen_schulform/anleitungen_gost/weblupo/' },
+								] },
 									// { text: 'Grundschule', link: '/svws-client/anleitungen/anleitungen_schulform/anleitungen_gs/' },
-								] },
+
 								{ text: 'Zeugnisvorbereitung', link: '/svws-client/anleitungen/anleitungen_zeugnisse/' },
-							] },
-							{ text: 'Handbuch GOSt', link: '/svws-client/handbuch_gost/', collapsed: true, items: [
-								{ text: 'Inhaltsübersicht', link: '/svws-client/handbuch_gost/uebersicht.md' },
-								{ text: 'Allgemeine Vorbereitungen', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/', collapsed: true, items: [
-									{ text: 'Konfiguration der Fächer', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/voreinstellungen_faecher.md' },
-									{ text: 'Konfiguration der Jahrgänge', link: '/svws-client/handbuch_gost/1_2_vorbereitungen_allgemein/voreinstellungen_jahrgang.md' },
-								] },
-								{ text: 'Einen Abiturjahrgang planen', link: '/svws-client/handbuch_gost/3_vorbereitungen_jahrgang/' },
-								{ text: 'Laufbahnplanung', link: '/svws-client/handbuch_gost/4_laufbahnplanung/', collapsed: true, items: [
-									{ text: 'gKL planen', link: '/svws-client/handbuch_gost/4_laufbahnplanung/gKL.md' },
-									{ text: 'Mit WebLuPO beraten', link: '/svws-client/handbuch_gost/4_laufbahnplanung/laufbahnplanung_mit_weblupo.md' },
-							 	] },
-								{ text: 'Blocken', link: '/svws-client/handbuch_gost/5_blocken/', collapsed: true, items: [
-									{ text: '➜ Blockungsartikel SVWS-Client', link: '/svws-client/apps/gost/kursplanung/' },
-									{ text: '➜ Beispiele zum Blocken', link: '/svws-client/apps/gost/kursplanung/beispiele_weiteres.md' },
-							 	] },
-								{ text: 'Listendruck für Noten/Konferenzen', link: '/svws-client/handbuch_gost/6_listendruck_reporting/', collapsed: true, items: [
-									{ text: 'Listendruck über SchILD-NRW 3', link: '/svws-client/handbuch_gost/6_listendruck_reporting/s3_reporting.md' },
-							 	] },
-								{ text: 'Klausurplanung', link: '/svws-client/handbuch_gost/7_klausurplanung/', collapsed: true, items: [
-									{ text: '➜ Klausurplanung SVWS-Client)', link: '/svws-client/apps/gost/klausurplanung/' },
-									{ text: '➜ Klausurplanung SVWS-Client GkL)', link: '/svws-client/apps/gost/klausurplanung/gkL/' },
-							 	] },
-								{ text: 'Leistungsdaten verwalten', link: '/svws-client/handbuch_gost/8_leistungsdaten/', collapsed: true, items: [
-									{ text: 'Leistungsdaten mit SchILD-NRW 3', link: '/svws-client/handbuch_gost/8_leistungsdaten/schild3.md' },
-									{ text: 'Weitere Zeugnisdaten', link: '/svws-client/handbuch_gost/8_leistungsdaten/bemerkungen_projektkurs.md' },
-									{ text: '[Teilleistungen]', link: '/svws-client/handbuch_gost/8_leistungsdaten/teilleistungen.md' },
-									{ text: 'FHR prüfen und berechnen', link: '/svws-client/handbuch_gost/8_leistungsdaten/fhr_q-phase.md' },
-									{ text: 'Übersichten drucken', link: '/svws-client/handbuch_gost/8_leistungsdaten/leistungsübersichten.md' },
-							 	] },
-								{ text: 'Zeugnisdruck', link: '/svws-client/handbuch_gost/9_zeugnisdruck/'},
-								{ text: 'Das Abitur', link: '/svws-client/handbuch_gost/10_abitur/' },
-								{ text: 'Nachbereitung', link: '/svws-client/handbuch_gost/11_nachbereitung/' },
 							] },
 
 							//{ text: 'Weiteres', link: '/svws-client/weiteres/', collapsed: false, items: [
