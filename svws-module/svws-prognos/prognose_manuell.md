@@ -18,6 +18,8 @@ Zulässige Werte für das Feld **Jahrgang** sind:
 * *Jahrgang 10* — ESA wird automatisch gewährt; MSA/MSA-Q werden geprüft
 * *Kein Jahrgang* — Nur Prüfung auf MSA/MSA-Q ohne Jahrgangsbeschränkung
 
+Wählen Sie das *Halbjahr*.
+
 Wählen Sie die **Schulform**
 * *Gesamtschule*
 * *Sekundarschule*

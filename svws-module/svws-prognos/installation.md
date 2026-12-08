@@ -24,6 +24,8 @@ SVWS-Prognos wird im Startmenü eingetragen und als Desktop-Icon angelegt und ka
 
 Klicken Sie auf "Weitere Informationen" und anschließend auf "Trotzdem ausführen".
 
+In der Windows-App können Verbindungsdaten in der optionalen Datei `svws-tools-config.js` vorbelegt werden. Geben Sie hiuer die Server-URL und den Schemanamen für die Anmeldemaske ein. Benutzername und Passwort bleiben leer.
+
 ## Installation unter Linux
 
 Voraussetzungen

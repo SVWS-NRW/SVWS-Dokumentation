@@ -3,9 +3,9 @@
 Willkommen beim Anwenderhandbuch für SVWS-Prognos.
 
 >[!TIP] Pre-Release
->Das Prognosewerkzeug ist noch nicht veröffentlicht.
+>Das Prognosewerkzeug ist noch nicht offiziell veröffentlicht.
 >
->Derzeit sind neben der Technik noch Noten-Konstellation auf Korrektheit zu testen.
+>Stand der Dokumentation *SVWS Prognos 0.5.1*. Derzeit sind neben der Technik noch Noten-Konstellation auf Korrektheit zu testen.
 
 **SVWS-Prognos** ist ein Werkzeug zur Berechnung von Schulabschlussprognosen an
 * Gesamtschulen,

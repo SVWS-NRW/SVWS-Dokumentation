@@ -193,10 +193,10 @@ export default defineConfig(({ mode }) => {
 						{ text: 'SVWS-Prognos', link: '/svws-module/svws-prognos/',  collapsed: false, items: [
 							{ text: 'Verbindung mit dem Server', link: '/svws-module/svws-prognos/server_verbinden.md' },
 							{ text: 'Übersicht SVWS-Prognos', link: '/svws-module/svws-prognos/prognos.md' },
-							{ text: 'Jahrgangsprognosen [i.E.]' },
+							{ text: 'Jahrgangsprognosen', link: '/svws-module/svws-prognos/prognose_jahrgang.md' },
 							{ text: 'Manuelle Prognosen', link: '/svws-module/svws-prognos/prognose_manuell.md' },
 							{ text: 'Installation', link: '/svws-module/svws-prognos/installation.md' },
-							{ text: 'Begriffe, Konventionen und Fehlersuche [i.E.]' },
+							{ text: 'Begriffe, Konventionen und Fehlersuche', link: '/svws-module/svws-prognos/fehlerbehandlung.md'},
 						] },
 					] },
 				],
