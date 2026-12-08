@@ -16,7 +16,7 @@ in Nordrhein-Westfalen.
 
 SVWS-Prognos liest Noten und Lernabschnittsdaten direkt aus Ihrem SVWS-Server und berechnet, welchen Schulabschluss ein Schüler oder eine Schülerin nach dem aktuellen Stand voraussichtlich erreichen würde.
 
-Veränderte Daten können auf Wunsch zurück in den SVWS-Server übertragen werden.
+Veränderte Daten - *Noten* und *Abschlussberechnungen* - können auf Wunsch zurück in den SVWS-Server übertragen werden (`Speichern`). Veränderte *Kursarten* werden derzeit *nicht* in den SVWS-Server übertragen, sondern nur im Berechnungstext vermerkt.
 
 >[!NOTE] Berechnungsgrundlage
 >Die Berechnungen sind gemäß der Ausbildungsordnung Sekundarstufe I, gültig ab 01.08.2020 (APO-SI20).
