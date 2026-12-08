@@ -69,6 +69,12 @@ Einzelne Fächerzeilen entfernen Sie über das `✕`-Symbol am Ende jeder Zeile.
 
 Beim Öffnen der Manuellen Prognose sind typische Fächer einer Gesamtschule bereits vorausgefüllt (Deutsch, Mathematik, Englisch und so weiter). Sie können diese Standardauswahl überschreiben oder weitere Fächer hinzufügen.
 
+:::tip Schnelle Noteneingabe
+In der Prognoseansicht wird ein Notenfeld angeklickt, dann die Ziffer `1–6` tippen und mit `Enter` ins Feld darunter springen. `Entf` oder `Rücktaste` leert das Feld.
+
+So lassen sich alle Noten schnell von oben nach unten eingeben.
+:::
+
 ## Das Prognoseergebnis lesen
 
 Sobald alle Fächer eingetragen sind, berechnet die App automatisch das Ergebnis im rechten Panel.
