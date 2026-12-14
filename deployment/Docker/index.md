@@ -28,7 +28,7 @@ Beispielkonfigurationen für die erforderliche `docker-compose.yml`:
 services:
   mariadb:
     restart: always
-    image: mariadb:latest
+    image: mariadb:lts
     container_name: svws1_mariadb
     env_file:
       - .env
@@ -70,6 +70,7 @@ Beispiel einer `.env`-Datei zu dem o.g. `docker-compose.yml`
 IMPORT_TEST_DATA=false
 MARIADB_ROOT_PASSWORD=
 MARIADB_HOST=mariadb
+MARIADB_AUTO_UPGRADE= "1"
 SVWS_TLS_KEYSTORE_PASSWORD=
 SVWS_TLS_KEY_ALIAS=svws
 SVWS_TLS_KEYSTORE_PATH=.
@@ -136,7 +137,31 @@ Die Konfiguration der Docker-basierten SVWS-Umgebung erfolgt über das Setzen de
 
 ## Update 
 
-Öffnen Sie die Docker-compose.yml und ersetzen Sie die entsprechend neue Versionnummer. Starten Sie die Container neu. Bitte vergessen Sie nicht vorher ein Backups zu erstellen. 
+Vor dem Update **unbedingt ein Backup erstellen**. 
+
+Alle Befehle werden im Verzeichnis ausgeführt, in dem die `docker-compose.yml` liegt.
+
+Öffnen Sie die Docker-compose.yml und ersetzen Sie die entsprechend neue Versionnummer. Starten Sie die Container neu. 
+
+
+```bash
+nano docker-compose.yml
+```
+
+Beispiel: Wechsel von 1.4.1 auf 1.5.1
+
+```yaml
+    # image: svwsnrw/svws-server:1.4.1   # alte Zeile auskommentieren
+    image: svwsnrw/svws-server:1.5.1     # neue Zeile eingefügen
+```
+
+Image holen und den Container neu starten: 
+
+```bash
+docker compose pull
+docker compose up -d
+```
+
 
 ## Einrichtung
 
