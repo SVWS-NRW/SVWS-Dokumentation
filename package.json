@@ -11,10 +11,10 @@
     "docs:preview": "vitepress preview",
     "lint": "eslint '**/*.{ts,vue,md}' --cache"
   },
-   "devDependencies": {
+  "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@eslint/markdown": "^8.0.1",
-    "@stylistic/eslint-plugin": "^5.2.2",
+    "@eslint/markdown": "^9.0.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/eslint__js": "^8.42.3",
     "@types/node": "^26.2.0",
     "@typescript-eslint/eslint-plugin": "^8.0.0-alpha.30",
@@ -25,7 +25,7 @@
     "vitepress": "^1.6.4",
     "vitepress-mermaid-renderer": "^1.2.0"
   },
-    "allowScripts": {
+  "allowScripts": {
     "esbuild@0.21.5": true
   }
 }
