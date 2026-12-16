@@ -25,8 +25,7 @@ export default {
   enhanceApp({ app }) {
     app.component('DownloadPdf', DownloadPdf)
   },
-  
-  
+
   Layout: () => {
     const { isDark, localeIndex } = useData();
 

@@ -1,3 +1,7 @@
+<script setup>
+  import { data } from '../../build.data.ts'
+</script>
+
 # Installation auf Rocky-Linux 9 oder RedHat 9
 
 Installation OpenJDK:
@@ -7,26 +11,38 @@ dnf install java-21-openjdk-devel.x86_64
 java --version
 ```
 
-Installation benötigter Tools:
+oder, wenn das Paket bereits nicht mehr vorhanden ist, über das Adoptium Repository:
 
 ```bash
-dnf -y install unzip
-dnf -y install tar
-dnf -y install wget
-dnf -y install net-tools
-dnf -y install nmap
+sudo dnf install adoptium-temurin-java-repository
+
+# Drittanbieter erlaube:
+sudo fedora-third-party enable
+
+# verfügbare Pakete anzeigen lassen:
+dnf search temurin
+
+# und dann das passende Installieren:
+sudo dnf install temurin-21-jdk.x86_64
+````
+
+
+Installation benötigter Tools (wahrscheinlich schon vorhanden):
+
+```bash
+dnf -y install unzip tar wget net-tools nmap
 ```
 
 Download der SVWS-Server Pakete:
 
-```bash
-wget https://github.com/SVWS-NRW/SVWS-Server/releases/download/v0.x.x/linux-installer-x.x.x.tar.gz
+```bash-vue
+wget https://github.com/SVWS-NRW/SVWS-Server/releases/download/v{{data.version}}/linux-installer-{{data.version}}.tar.gz
 ```
 
 Entpacken der SVWS-Serverdateien:
 
-```bash
-tar xzf ./linux-installer-x.x.x.tar.gz
+```bash-vue
+tar xzf ./linux-installer-{{data.version}}.tar.gz
 ```
 
 Erstelle Verzeichnisse:
@@ -49,8 +65,8 @@ cp -r ./svws/conf /etc/app/svws/conf/
 Entpacke die Clients in die entsprechenden Verzeichnisse:
 
 ```bash
-unzip -d /opt/app/svws/client  ./svws/app/SVWS-Client.zip
-unzip -d /opt/app/svws/adminclient  ./svws/app/SVWS-Admin-Client.zip
+unzip -d /opt/app/svws/client  /opt/app/svws/app/SVWS-Client.zip
+unzip -d /opt/app/svws/adminclient  /opt/app/svws/app/SVWS-Admin-Client.zip
 ```
 
 Erstelle den SVWS-Keystore:
@@ -62,7 +78,7 @@ keytool -genkey -noprompt -alias alias1 -dname "CN=test, OU=test, O=test, L=test
 Erstelle `svwsconfig.json`:
 
 ```bash
-cp ./svws/conf/svwsconfig-template-nodb.json /etc/app/svws/conf/svwsconfig.json
+touch /etc/app/svws/conf/svwsconfig.json
 ```
 
 Anpassen der Variablen in der `svwsconfig.json`:
@@ -144,7 +160,7 @@ Der Service wird automatisch gestartet, sobald das System hochfährt (`systemctl
 ```bash
 systemctl daemon-reload
 systemctl start svws.service
-systemctl enable svws.serviceredhat_updater
+systemctl enable svws.service
 ```
 
 Überprüfen des Status des Services:
@@ -179,12 +195,12 @@ Bei dieser Konstellation greift der SVWS-Server auf einen externen MariaDB-Serve
 
 ## Update SVWS-Server
 
-```bash
+```bash-vue
 #!/bin/bash
 
 systemctl stop svws
 
-wget https://github.com/SVWS-NRW/SVWS-Server/releases/latest/linux-installer-x.x.x.tar.gz
+wget https://github.com/SVWS-NRW/SVWS-Server/releases/latest/linux-installer-{{data.version}}.tar.gz
 tar xzf ./linux-installer-*
 
 rm -rf /opt/app/svws/app
@@ -206,10 +222,10 @@ sysstemctl status svws
 
 Alle Schritte komprimiert in einem Skript:
 
-```bash
+```bash-vue
 #!/bin/bash
 
-## Dieses Skript installiert die Version 1.0.11 des SVWS-Server - gegebenenfallsdie Versionsnummer anpassen.
+## Dieses Skript installiert die Version {{data.version}} des SVWS-Server - gegebenenfalls die Versionsnummer anpassen.
 
 # Installiere benötigte Software und hilfreiche Tools
 
@@ -222,9 +238,9 @@ dnf -y install wget
 dnf -y install net-tools
 dnf -y install nmap
 
-# Entpacken der SVWS-Serverdateien - gegebenenfallsdie Versionsnummer anpassen.
+# Entpacken der SVWS-Serverdateien - gegebenenfalls die Versionsnummer anpassen.
 
-wget https://github.com/SVWS-NRW/SVWS-Server/releases/download/vx.x.x/linux-installer-x.x.x.tar.gz
+wget https://github.com/SVWS-NRW/SVWS-Server/releases/download/v{{data.version}}/linux-installer-{{data.version}}.tar.gz
 tar xzf ./linux-installer-*
 
 
