@@ -393,7 +393,7 @@ export default defineConfig(({ mode }) => {
 										] },
 										{ text: 'Einen Abiturjahrgang planen', link: '/svws-client/handbuch_gost/3_vorbereitungen_jahrgang/' },
 										{ text: 'Laufbahnplanung', link: '/svws-client/handbuch_gost/4_laufbahnplanung/', collapsed: true, items: [
-											{ text: 'gKL planen', link: '/svws-client/handbuch_gost/4_laufbahnplanung/gKL.md' },
+											{ text: 'gkL planen', link: '/svws-client/handbuch_gost/4_laufbahnplanung/gkL.md' },
 											{ text: 'Mit WebLuPO beraten', link: '/svws-client/handbuch_gost/4_laufbahnplanung/laufbahnplanung_mit_weblupo.md' },
 										] },
 										{ text: 'Blocken', link: '/svws-client/handbuch_gost/5_blocken/', collapsed: true, items: [
